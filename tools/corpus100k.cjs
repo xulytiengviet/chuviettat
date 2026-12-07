@@ -62,7 +62,7 @@ function merge(base,proposals){
   if(ids.has(id)){fail('id collision');continue;}seen.add(k);ids.add(id);out.push({id,...clean});inserted++;
  }return {rows:out,inserted,duplicates,rejected};
 }
-const publicRow=({id,code,vi,en,single,category,kind,status,caseSensitive,register,slang})=>({id,code,vi,en,single,...(category?{category}:{}),...(kind?{kind}:{}),...(status?{status}:{}),...(caseSensitive?{caseSensitive:true}:{}),...(register?{register}:{}),...(slang?{slang:true}:{})});
+const publicRow=({id,code,vi,en,single,category,kind,status,caseSensitive,register,slang,contexts})=>({id,code,vi,en,single,...(category?{category}:{}),...(kind?{kind}:{}),...(status?{status}:{}),...(caseSensitive?{caseSensitive:true}:{}),...(register?{register}:{}),...(slang?{slang:true}:{}),...(contexts?.length?{contexts}:{})});
 function sync(html,rows){
  const marker=/(<script id="dictionary" type="application\/json">)[\s\S]*?(<\/script>)/;
  if(!marker.test(html))throw Error('Missing dictionary marker');

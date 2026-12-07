@@ -4,7 +4,7 @@ Công cụ tra cứu chữ viết tắt Việt–Anh tối giản. Phát triển
 
 - Website: https://xulytiengviet.github.io/chuviettat/
 - Tìm theo chữ tắt hoặc nghĩa; lọc A–Z, số và ký hiệu; không phân biệt hoa thường hoặc dấu tiếng Việt.
-- Dữ liệu 1692 dòng (1.608 trước + 84 mục tiếng lóng mới). Mục tiêu 100.000 chưa đạt.
+- Dữ liệu 1826 dòng; mục tiêu 100.000 chưa đạt.
 - 89 dòng từ tệp nguồn có một trường nghĩa chưa xác định cột, hiển thị không gắn nhãn ngôn ngữ.
 - Dữ liệu cá nhân lưu cục bộ theo khóa LocalStorage tương thích phiên bản trước.
 - Không có menu, bài viết, hình ảnh, liên kết lịch sử, analytics, CDN, backend hoặc yêu cầu mạng khi tra cứu.
@@ -41,3 +41,9 @@ Các mục bổ sung có category, source, status=review (chưa thẩm định �
 ## v1.6 — Slang & Gen Z
 
 84 dòng mới; 3 dòng đã có được gắn dẫn chứng bổ sung. Phân loại chữ viết tắt, tiếng lóng, cụm từ lóng, mã số, cách nói bóng, biến thể phát âm; hiện nhãn ngữ cảnh trên kết quả. Tài liệu nguồn và chú thích: research/SLANG-SOURCES.md. Không xác minh độc lập từng bài báo. Không sao chép văn bản nguồn dài. Xem data/corpus100k-audit.json.
+
+# VAC-100K — v1.7–v1.9 accelerated release
+
+v1.7 Social Media Corpus: ingest attached English-Vietnamese tables (215 source rows, six groups). v1.8 Teencode: distinguish contractions, informal variants, abbreviations and numeric forms. v1.9 Contextual Slang Dictionary: lexical code + context query, e.g. ATM máy rút tiền / ATM ngay lúc này, MD bác sĩ / MD giám đốc. No ML or automatic certainty claims. v2.0 remains target 100000 distinct pairs.
+
+New public rows: 134; 69 existing rows linked to source evidence; 20 uncertain source rows in research/english-candidates.json, not embedded. 8 compound entries split. Source line numbers retained in research/english-intake.json. Editorial corrections and notes in data/corpus100k-audit.json; independent source verification pending. No full source prose copied. Existing legacy senses preserved. No private social data collected.

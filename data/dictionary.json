@@ -13,7 +13,16 @@
     "vi": "",
     "en": "",
     "single": "also known as",
-    "source": "chuviettat_A.txt · 2"
+    "source": "chuviettat_A.txt · 2",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 35
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "A-3",
@@ -29,7 +38,16 @@
     "vi": "Cho đến tận lúc tôi có thể nói",
     "en": "as far as I can tell",
     "single": "",
-    "source": "chuviettat_A.txt · 4"
+    "source": "chuviettat_A.txt · 4",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 109
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ]
   },
   {
     "id": "A-5",
@@ -213,7 +231,16 @@
     "vi": "quay lại ngay đấy",
     "en": "Be Right Back",
     "single": "",
-    "source": "chuviettat_B.txt · 2"
+    "source": "chuviettat_B.txt · 2",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 39
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "B-3",
@@ -253,7 +280,16 @@
     "vi": "",
     "en": "",
     "single": "be back later",
-    "source": "chuviettat_B.txt · 7"
+    "source": "chuviettat_B.txt · 7",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 105
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ]
   },
   {
     "id": "B-8",
@@ -285,7 +321,16 @@
     "vi": "tạm biệt",
     "en": "bye for now",
     "single": "",
-    "source": "chuviettat_B.txt · 11"
+    "source": "chuviettat_B.txt · 11",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 61
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "B-12",
@@ -301,7 +346,16 @@
     "vi": "trước",
     "en": "before",
     "single": "",
-    "source": "chuviettat_B.txt · 13"
+    "source": "chuviettat_B.txt · 13",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 106
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ]
   },
   {
     "id": "B-14",
@@ -805,7 +859,16 @@
     "vi": "",
     "en": "",
     "single": "estimated time of arrival",
-    "source": "chuviettat_E.txt · 1"
+    "source": "chuviettat_E.txt · 1",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 212
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
   },
   {
     "id": "E-2",
@@ -1037,7 +1100,16 @@
     "vi": "làm tốt lắm",
     "en": "good job",
     "single": "",
-    "source": "chuviettat_G.txt · 5"
+    "source": "chuviettat_G.txt · 5",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 91
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "G-6",
@@ -1053,7 +1125,16 @@
     "vi": "",
     "en": "",
     "single": "go ahead",
-    "source": "chuviettat_G.txt · 7"
+    "source": "chuviettat_G.txt · 7",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 138
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ]
   },
   {
     "id": "G-8",
@@ -1189,7 +1270,16 @@
     "vi": "Từ dùng để khen (trò chơi - game)",
     "en": "good game",
     "single": "",
-    "source": "chuviettat_G.txt · 24"
+    "source": "chuviettat_G.txt · 24",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 80
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "G-25",
@@ -1229,7 +1319,16 @@
     "vi": "chúc một ngày tốt lành",
     "en": "have a nice day",
     "single": "",
-    "source": "chuviettat_H.txt · 4"
+    "source": "chuviettat_H.txt · 4",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 137
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ]
   },
   {
     "id": "H-5",
@@ -1469,7 +1568,16 @@
     "vi": "tôi hiểu",
     "en": "I see",
     "single": "",
-    "source": "chuviettat_I.txt · 9"
+    "source": "chuviettat_I.txt · 9",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 126
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ]
   },
   {
     "id": "I-10",
@@ -1805,7 +1913,16 @@
     "vi": "Cộng đồng những người đồng tính luyến ái nữ, nam, song tính, chuyển giới",
     "en": "Lesbian, Gay, Bisexual, Transgender",
     "single": "",
-    "source": "chuviettat_L.txt · 1"
+    "source": "chuviettat_L.txt · 1",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 199
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
   },
   {
     "id": "L-2",
@@ -1821,7 +1938,16 @@
     "vi": "",
     "en": "",
     "single": "laugh out loud",
-    "source": "chuviettat_L.txt · 3"
+    "source": "chuviettat_L.txt · 3",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 43
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "L-4",
@@ -2317,7 +2443,16 @@
     "vi": "Từ dùng trong trò chơi",
     "en": "nevermind",
     "single": "",
-    "source": "chuviettat_N.txt · 15"
+    "source": "chuviettat_N.txt · 15",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 70
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "N-16",
@@ -2525,7 +2660,16 @@
     "vi": "Điều khiển trò chơi",
     "en": "oh my god",
     "single": "",
-    "source": "chuviettat_O.txt · 16"
+    "source": "chuviettat_O.txt · 16",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 40
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "O-17",
@@ -2613,7 +2757,16 @@
     "vi": "tin nhắn riêng",
     "en": "private message",
     "single": "",
-    "source": "chuviettat_P.txt · 2"
+    "source": "chuviettat_P.txt · 2",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 142
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ]
   },
   {
     "id": "P-3",
@@ -3453,7 +3606,16 @@
     "vi": "",
     "en": "",
     "single": "thanks in advance",
-    "source": "chuviettat_T.txt · 7"
+    "source": "chuviettat_T.txt · 7",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 88
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "T-8",
@@ -3461,7 +3623,16 @@
     "vi": "cẩn thận",
     "en": "take care",
     "single": "",
-    "source": "chuviettat_T.txt · 8"
+    "source": "chuviettat_T.txt · 8",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 60
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "T-9",
@@ -3549,7 +3720,16 @@
     "vi": "Từ dùng để khen (trò chơi - game)",
     "en": "thank you",
     "single": "",
-    "source": "chuviettat_T.txt · 19"
+    "source": "chuviettat_T.txt · 19",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 45
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "T-20",
@@ -3674,10 +3854,19 @@
   {
     "id": "home-12",
     "code": "IMHO",
-    "vi": "",
+    "vi": "Theo ý kiến khiêm tốn của tôi",
     "en": "in my humble opinion",
     "single": "",
-    "source": "Bản lưu trang chủ"
+    "source": "Bản lưu trang chủ",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 121
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ]
   },
   {
     "id": "home-13",
@@ -5614,7 +5803,16 @@
     "single": "",
     "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
     "category": "Kinh tế và tổ chức",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 157
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
   },
   {
     "id": "exp-0192",
@@ -5624,7 +5822,16 @@
     "single": "",
     "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
     "category": "Kinh tế và tổ chức",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 155
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
   },
   {
     "id": "exp-0193",
@@ -5664,7 +5871,16 @@
     "single": "",
     "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
     "category": "Kinh tế và tổ chức",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 156
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
   },
   {
     "id": "exp-0197",
@@ -5724,7 +5940,16 @@
     "single": "",
     "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
     "category": "Kinh tế và tổ chức",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 224
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
   },
   {
     "id": "exp-0203",
@@ -5774,7 +5999,16 @@
     "single": "",
     "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
     "category": "Kinh tế và tổ chức",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 223
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
   },
   {
     "id": "exp-0208",
@@ -5844,7 +6078,16 @@
     "single": "",
     "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
     "category": "Kinh tế và tổ chức",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 164
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
   },
   {
     "id": "exp-0215",
@@ -5874,7 +6117,16 @@
     "single": "",
     "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
     "category": "Kinh tế và tổ chức",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 247
+      }
+    ],
+    "contexts": [
+      "Tổ chức quốc tế"
+    ]
   },
   {
     "id": "exp-0218",
@@ -5884,7 +6136,16 @@
     "single": "",
     "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
     "category": "Kinh tế và tổ chức",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 248
+      }
+    ],
+    "contexts": [
+      "Tổ chức quốc tế"
+    ]
   },
   {
     "id": "exp-0219",
@@ -5894,7 +6155,16 @@
     "single": "",
     "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
     "category": "Kinh tế và tổ chức",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 243
+      }
+    ],
+    "contexts": [
+      "Tổ chức quốc tế"
+    ]
   },
   {
     "id": "exp-0220",
@@ -5904,7 +6174,16 @@
     "single": "",
     "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
     "category": "Kinh tế và tổ chức",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 244
+      }
+    ],
+    "contexts": [
+      "Tổ chức quốc tế"
+    ]
   },
   {
     "id": "exp-0221",
@@ -5914,7 +6193,16 @@
     "single": "",
     "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
     "category": "Kinh tế và tổ chức",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 245
+      }
+    ],
+    "contexts": [
+      "Tổ chức quốc tế"
+    ]
   },
   {
     "id": "exp-0222",
@@ -5924,7 +6212,16 @@
     "single": "",
     "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
     "category": "Kinh tế và tổ chức",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 233
+      }
+    ],
+    "contexts": [
+      "Tổ chức quốc tế"
+    ]
   },
   {
     "id": "exp-0223",
@@ -5944,7 +6241,16 @@
     "single": "",
     "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
     "category": "Kinh tế và tổ chức",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 232
+      }
+    ],
+    "contexts": [
+      "Tổ chức quốc tế"
+    ]
   },
   {
     "id": "exp-0225",
@@ -5954,7 +6260,16 @@
     "single": "",
     "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
     "category": "Kinh tế và tổ chức",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 239
+      }
+    ],
+    "contexts": [
+      "Tổ chức quốc tế"
+    ]
   },
   {
     "id": "exp-0226",
@@ -8632,7 +8947,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 187
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
   },
   {
     "id": "c100k-00200",
@@ -9280,7 +9604,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 235
+      }
+    ],
+    "contexts": [
+      "Tổ chức quốc tế"
+    ]
   },
   {
     "id": "c100k-00254",
@@ -10012,7 +10345,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 207
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
   },
   {
     "id": "c100k-00315",
@@ -10024,7 +10366,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 206
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
   },
   {
     "id": "c100k-00316",
@@ -10036,7 +10387,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 207
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
   },
   {
     "id": "c100k-00317",
@@ -10048,7 +10408,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 206
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
   },
   {
     "id": "c100k-00318",
@@ -11656,7 +12025,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 73
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "c100k-00452",
@@ -11908,7 +12286,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 53
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "c100k-00473",
@@ -11992,7 +12379,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 99
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ]
   },
   {
     "id": "c100k-00480",
@@ -12028,7 +12424,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 141
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ]
   },
   {
     "id": "c100k-00483",
@@ -12052,7 +12457,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 127
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ]
   },
   {
     "id": "c100k-00485",
@@ -12076,7 +12490,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 108
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ]
   },
   {
     "id": "c100k-00487",
@@ -12088,7 +12511,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 189
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
   },
   {
     "id": "c100k-00488",
@@ -12100,7 +12532,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 50
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "c100k-00489",
@@ -12124,7 +12565,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 67
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "c100k-00491",
@@ -12136,7 +12586,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 125
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ]
   },
   {
     "id": "c100k-00492",
@@ -12148,7 +12607,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 47
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "c100k-00493",
@@ -12160,7 +12628,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 48
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "c100k-00494",
@@ -12172,7 +12649,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 38
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "c100k-00495",
@@ -12208,7 +12694,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 131
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ]
   },
   {
     "id": "c100k-00498",
@@ -12232,7 +12727,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 36
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "c100k-00500",
@@ -12256,7 +12760,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 143
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ]
   },
   {
     "id": "c100k-00502",
@@ -12292,7 +12805,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 215
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
   },
   {
     "id": "c100k-00505",
@@ -12316,7 +12838,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 145
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ]
   },
   {
     "id": "c100k-00507",
@@ -12328,7 +12859,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 146
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ]
   },
   {
     "id": "c100k-00508",
@@ -12340,7 +12880,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 11
+      }
+    ],
+    "contexts": [
+      "Tình yêu – giao tiếp"
+    ]
   },
   {
     "id": "c100k-00509",
@@ -12376,7 +12925,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 58
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "c100k-00512",
@@ -12388,7 +12946,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 46
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "c100k-00513",
@@ -12435,7 +13002,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 134
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ]
   },
   {
     "id": "c100k-00516",
@@ -12447,7 +13023,16 @@
     "kind": "informal_variant",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 42
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "c100k-00517",
@@ -12459,7 +13044,16 @@
     "kind": "informal_variant",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 69
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "c100k-00518",
@@ -12782,7 +13376,16 @@
     "kind": "informal_variant",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 68
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ]
   },
   {
     "id": "c100k-00544",
@@ -13406,7 +14009,16 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 213
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
   },
   {
     "id": "c100k-00596",
@@ -19162,6 +19774,2958 @@
           8
         ]
       }
+    ]
+  },
+  {
+    "id": "en17-0001",
+    "code": "WLTM",
+    "vi": "Mong được gặp",
+    "en": "would like to meet",
+    "single": "",
+    "category": "Tình yêu – giao tiếp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 9",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 9
+      }
+    ],
+    "contexts": [
+      "Tình yêu – giao tiếp"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0002",
+    "code": "LTR",
+    "vi": "Mối quan hệ lâu dài",
+    "en": "long-term relationship",
+    "single": "",
+    "category": "Tình yêu – giao tiếp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 12",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 12
+      }
+    ],
+    "contexts": [
+      "Tình yêu – giao tiếp"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0003",
+    "code": "BAE",
+    "vi": "Người yêu hoặc người thương",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – giao tiếp",
+    "kind": "informal_variant",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 14",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 14
+      }
+    ],
+    "contexts": [
+      "Tình yêu – giao tiếp"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0004",
+    "code": "GF",
+    "vi": "Bạn gái",
+    "en": "girlfriend",
+    "single": "",
+    "category": "Tình yêu – giao tiếp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 15",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 15
+      }
+    ],
+    "contexts": [
+      "Tình yêu – giao tiếp"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0005",
+    "code": "BF",
+    "vi": "Bạn trai",
+    "en": "boyfriend",
+    "single": "",
+    "category": "Tình yêu – giao tiếp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 16",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 16
+      }
+    ],
+    "contexts": [
+      "Tình yêu – giao tiếp"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0006",
+    "code": "EX",
+    "vi": "Người yêu cũ",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – giao tiếp",
+    "kind": "informal_variant",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 17",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 17
+      }
+    ],
+    "contexts": [
+      "Tình yêu – giao tiếp"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0007",
+    "code": "HAK",
+    "vi": "Ôm và hôn",
+    "en": "hugs and kisses",
+    "single": "",
+    "category": "Tình yêu – giao tiếp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 19",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 19
+      }
+    ],
+    "contexts": [
+      "Tình yêu – giao tiếp"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0008",
+    "code": "gonna",
+    "vi": "Sắp, sẽ",
+    "en": "going to",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "informal_variant",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 28",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 28
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0009",
+    "code": "wanna",
+    "vi": "Muốn",
+    "en": "want to",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "informal_variant",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 29",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 29
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0010",
+    "code": "gotta",
+    "vi": "Phải",
+    "en": "have got to",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "informal_variant",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 30",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 30
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0011",
+    "code": "gimme",
+    "vi": "Đưa cho tôi",
+    "en": "give me",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "informal_variant",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 31",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 31
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0012",
+    "code": "kinda",
+    "vi": "Đại loại",
+    "en": "kind of",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "informal_variant",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 32",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 32
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0013",
+    "code": "lemme",
+    "vi": "Để tôi",
+    "en": "let me",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "informal_variant",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 33",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 33
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0014",
+    "code": "TGIF",
+    "vi": "May quá, đến thứ Sáu rồi",
+    "en": "thank God it's Friday",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 37",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 37
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0015",
+    "code": "WTH",
+    "vi": "Cái quái gì",
+    "en": "what the hell",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 41",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 41
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thô tục hoặc suồng sã",
+    "slang": true
+  },
+  {
+    "id": "en17-0016",
+    "code": "SUP",
+    "vi": "Dạo này thế nào",
+    "en": "what's up",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "informal_variant",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 44",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 44
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0017",
+    "code": "LMK",
+    "vi": "Cho tôi biết",
+    "en": "let me know",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 49",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 49
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0018",
+    "code": "IAC",
+    "vi": "Dù thế nào",
+    "en": "in any case",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 51",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 51
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0019",
+    "code": "JIC",
+    "vi": "Để đề phòng",
+    "en": "just in case",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 52",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 52
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0020",
+    "code": "B/C",
+    "vi": "Bởi vì",
+    "en": "because",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 54",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 54
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0021",
+    "code": "PCM",
+    "vi": "Hãy gọi cho tôi",
+    "en": "please call me",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 56",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 56
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0022",
+    "code": "TBC",
+    "vi": "Còn tiếp",
+    "en": "to be continued",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 57",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 57
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0023",
+    "code": "N/A",
+    "vi": "Không có sẵn",
+    "en": "not available",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 59",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 59
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0024",
+    "code": "PPL",
+    "vi": "Mọi người",
+    "en": "people",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 62",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 62
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0025",
+    "code": "BRO",
+    "vi": "Anh em trai",
+    "en": "brother",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "informal_variant",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 63",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 63
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0026",
+    "code": "SRSLY",
+    "vi": "Thật sự",
+    "en": "seriously",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 66",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 66
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0027",
+    "code": "NM",
+    "vi": "Không có gì nhiều",
+    "en": "not much",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 71",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 71
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0028",
+    "code": "L8R",
+    "vi": "Để sau",
+    "en": "later",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 72",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 72
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0029",
+    "code": "SIS",
+    "vi": "Chị em gái",
+    "en": "sister",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "informal_variant",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 74",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 74
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0030",
+    "code": "IOW",
+    "vi": "Nói cách khác",
+    "en": "in other words",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 75",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 75
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0031",
+    "code": "TYT",
+    "vi": "Cứ từ từ",
+    "en": "take your time",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 76",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 76
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0032",
+    "code": "ORLY",
+    "vi": "Ồ, thật vậy ư",
+    "en": "oh, really?",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 77",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 77
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0033",
+    "code": "TMI",
+    "vi": "Quá nhiều thông tin",
+    "en": "too much information",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 78",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 78
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0034",
+    "code": "CU",
+    "vi": "Hẹn gặp lại",
+    "en": "see you",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 79",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 79
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0035",
+    "code": "TBA",
+    "vi": "Sẽ được thông báo",
+    "en": "to be announced",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 82",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 82
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0036",
+    "code": "NMJC",
+    "vi": "Chỉ đang thư giãn",
+    "en": "nothing much just chilling",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 83",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 83
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0037",
+    "code": "JK",
+    "vi": "Đùa thôi",
+    "en": "just kidding",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 84",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 84
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0038",
+    "code": "ANW",
+    "vi": "Dù sao",
+    "en": "anyway",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 85",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 85
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0039",
+    "code": "msg",
+    "vi": "Tin nhắn",
+    "en": "message",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 86",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 86
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0040",
+    "code": "CTN",
+    "vi": "Không thể nói chuyện lúc này",
+    "en": "can't talk now",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 90",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 90
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0041",
+    "code": "txt",
+    "vi": "Tin nhắn",
+    "en": "text",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 92",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 92
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0042",
+    "code": "W/E",
+    "vi": "Sao cũng được",
+    "en": "whatever",
+    "single": "",
+    "category": "Tin nhắn – teencode",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 93",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 93
+      }
+    ],
+    "contexts": [
+      "Tin nhắn – teencode"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0043",
+    "code": "Cuz",
+    "vi": "Bởi vì",
+    "en": "because",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "informal_variant",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 102",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 102
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0044",
+    "code": "DIKU",
+    "vi": "Tôi có biết bạn không",
+    "en": "do I know you?",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 103",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 103
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0045",
+    "code": "DND",
+    "vi": "Đừng làm phiền",
+    "en": "do not disturb",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 104",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 104
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0046",
+    "code": "ATM",
+    "vi": "Ngay lúc này",
+    "en": "at the moment",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 107",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 107
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0047",
+    "code": "AFAIC",
+    "vi": "Theo quan điểm của tôi",
+    "en": "as far as I'm concerned",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 110",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 110
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0048",
+    "code": "ADN",
+    "vi": "Có thể xảy ra bất cứ ngày nào sắp tới",
+    "en": "any day now",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 111",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 111
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0049",
+    "code": "ABT",
+    "vi": "Về",
+    "en": "about",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 112",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 112
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0050",
+    "code": "2nite",
+    "vi": "Tối nay",
+    "en": "tonight",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 114",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 114
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0051",
+    "code": "2moro",
+    "vi": "Ngày mai",
+    "en": "tomorrow",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 115",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 115
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0052",
+    "code": "2day",
+    "vi": "Hôm nay",
+    "en": "today",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 116",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 116
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0053",
+    "code": "DWBH",
+    "vi": "Đừng lo, hãy vui",
+    "en": "don't worry be happy",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 117",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 117
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0054",
+    "code": "EOS",
+    "vi": "Hết chuyện",
+    "en": "end of story",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 118",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 118
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0055",
+    "code": "F2F",
+    "vi": "Mặt đối mặt",
+    "en": "face to face",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 119",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 119
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0056",
+    "code": "FB",
+    "vi": "Mạng xã hội Facebook",
+    "en": "Facebook",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "platform_alias",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 120",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 120
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0057",
+    "code": "IMMD",
+    "vi": "Điều đó làm tôi vui cả ngày",
+    "en": "it made my day",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 122",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 122
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0058",
+    "code": "IG",
+    "vi": "Mạng xã hội Instagram",
+    "en": "Instagram",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "platform_alias",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 123",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 123
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0059",
+    "code": "IIRC",
+    "vi": "Nếu tôi nhớ đúng",
+    "en": "if I remember correctly",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 124",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 124
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0060",
+    "code": "HTH",
+    "vi": "Hy vọng có ích",
+    "en": "hope this helps",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 128",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 128
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0061",
+    "code": "HRU",
+    "vi": "Bạn khỏe không",
+    "en": "how are you",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 129",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 129
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0062",
+    "code": "HMU",
+    "vi": "Liên hệ với tôi",
+    "en": "hit me up",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 130",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 130
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0063",
+    "code": "Gr8",
+    "vi": "Tuyệt vời",
+    "en": "great",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 133",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 133
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0064",
+    "code": "FITB",
+    "vi": "Điền vào chỗ trống",
+    "en": "fill in the blank",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 139",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 139
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0065",
+    "code": "YOLO",
+    "vi": "Bạn chỉ sống một lần",
+    "en": "you only live once",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 140",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 140
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0066",
+    "code": "NC",
+    "vi": "Miễn bình luận",
+    "en": "no comment",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 147",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 147
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0067",
+    "code": "OT",
+    "vi": "Lạc đề",
+    "en": "off topic",
+    "single": "",
+    "category": "Mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 148",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 148
+      }
+    ],
+    "contexts": [
+      "Mạng xã hội"
+    ],
+    "register": "thân mật",
+    "slang": true
+  },
+  {
+    "id": "en17-0068",
+    "code": "B.A",
+    "vi": "Cử nhân nhóm ngành nghệ thuật, nhân văn hoặc xã hội",
+    "en": "Bachelor of Arts",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 154",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 154
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0069",
+    "code": "VIP",
+    "vi": "Nhân vật quan trọng",
+    "en": "Very Important Person",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 158",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 158
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0070",
+    "code": "M.Phil",
+    "vi": "Học vị Master of Philosophy",
+    "en": "Master of Philosophy",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 159",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 159
+      },
+      {
+        "id": "english-paste-20261207",
+        "line": 159
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0071",
+    "code": "PhD",
+    "vi": "Tiến sĩ",
+    "en": "Doctor of Philosophy",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 160",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 160
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0072",
+    "code": "JD",
+    "vi": "Học vị luật chuyên nghiệp",
+    "en": "Juris Doctor",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 161",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 161
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0073",
+    "code": "PA",
+    "vi": "Trợ lý cá nhân",
+    "en": "Personal Assistant",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 162",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 162
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0074",
+    "code": "PR",
+    "vi": "Quan hệ công chúng",
+    "en": "Public Relations",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 163",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 163
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0075",
+    "code": "MD",
+    "vi": "Bác sĩ y khoa",
+    "en": "Medical Doctor",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 165",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 165
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0076",
+    "code": "DJ",
+    "vi": "Người chọn và phối nhạc",
+    "en": "Disc Jockey",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 166",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 166
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0077",
+    "code": "PG",
+    "vi": "Nhân viên nữ quảng bá sản phẩm",
+    "en": "Promotion girl",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 167",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 167
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0078",
+    "code": "B.S",
+    "vi": "Cử nhân khoa học",
+    "en": "Bachelor of Science",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 168",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 168
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0079",
+    "code": "MBA",
+    "vi": "Thạc sĩ quản trị kinh doanh",
+    "en": "Master of Business Administration",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 169",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 169
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0080",
+    "code": "M.A",
+    "vi": "Thạc sĩ nhóm ngành nghệ thuật, nhân văn hoặc xã hội",
+    "en": "Master of Arts",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 170",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 170
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0081",
+    "code": "MD",
+    "vi": "Giám đốc điều hành",
+    "en": "Managing Director",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 171",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 171
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0082",
+    "code": "EVP",
+    "vi": "Phó chủ tịch điều hành",
+    "en": "Executive Vice President",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 172",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 172
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0083",
+    "code": "SVP",
+    "vi": "Phó chủ tịch cấp cao",
+    "en": "Senior Vice President",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 173",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 173
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0084",
+    "code": "VP",
+    "vi": "Phó chủ tịch",
+    "en": "Vice President",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 174",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 174
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0085",
+    "code": "vet.",
+    "vi": "Cựu chiến binh",
+    "en": "veteran",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 175",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 175
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0086",
+    "code": "vet.",
+    "vi": "Bác sĩ thú y",
+    "en": "veterinarian",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 175",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 175
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0087",
+    "code": "PIC",
+    "vi": "Người phụ trách",
+    "en": "person in charge",
+    "single": "",
+    "category": "Học vị – nghề nghiệp",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 176",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 176
+      }
+    ],
+    "contexts": [
+      "Học vị – nghề nghiệp"
+    ]
+  },
+  {
+    "id": "en17-0088",
+    "code": "approx.",
+    "vi": "Xấp xỉ",
+    "en": "approximately",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 182",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 182
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0089",
+    "code": "ATM",
+    "vi": "Máy rút tiền tự động",
+    "en": "Automated Teller Machine",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 183",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 183
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0090",
+    "code": "ESL",
+    "vi": "Tiếng Anh như ngôn ngữ thứ hai",
+    "en": "English as a second language",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 184",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 184
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0091",
+    "code": "EFL",
+    "vi": "Tiếng Anh như ngoại ngữ",
+    "en": "English as a foreign language",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 184",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 184
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0092",
+    "code": "ID",
+    "vi": "Nhận dạng, định danh",
+    "en": "identification",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 185",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 185
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0093",
+    "code": "IQ",
+    "vi": "Chỉ số thông minh",
+    "en": "Intelligence Quotient",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 186",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 186
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0094",
+    "code": "PC",
+    "vi": "Máy tính cá nhân",
+    "en": "Personal Computer",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 188",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 188
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0095",
+    "code": "SOS",
+    "vi": "Tín hiệu cầu cứu quốc tế",
+    "en": "",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "symbol",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 190",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 190
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0096",
+    "code": "AWOL",
+    "vi": "Vắng mặt không phép",
+    "en": "Absent Without Leave",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 191",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 191
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0097",
+    "code": "MIA",
+    "vi": "Mất tích khi làm nhiệm vụ",
+    "en": "Missing In Action",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 192",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 192
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0098",
+    "code": "POW",
+    "vi": "Tù binh",
+    "en": "Prisoner Of War",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 193",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 193
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0099",
+    "code": "HQ",
+    "vi": "Trụ sở chính",
+    "en": "Headquarters",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 194",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 194
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0100",
+    "code": "ER",
+    "vi": "Phòng cấp cứu",
+    "en": "Emergency Room",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 195",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 195
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0101",
+    "code": "OCD",
+    "vi": "Rối loạn ám ảnh cưỡng chế",
+    "en": "Obsessive Compulsive Disorder",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 196",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 196
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0102",
+    "code": "NEET",
+    "vi": "Không đi học, không có việc làm và không tham gia đào tạo",
+    "en": "Not in Education, Employment or Training",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 197",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 197
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0103",
+    "code": "EDM",
+    "vi": "Nhạc dance điện tử",
+    "en": "Electronic Dance Music",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 198",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 198
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0104",
+    "code": "CC",
+    "vi": "Gửi bản sao email",
+    "en": "Carbon Copy",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 200",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 200
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0105",
+    "code": "BCC",
+    "vi": "Gửi bản sao ẩn email",
+    "en": "Blind Carbon Copy",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 200",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 200
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0106",
+    "code": "DOA",
+    "vi": "Đã tử vong khi đến cơ sở y tế",
+    "en": "Dead on Arrival",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 201",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 201
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0107",
+    "code": "appt.",
+    "vi": "Cuộc hẹn",
+    "en": "appointment",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 202",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 202
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0108",
+    "code": "apt.",
+    "vi": "Căn hộ",
+    "en": "apartment",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 203",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 203
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0109",
+    "code": "B.Y.O.B",
+    "vi": "Tự mang đồ uống",
+    "en": "bring your own bottle",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 204",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 204
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0110",
+    "code": "dept.",
+    "vi": "Bộ, khoa hoặc phòng ban tùy ngữ cảnh",
+    "en": "department",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 205",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 205
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0111",
+    "code": "i.e.",
+    "vi": "Có nghĩa là",
+    "en": "id est",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 208",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 208
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0112",
+    "code": "e.g.",
+    "vi": "Ví dụ",
+    "en": "exempli gratia",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 209",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 209
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0113",
+    "code": "D.I.Y.",
+    "vi": "Tự làm",
+    "en": "do it yourself",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 210",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 210
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0114",
+    "code": "Est.",
+    "vi": "Được thành lập",
+    "en": "established",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 211",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 211
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0115",
+    "code": "min.",
+    "vi": "Phút",
+    "en": "minute",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 214",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 214
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0116",
+    "code": "min.",
+    "vi": "Tối thiểu",
+    "en": "minimum",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 214",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 214
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0117",
+    "code": "Misc.",
+    "vi": "Các mục khác",
+    "en": "miscellaneous",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 216",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 216
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0118",
+    "code": "No.",
+    "vi": "Số",
+    "en": "number",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 217",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 217
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0119",
+    "code": "P.S.",
+    "vi": "Tái bút",
+    "en": "postscript",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 218",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 218
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0120",
+    "code": "Tel.",
+    "vi": "Điện thoại",
+    "en": "telephone",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 219",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 219
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0121",
+    "code": "temp",
+    "vi": "Nhiệt độ",
+    "en": "temperature",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 220",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 220
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0122",
+    "code": "temp",
+    "vi": "Tạm thời",
+    "en": "temporary",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 220",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 220
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0123",
+    "code": "vs",
+    "vi": "Đối đầu, so với",
+    "en": "versus",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 221",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 221
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0124",
+    "code": "Q&A",
+    "vi": "Hỏi và đáp",
+    "en": "question and answer",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 222",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 222
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0125",
+    "code": "DOB",
+    "vi": "Ngày sinh",
+    "en": "date of birth",
+    "single": "",
+    "category": "Thuật ngữ thông dụng",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 225",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 225
+      }
+    ],
+    "contexts": [
+      "Thuật ngữ thông dụng"
+    ]
+  },
+  {
+    "id": "en17-0126",
+    "code": "AFC",
+    "vi": "Liên đoàn bóng đá châu Á",
+    "en": "Asian Football Confederation",
+    "single": "",
+    "category": "Tổ chức quốc tế",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 231",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 231
+      }
+    ],
+    "contexts": [
+      "Tổ chức quốc tế"
+    ]
+  },
+  {
+    "id": "en17-0127",
+    "code": "CIA",
+    "vi": "Cơ quan Tình báo Trung ương Hoa Kỳ",
+    "en": "Central Intelligence Agency",
+    "single": "",
+    "category": "Tổ chức quốc tế",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 234",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 234
+      }
+    ],
+    "contexts": [
+      "Tổ chức quốc tế"
+    ]
+  },
+  {
+    "id": "en17-0128",
+    "code": "FBI",
+    "vi": "Cục Điều tra Liên bang Hoa Kỳ",
+    "en": "Federal Bureau of Investigation",
+    "single": "",
+    "category": "Tổ chức quốc tế",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 236",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 236
+      }
+    ],
+    "contexts": [
+      "Tổ chức quốc tế"
+    ]
+  },
+  {
+    "id": "en17-0129",
+    "code": "IAEA",
+    "vi": "Cơ quan Năng lượng Nguyên tử Quốc tế",
+    "en": "International Atomic Energy Agency",
+    "single": "",
+    "category": "Tổ chức quốc tế",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 237",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 237
+      }
+    ],
+    "contexts": [
+      "Tổ chức quốc tế"
+    ]
+  },
+  {
+    "id": "en17-0130",
+    "code": "ICC",
+    "vi": "Phòng Thương mại Quốc tế",
+    "en": "International Chamber of Commerce",
+    "single": "",
+    "category": "Tổ chức quốc tế",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 238",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 238
+      }
+    ],
+    "contexts": [
+      "Tổ chức quốc tế"
+    ]
+  },
+  {
+    "id": "en17-0131",
+    "code": "OECD",
+    "vi": "Tổ chức Hợp tác và Phát triển Kinh tế",
+    "en": "Organisation for Economic Co-operation and Development",
+    "single": "",
+    "category": "Tổ chức quốc tế",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 240",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 240
+      }
+    ],
+    "contexts": [
+      "Tổ chức quốc tế"
+    ]
+  },
+  {
+    "id": "en17-0132",
+    "code": "OPEC",
+    "vi": "Tổ chức Các nước Xuất khẩu Dầu mỏ",
+    "en": "Organization of the Petroleum Exporting Countries",
+    "single": "",
+    "category": "Tổ chức quốc tế",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 241",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 241
+      }
+    ],
+    "contexts": [
+      "Tổ chức quốc tế"
+    ]
+  },
+  {
+    "id": "en17-0133",
+    "code": "UEFA",
+    "vi": "Liên đoàn bóng đá châu Âu",
+    "en": "Union of European Football Associations",
+    "single": "",
+    "category": "Tổ chức quốc tế",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 242",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 242
+      }
+    ],
+    "contexts": [
+      "Tổ chức quốc tế"
+    ]
+  },
+  {
+    "id": "en17-0134",
+    "code": "WB",
+    "vi": "Ngân hàng Thế giới",
+    "en": "World Bank",
+    "single": "",
+    "category": "Tổ chức quốc tế",
+    "kind": "abbreviation",
+    "status": "review",
+    "source": "Bảng Anh–Việt người dùng cung cấp; dòng 246",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "english-paste-20261207",
+        "line": 246
+      }
+    ],
+    "contexts": [
+      "Tổ chức quốc tế"
     ]
   }
 ]

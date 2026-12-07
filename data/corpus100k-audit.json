@@ -1,20 +1,25 @@
 {
-  "version": "1.6.0",
+  "version": "1.9.0",
   "target": 100000,
-  "base_rows": 1608,
-  "added_rows": 84,
-  "total_rows": 1692,
-  "distinct_code_keys": 1548,
-  "progress_percent": 1.692,
+  "base_rows": 1692,
+  "added_rows": 134,
+  "total_rows": 1826,
+  "distinct_code_keys": 1668,
+  "progress_percent": 1.826,
   "duplicate_candidates_skipped": 14,
   "by_category": {
-    "Tiếng lóng – Gen Z – mạng xã hội": 84
+    "Tình yêu – giao tiếp": 7,
+    "Tin nhắn – teencode": 35,
+    "Mạng xã hội": 25,
+    "Học vị – nghề nghiệp": 20,
+    "Thuật ngữ thông dụng": 38,
+    "Tổ chức quốc tế": 9
   },
   "scientific_elements": 118,
   "scientific_units": 40,
   "source_rows_g2p": 87,
   "added_status": {
-    "review": 84
+    "review": 134
   },
   "capacity_fixture": 100000,
   "capacity_fixture_publication": false,
@@ -26,16 +31,16 @@
     "reverse": true,
     "uniqueIds": true
   },
-  "limitations": "100K remains a target; slang meanings paraphrased from supplied text, original articles not independently verified, no claim of verified slang origin. Distinguish strict abbreviations from other lexical forms.",
-  "distinct_pairs": 1692,
+  "limitations": "100K not achieved; source rows paraphrased, corrections editorial, independent review pending; candidate rows excluded from publication. Context ranking is deterministic lexical matching, not learned disambiguation.",
+  "distinct_pairs": 1826,
   "by_kind": {
     "legacy": 716,
-    "abbreviation": 581,
-    "platform_alias": 5,
-    "informal_variant": 71,
+    "abbreviation": 700,
+    "platform_alias": 7,
+    "informal_variant": 83,
     "unit_symbol": 40,
     "chemical_symbol": 118,
-    "symbol": 84,
+    "symbol": 85,
     "numeric_slang": 5,
     "slang_phrase": 39,
     "slang": 8,
@@ -45,9 +50,8 @@
   "pipeline": "tools/corpus100k.cjs",
   "capacity_note": "100K synthetic fixture search logic only, not browser benchmark or actual lexical coverage",
   "previous_release": {
-    "version": "1.5.0",
-    "rows": 1608,
-    "added_rows": 892
+    "version": "1.6.0",
+    "rows": 1692
   },
   "slang_expansion": {
     "source_id": "slang-paste-20261207",
@@ -70,5 +74,33 @@
       "Sen"
     ],
     "reason": "Source lists variants but does not define their meaning sufficiently; no inferred definitions."
+  },
+  "english_intake": {
+    "input_rows": 215,
+    "linked_unique_existing": 69,
+    "candidate_rows": 20,
+    "split_source_rows": 8,
+    "correction_notes": {
+      "BAE": "before anyone else is a popular reinterpretation, not established etymology",
+      "EX": "not experience",
+      "gotta": "have got to, not have got a",
+      "JD": "not medical doctor",
+      "MD": "medical doctor not pharmacist",
+      "SOS": "distress signal, not an initialism of Save Our Souls",
+      "NEET": "not synonymous with unemployment",
+      "AD": "Anno Domini",
+      "CE": "Common Era, not Common Existence",
+      "BCE": "Before Common Era",
+      "DOA": "dead on arrival, not necessarily death en route",
+      "LGBT": "Transgender spelling",
+      "HQ": "Headquarters",
+      "YOLO": "literal meaning",
+      "AFAIC": "as far as I'm concerned",
+      "HMU": "contact me",
+      "TBA": "to be announced",
+      "PG": "promotion girl, not promotion boy",
+      "MBA": "remove article",
+      "HTH": "hope this helps"
+    }
   }
 }

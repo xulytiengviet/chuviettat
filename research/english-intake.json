@@ -1,0 +1,1320 @@
+[
+  {
+    "line": 9,
+    "code": "WLTM",
+    "outcome": "added",
+    "id": "en17-0001"
+  },
+  {
+    "line": 10,
+    "code": "LUWAMH",
+    "outcome": "candidate"
+  },
+  {
+    "line": 11,
+    "code": "ILY",
+    "outcome": "linked",
+    "id": "c100k-00508"
+  },
+  {
+    "line": 12,
+    "code": "LTR",
+    "outcome": "added",
+    "id": "en17-0002"
+  },
+  {
+    "line": 13,
+    "code": "ILU3000",
+    "outcome": "candidate"
+  },
+  {
+    "line": 14,
+    "code": "BAE",
+    "outcome": "added",
+    "id": "en17-0003"
+  },
+  {
+    "line": 15,
+    "code": "GF",
+    "outcome": "added",
+    "id": "en17-0004"
+  },
+  {
+    "line": 16,
+    "code": "BF",
+    "outcome": "added",
+    "id": "en17-0005"
+  },
+  {
+    "line": 17,
+    "code": "EX",
+    "outcome": "added",
+    "id": "en17-0006"
+  },
+  {
+    "line": 18,
+    "code": "FaTH",
+    "outcome": "candidate"
+  },
+  {
+    "line": 19,
+    "code": "HAK",
+    "outcome": "added",
+    "id": "en17-0007"
+  },
+  {
+    "line": 20,
+    "code": "ILTTMYS",
+    "outcome": "candidate"
+  },
+  {
+    "line": 21,
+    "code": "IMUS",
+    "outcome": "candidate"
+  },
+  {
+    "line": 22,
+    "code": "ITALY",
+    "outcome": "candidate"
+  },
+  {
+    "line": 28,
+    "code": "gonna",
+    "outcome": "added",
+    "id": "en17-0008"
+  },
+  {
+    "line": 29,
+    "code": "wanna",
+    "outcome": "added",
+    "id": "en17-0009"
+  },
+  {
+    "line": 30,
+    "code": "gotta",
+    "outcome": "added",
+    "id": "en17-0010"
+  },
+  {
+    "line": 31,
+    "code": "gimme",
+    "outcome": "added",
+    "id": "en17-0011"
+  },
+  {
+    "line": 32,
+    "code": "kinda",
+    "outcome": "added",
+    "id": "en17-0012"
+  },
+  {
+    "line": 33,
+    "code": "lemme",
+    "outcome": "added",
+    "id": "en17-0013"
+  },
+  {
+    "line": 34,
+    "code": "Init",
+    "outcome": "candidate"
+  },
+  {
+    "line": 35,
+    "code": "AKA",
+    "outcome": "linked",
+    "id": "A-2"
+  },
+  {
+    "line": 36,
+    "code": "ASAP",
+    "outcome": "linked",
+    "id": "c100k-00499"
+  },
+  {
+    "line": 37,
+    "code": "TGIF",
+    "outcome": "added",
+    "id": "en17-0014"
+  },
+  {
+    "line": 38,
+    "code": "BTW",
+    "outcome": "linked",
+    "id": "c100k-00494"
+  },
+  {
+    "line": 39,
+    "code": "BRB",
+    "outcome": "linked",
+    "id": "B-2"
+  },
+  {
+    "line": 40,
+    "code": "OMG",
+    "outcome": "linked",
+    "id": "O-16"
+  },
+  {
+    "line": 41,
+    "code": "WTH",
+    "outcome": "added",
+    "id": "en17-0015"
+  },
+  {
+    "line": 42,
+    "code": "GN",
+    "outcome": "linked",
+    "id": "c100k-00516"
+  },
+  {
+    "line": 43,
+    "code": "LOL",
+    "outcome": "linked",
+    "id": "L-3"
+  },
+  {
+    "line": 44,
+    "code": "SUP",
+    "outcome": "added",
+    "id": "en17-0016"
+  },
+  {
+    "line": 45,
+    "code": "TY",
+    "outcome": "linked",
+    "id": "T-19"
+  },
+  {
+    "line": 46,
+    "code": "NP",
+    "outcome": "linked",
+    "id": "c100k-00512"
+  },
+  {
+    "line": 47,
+    "code": "IDC",
+    "outcome": "linked",
+    "id": "c100k-00492"
+  },
+  {
+    "line": 48,
+    "code": "IKR",
+    "outcome": "linked",
+    "id": "c100k-00493"
+  },
+  {
+    "line": 49,
+    "code": "LMK",
+    "outcome": "added",
+    "id": "en17-0017"
+  },
+  {
+    "line": 50,
+    "code": "IRL",
+    "outcome": "linked",
+    "id": "c100k-00488"
+  },
+  {
+    "line": 51,
+    "code": "IAC",
+    "outcome": "added",
+    "id": "en17-0018"
+  },
+  {
+    "line": 52,
+    "code": "JIC",
+    "outcome": "added",
+    "id": "en17-0019"
+  },
+  {
+    "line": 53,
+    "code": "AMA",
+    "outcome": "linked",
+    "id": "c100k-00472"
+  },
+  {
+    "line": 54,
+    "code": "B/C",
+    "outcome": "added",
+    "id": "en17-0020"
+  },
+  {
+    "line": 55,
+    "code": "TTYLT",
+    "outcome": "candidate"
+  },
+  {
+    "line": 56,
+    "code": "PCM",
+    "outcome": "added",
+    "id": "en17-0021"
+  },
+  {
+    "line": 57,
+    "code": "TBC",
+    "outcome": "added",
+    "id": "en17-0022"
+  },
+  {
+    "line": 58,
+    "code": "YW",
+    "outcome": "linked",
+    "id": "c100k-00511"
+  },
+  {
+    "line": 59,
+    "code": "N/A",
+    "outcome": "added",
+    "id": "en17-0023"
+  },
+  {
+    "line": 60,
+    "code": "TC",
+    "outcome": "linked",
+    "id": "T-8"
+  },
+  {
+    "line": 61,
+    "code": "B4N",
+    "outcome": "linked",
+    "id": "B-11"
+  },
+  {
+    "line": 62,
+    "code": "PPL",
+    "outcome": "added",
+    "id": "en17-0024"
+  },
+  {
+    "line": 63,
+    "code": "BRO",
+    "outcome": "added",
+    "id": "en17-0025"
+  },
+  {
+    "line": 64,
+    "code": "TMRM",
+    "outcome": "candidate"
+  },
+  {
+    "line": 65,
+    "code": "SOL",
+    "outcome": "candidate"
+  },
+  {
+    "line": 66,
+    "code": "SRSLY",
+    "outcome": "added",
+    "id": "en17-0026"
+  },
+  {
+    "line": 67,
+    "code": "TBH",
+    "outcome": "linked",
+    "id": "c100k-00490"
+  },
+  {
+    "line": 68,
+    "code": "PLS",
+    "outcome": "linked",
+    "id": "c100k-00543"
+  },
+  {
+    "line": 69,
+    "code": "OMW",
+    "outcome": "linked",
+    "id": "c100k-00517"
+  },
+  {
+    "line": 70,
+    "code": "NVM",
+    "outcome": "linked",
+    "id": "N-15"
+  },
+  {
+    "line": 71,
+    "code": "NM",
+    "outcome": "added",
+    "id": "en17-0027"
+  },
+  {
+    "line": 72,
+    "code": "L8R",
+    "outcome": "added",
+    "id": "en17-0028"
+  },
+  {
+    "line": 73,
+    "code": "DM",
+    "outcome": "linked",
+    "id": "c100k-00451"
+  },
+  {
+    "line": 74,
+    "code": "SIS",
+    "outcome": "added",
+    "id": "en17-0029"
+  },
+  {
+    "line": 75,
+    "code": "IOW",
+    "outcome": "added",
+    "id": "en17-0030"
+  },
+  {
+    "line": 76,
+    "code": "TYT",
+    "outcome": "added",
+    "id": "en17-0031"
+  },
+  {
+    "line": 77,
+    "code": "ORLY",
+    "outcome": "added",
+    "id": "en17-0032"
+  },
+  {
+    "line": 78,
+    "code": "TMI",
+    "outcome": "added",
+    "id": "en17-0033"
+  },
+  {
+    "line": 79,
+    "code": "CU",
+    "outcome": "added",
+    "id": "en17-0034"
+  },
+  {
+    "line": 80,
+    "code": "GG",
+    "outcome": "linked",
+    "id": "G-24"
+  },
+  {
+    "line": 81,
+    "code": "WO",
+    "outcome": "candidate"
+  },
+  {
+    "line": 82,
+    "code": "TBA",
+    "outcome": "added",
+    "id": "en17-0035"
+  },
+  {
+    "line": 83,
+    "code": "NMJC",
+    "outcome": "added",
+    "id": "en17-0036"
+  },
+  {
+    "line": 84,
+    "code": "JK",
+    "outcome": "added",
+    "id": "en17-0037"
+  },
+  {
+    "line": 85,
+    "code": "ANW",
+    "outcome": "added",
+    "id": "en17-0038"
+  },
+  {
+    "line": 86,
+    "code": "msg",
+    "outcome": "added",
+    "id": "en17-0039"
+  },
+  {
+    "line": 87,
+    "code": "ASIC",
+    "outcome": "candidate"
+  },
+  {
+    "line": 88,
+    "code": "TIA",
+    "outcome": "linked",
+    "id": "T-7"
+  },
+  {
+    "line": 89,
+    "code": "G2B",
+    "outcome": "candidate"
+  },
+  {
+    "line": 90,
+    "code": "CTN",
+    "outcome": "added",
+    "id": "en17-0040"
+  },
+  {
+    "line": 91,
+    "code": "GJ",
+    "outcome": "linked",
+    "id": "G-5"
+  },
+  {
+    "line": 92,
+    "code": "txt",
+    "outcome": "added",
+    "id": "en17-0041"
+  },
+  {
+    "line": 93,
+    "code": "W/E",
+    "outcome": "added",
+    "id": "en17-0042"
+  },
+  {
+    "line": 99,
+    "code": "BFF",
+    "outcome": "linked",
+    "id": "c100k-00479"
+  },
+  {
+    "line": 100,
+    "code": "BT",
+    "outcome": "candidate"
+  },
+  {
+    "line": 101,
+    "code": "CUL",
+    "outcome": "candidate"
+  },
+  {
+    "line": 102,
+    "code": "Cuz",
+    "outcome": "added",
+    "id": "en17-0043"
+  },
+  {
+    "line": 103,
+    "code": "DIKU",
+    "outcome": "added",
+    "id": "en17-0044"
+  },
+  {
+    "line": 104,
+    "code": "DND",
+    "outcome": "added",
+    "id": "en17-0045"
+  },
+  {
+    "line": 105,
+    "code": "BBL",
+    "outcome": "linked",
+    "id": "B-7"
+  },
+  {
+    "line": 106,
+    "code": "b4",
+    "outcome": "linked",
+    "id": "B-13"
+  },
+  {
+    "line": 107,
+    "code": "ATM",
+    "outcome": "added",
+    "id": "en17-0046"
+  },
+  {
+    "line": 108,
+    "code": "AFAIK",
+    "outcome": "linked",
+    "id": "c100k-00486"
+  },
+  {
+    "line": 109,
+    "code": "AFAICT",
+    "outcome": "linked",
+    "id": "A-4"
+  },
+  {
+    "line": 110,
+    "code": "AFAIC",
+    "outcome": "added",
+    "id": "en17-0047"
+  },
+  {
+    "line": 111,
+    "code": "ADN",
+    "outcome": "added",
+    "id": "en17-0048"
+  },
+  {
+    "line": 112,
+    "code": "ABT",
+    "outcome": "added",
+    "id": "en17-0049"
+  },
+  {
+    "line": 113,
+    "code": "4EAE",
+    "outcome": "candidate"
+  },
+  {
+    "line": 114,
+    "code": "2nite",
+    "outcome": "added",
+    "id": "en17-0050"
+  },
+  {
+    "line": 115,
+    "code": "2moro",
+    "outcome": "added",
+    "id": "en17-0051"
+  },
+  {
+    "line": 116,
+    "code": "2day",
+    "outcome": "added",
+    "id": "en17-0052"
+  },
+  {
+    "line": 117,
+    "code": "DWBH",
+    "outcome": "added",
+    "id": "en17-0053"
+  },
+  {
+    "line": 118,
+    "code": "EOS",
+    "outcome": "added",
+    "id": "en17-0054"
+  },
+  {
+    "line": 119,
+    "code": "F2F",
+    "outcome": "added",
+    "id": "en17-0055"
+  },
+  {
+    "line": 120,
+    "code": "FB",
+    "outcome": "added",
+    "id": "en17-0056"
+  },
+  {
+    "line": 121,
+    "code": "IMHO",
+    "outcome": "linked",
+    "id": "home-12"
+  },
+  {
+    "line": 122,
+    "code": "IMMD",
+    "outcome": "added",
+    "id": "en17-0057"
+  },
+  {
+    "line": 123,
+    "code": "IG",
+    "outcome": "added",
+    "id": "en17-0058"
+  },
+  {
+    "line": 124,
+    "code": "IIRC",
+    "outcome": "added",
+    "id": "en17-0059"
+  },
+  {
+    "line": 125,
+    "code": "IDK",
+    "outcome": "linked",
+    "id": "c100k-00491"
+  },
+  {
+    "line": 126,
+    "code": "IC",
+    "outcome": "linked",
+    "id": "I-9"
+  },
+  {
+    "line": 127,
+    "code": "ICYMI",
+    "outcome": "linked",
+    "id": "c100k-00484"
+  },
+  {
+    "line": 128,
+    "code": "HTH",
+    "outcome": "added",
+    "id": "en17-0060"
+  },
+  {
+    "line": 129,
+    "code": "HRU",
+    "outcome": "added",
+    "id": "en17-0061"
+  },
+  {
+    "line": 130,
+    "code": "HMU",
+    "outcome": "added",
+    "id": "en17-0062"
+  },
+  {
+    "line": 131,
+    "code": "HBU",
+    "outcome": "linked",
+    "id": "c100k-00497"
+  },
+  {
+    "line": 132,
+    "code": "HPBD",
+    "outcome": "candidate"
+  },
+  {
+    "line": 133,
+    "code": "Gr8",
+    "outcome": "added",
+    "id": "en17-0063"
+  },
+  {
+    "line": 134,
+    "code": "GM",
+    "outcome": "linked",
+    "id": "c100k-00515"
+  },
+  {
+    "line": 135,
+    "code": "GTR",
+    "outcome": "candidate"
+  },
+  {
+    "line": 136,
+    "code": "HB",
+    "outcome": "candidate"
+  },
+  {
+    "line": 137,
+    "code": "HAND",
+    "outcome": "linked",
+    "id": "H-4"
+  },
+  {
+    "line": 138,
+    "code": "GA",
+    "outcome": "linked",
+    "id": "G-7"
+  },
+  {
+    "line": 139,
+    "code": "FITB",
+    "outcome": "added",
+    "id": "en17-0064"
+  },
+  {
+    "line": 140,
+    "code": "YOLO",
+    "outcome": "added",
+    "id": "en17-0065"
+  },
+  {
+    "line": 141,
+    "code": "OP",
+    "outcome": "linked",
+    "id": "c100k-00482"
+  },
+  {
+    "line": 142,
+    "code": "PM",
+    "outcome": "linked",
+    "id": "P-2"
+  },
+  {
+    "line": 143,
+    "code": "AF",
+    "outcome": "linked",
+    "id": "c100k-00501"
+  },
+  {
+    "line": 144,
+    "code": "Comt",
+    "outcome": "candidate"
+  },
+  {
+    "line": 145,
+    "code": "ROFL",
+    "outcome": "linked",
+    "id": "c100k-00506"
+  },
+  {
+    "line": 146,
+    "code": "LMAO",
+    "outcome": "linked",
+    "id": "c100k-00507"
+  },
+  {
+    "line": 147,
+    "code": "NC",
+    "outcome": "added",
+    "id": "en17-0066"
+  },
+  {
+    "line": 148,
+    "code": "OT",
+    "outcome": "added",
+    "id": "en17-0067"
+  },
+  {
+    "line": 154,
+    "code": "B.A",
+    "outcome": "added",
+    "id": "en17-0068"
+  },
+  {
+    "line": 155,
+    "code": "CFO",
+    "outcome": "linked",
+    "id": "exp-0192"
+  },
+  {
+    "line": 156,
+    "code": "CMO",
+    "outcome": "linked",
+    "id": "exp-0196"
+  },
+  {
+    "line": 157,
+    "code": "CEO",
+    "outcome": "linked",
+    "id": "exp-0191"
+  },
+  {
+    "line": 158,
+    "code": "VIP",
+    "outcome": "added",
+    "id": "en17-0069"
+  },
+  {
+    "line": 159,
+    "code": "M.Phil",
+    "outcome": "added",
+    "id": "en17-0070"
+  },
+  {
+    "line": 159,
+    "code": "MPhil",
+    "outcome": "linked",
+    "id": "en17-0070"
+  },
+  {
+    "line": 160,
+    "code": "PhD",
+    "outcome": "added",
+    "id": "en17-0071"
+  },
+  {
+    "line": 161,
+    "code": "JD",
+    "outcome": "added",
+    "id": "en17-0072"
+  },
+  {
+    "line": 162,
+    "code": "PA",
+    "outcome": "added",
+    "id": "en17-0073"
+  },
+  {
+    "line": 163,
+    "code": "PR",
+    "outcome": "added",
+    "id": "en17-0074"
+  },
+  {
+    "line": 164,
+    "code": "HR",
+    "outcome": "linked",
+    "id": "exp-0214"
+  },
+  {
+    "line": 165,
+    "code": "MD",
+    "outcome": "added",
+    "id": "en17-0075"
+  },
+  {
+    "line": 166,
+    "code": "DJ",
+    "outcome": "added",
+    "id": "en17-0076"
+  },
+  {
+    "line": 167,
+    "code": "PG",
+    "outcome": "added",
+    "id": "en17-0077"
+  },
+  {
+    "line": 168,
+    "code": "B.S",
+    "outcome": "added",
+    "id": "en17-0078"
+  },
+  {
+    "line": 169,
+    "code": "MBA",
+    "outcome": "added",
+    "id": "en17-0079"
+  },
+  {
+    "line": 170,
+    "code": "M.A",
+    "outcome": "added",
+    "id": "en17-0080"
+  },
+  {
+    "line": 171,
+    "code": "MD",
+    "outcome": "added",
+    "id": "en17-0081"
+  },
+  {
+    "line": 172,
+    "code": "EVP",
+    "outcome": "added",
+    "id": "en17-0082"
+  },
+  {
+    "line": 173,
+    "code": "SVP",
+    "outcome": "added",
+    "id": "en17-0083"
+  },
+  {
+    "line": 174,
+    "code": "VP",
+    "outcome": "added",
+    "id": "en17-0084"
+  },
+  {
+    "line": 175,
+    "code": "vet.",
+    "outcome": "added",
+    "id": "en17-0085"
+  },
+  {
+    "line": 175,
+    "code": "vet.",
+    "outcome": "added",
+    "id": "en17-0086"
+  },
+  {
+    "line": 176,
+    "code": "PIC",
+    "outcome": "added",
+    "id": "en17-0087"
+  },
+  {
+    "line": 182,
+    "code": "approx.",
+    "outcome": "added",
+    "id": "en17-0088"
+  },
+  {
+    "line": 183,
+    "code": "ATM",
+    "outcome": "added",
+    "id": "en17-0089"
+  },
+  {
+    "line": 184,
+    "code": "ESL",
+    "outcome": "added",
+    "id": "en17-0090"
+  },
+  {
+    "line": 184,
+    "code": "EFL",
+    "outcome": "added",
+    "id": "en17-0091"
+  },
+  {
+    "line": 185,
+    "code": "ID",
+    "outcome": "added",
+    "id": "en17-0092"
+  },
+  {
+    "line": 186,
+    "code": "IQ",
+    "outcome": "added",
+    "id": "en17-0093"
+  },
+  {
+    "line": 187,
+    "code": "GMO",
+    "outcome": "linked",
+    "id": "c100k-00199"
+  },
+  {
+    "line": 188,
+    "code": "PC",
+    "outcome": "added",
+    "id": "en17-0094"
+  },
+  {
+    "line": 189,
+    "code": "FYI",
+    "outcome": "linked",
+    "id": "c100k-00487"
+  },
+  {
+    "line": 190,
+    "code": "SOS",
+    "outcome": "added",
+    "id": "en17-0095"
+  },
+  {
+    "line": 191,
+    "code": "AWOL",
+    "outcome": "added",
+    "id": "en17-0096"
+  },
+  {
+    "line": 192,
+    "code": "MIA",
+    "outcome": "added",
+    "id": "en17-0097"
+  },
+  {
+    "line": 193,
+    "code": "POW",
+    "outcome": "added",
+    "id": "en17-0098"
+  },
+  {
+    "line": 194,
+    "code": "HQ",
+    "outcome": "added",
+    "id": "en17-0099"
+  },
+  {
+    "line": 195,
+    "code": "ER",
+    "outcome": "added",
+    "id": "en17-0100"
+  },
+  {
+    "line": 196,
+    "code": "OCD",
+    "outcome": "added",
+    "id": "en17-0101"
+  },
+  {
+    "line": 197,
+    "code": "NEET",
+    "outcome": "added",
+    "id": "en17-0102"
+  },
+  {
+    "line": 198,
+    "code": "EDM",
+    "outcome": "added",
+    "id": "en17-0103"
+  },
+  {
+    "line": 199,
+    "code": "LGBT",
+    "outcome": "linked",
+    "id": "L-1"
+  },
+  {
+    "line": 200,
+    "code": "CC",
+    "outcome": "added",
+    "id": "en17-0104"
+  },
+  {
+    "line": 200,
+    "code": "BCC",
+    "outcome": "added",
+    "id": "en17-0105"
+  },
+  {
+    "line": 201,
+    "code": "DOA",
+    "outcome": "added",
+    "id": "en17-0106"
+  },
+  {
+    "line": 202,
+    "code": "appt.",
+    "outcome": "added",
+    "id": "en17-0107"
+  },
+  {
+    "line": 203,
+    "code": "apt.",
+    "outcome": "added",
+    "id": "en17-0108"
+  },
+  {
+    "line": 204,
+    "code": "B.Y.O.B",
+    "outcome": "added",
+    "id": "en17-0109"
+  },
+  {
+    "line": 205,
+    "code": "dept.",
+    "outcome": "added",
+    "id": "en17-0110"
+  },
+  {
+    "line": 206,
+    "code": "AD",
+    "outcome": "linked",
+    "id": "c100k-00317"
+  },
+  {
+    "line": 206,
+    "code": "CE",
+    "outcome": "linked",
+    "id": "c100k-00315"
+  },
+  {
+    "line": 207,
+    "code": "BC",
+    "outcome": "linked",
+    "id": "c100k-00316"
+  },
+  {
+    "line": 207,
+    "code": "BCE",
+    "outcome": "linked",
+    "id": "c100k-00314"
+  },
+  {
+    "line": 208,
+    "code": "i.e.",
+    "outcome": "added",
+    "id": "en17-0111"
+  },
+  {
+    "line": 209,
+    "code": "e.g.",
+    "outcome": "added",
+    "id": "en17-0112"
+  },
+  {
+    "line": 210,
+    "code": "D.I.Y.",
+    "outcome": "added",
+    "id": "en17-0113"
+  },
+  {
+    "line": 211,
+    "code": "Est.",
+    "outcome": "added",
+    "id": "en17-0114"
+  },
+  {
+    "line": 212,
+    "code": "E.T.A",
+    "outcome": "linked",
+    "id": "E-1"
+  },
+  {
+    "line": 213,
+    "code": "FAQ",
+    "outcome": "linked",
+    "id": "c100k-00595"
+  },
+  {
+    "line": 214,
+    "code": "min.",
+    "outcome": "added",
+    "id": "en17-0115"
+  },
+  {
+    "line": 214,
+    "code": "min.",
+    "outcome": "added",
+    "id": "en17-0116"
+  },
+  {
+    "line": 215,
+    "code": "RIP",
+    "outcome": "linked",
+    "id": "c100k-00504"
+  },
+  {
+    "line": 216,
+    "code": "Misc.",
+    "outcome": "added",
+    "id": "en17-0117"
+  },
+  {
+    "line": 217,
+    "code": "No.",
+    "outcome": "added",
+    "id": "en17-0118"
+  },
+  {
+    "line": 218,
+    "code": "P.S.",
+    "outcome": "added",
+    "id": "en17-0119"
+  },
+  {
+    "line": 219,
+    "code": "Tel.",
+    "outcome": "added",
+    "id": "en17-0120"
+  },
+  {
+    "line": 220,
+    "code": "temp",
+    "outcome": "added",
+    "id": "en17-0121"
+  },
+  {
+    "line": 220,
+    "code": "temp",
+    "outcome": "added",
+    "id": "en17-0122"
+  },
+  {
+    "line": 221,
+    "code": "vs",
+    "outcome": "added",
+    "id": "en17-0123"
+  },
+  {
+    "line": 222,
+    "code": "Q&A",
+    "outcome": "added",
+    "id": "en17-0124"
+  },
+  {
+    "line": 223,
+    "code": "VAT",
+    "outcome": "linked",
+    "id": "exp-0207"
+  },
+  {
+    "line": 224,
+    "code": "GDP",
+    "outcome": "linked",
+    "id": "exp-0202"
+  },
+  {
+    "line": 225,
+    "code": "DOB",
+    "outcome": "added",
+    "id": "en17-0125"
+  },
+  {
+    "line": 231,
+    "code": "AFC",
+    "outcome": "added",
+    "id": "en17-0126"
+  },
+  {
+    "line": 232,
+    "code": "APEC",
+    "outcome": "linked",
+    "id": "exp-0224"
+  },
+  {
+    "line": 233,
+    "code": "ASEAN",
+    "outcome": "linked",
+    "id": "exp-0222"
+  },
+  {
+    "line": 234,
+    "code": "CIA",
+    "outcome": "added",
+    "id": "en17-0127"
+  },
+  {
+    "line": 235,
+    "code": "FAO",
+    "outcome": "linked",
+    "id": "c100k-00253"
+  },
+  {
+    "line": 236,
+    "code": "FBI",
+    "outcome": "added",
+    "id": "en17-0128"
+  },
+  {
+    "line": 237,
+    "code": "IAEA",
+    "outcome": "added",
+    "id": "en17-0129"
+  },
+  {
+    "line": 238,
+    "code": "ICC",
+    "outcome": "added",
+    "id": "en17-0130"
+  },
+  {
+    "line": 239,
+    "code": "IMF",
+    "outcome": "linked",
+    "id": "exp-0225"
+  },
+  {
+    "line": 240,
+    "code": "OECD",
+    "outcome": "added",
+    "id": "en17-0131"
+  },
+  {
+    "line": 241,
+    "code": "OPEC",
+    "outcome": "added",
+    "id": "en17-0132"
+  },
+  {
+    "line": 242,
+    "code": "UEFA",
+    "outcome": "added",
+    "id": "en17-0133"
+  },
+  {
+    "line": 243,
+    "code": "UN",
+    "outcome": "linked",
+    "id": "exp-0219"
+  },
+  {
+    "line": 244,
+    "code": "UNESCO",
+    "outcome": "linked",
+    "id": "exp-0220"
+  },
+  {
+    "line": 245,
+    "code": "UNICEF",
+    "outcome": "linked",
+    "id": "exp-0221"
+  },
+  {
+    "line": 246,
+    "code": "WB",
+    "outcome": "added",
+    "id": "en17-0134"
+  },
+  {
+    "line": 247,
+    "code": "WTO",
+    "outcome": "linked",
+    "id": "exp-0217"
+  },
+  {
+    "line": 248,
+    "code": "WHO",
+    "outcome": "linked",
+    "id": "exp-0218"
+  }
+]

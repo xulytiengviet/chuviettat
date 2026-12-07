@@ -1,0 +1,242 @@
+[
+  {
+    "code": "LUWAMH",
+    "en": "love you with all my heart",
+    "vi": "Yêu bằng cả trái tim",
+    "category": "Tình yêu – giao tiếp",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 10
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  },
+  {
+    "code": "ILU3000",
+    "en": "I love you 3000",
+    "vi": "Yêu bạn 3000",
+    "category": "Tình yêu – giao tiếp",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 13
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  },
+  {
+    "code": "FaTH",
+    "en": "first and trusted husband",
+    "vi": "Người chồng đầu tiên và đáng tin",
+    "category": "Tình yêu – giao tiếp",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 18
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  },
+  {
+    "code": "ILTTMYS",
+    "en": "I love things that make you smile",
+    "vi": "Tôi yêu những điều khiến bạn mỉm cười",
+    "category": "Tình yêu – giao tiếp",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 20
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  },
+  {
+    "code": "IMUS",
+    "en": "I miss you, sweetheart",
+    "vi": "Nhớ em yêu",
+    "category": "Tình yêu – giao tiếp",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 21
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  },
+  {
+    "code": "ITALY",
+    "en": "I trust and love you",
+    "vi": "Tôi tin và yêu bạn",
+    "category": "Tình yêu – giao tiếp",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 22
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  },
+  {
+    "code": "Init",
+    "en": "isn't it?",
+    "vi": "Phải không",
+    "category": "Tin nhắn – teencode",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 34
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  },
+  {
+    "code": "TTYLT",
+    "en": "talk to you later",
+    "vi": "Nói chuyện sau",
+    "category": "Tin nhắn – teencode",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 55
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  },
+  {
+    "code": "TMRM",
+    "en": "tomorrow",
+    "vi": "Ngày mai",
+    "category": "Tin nhắn – teencode",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 64
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  },
+  {
+    "code": "SOL",
+    "en": "soon or later",
+    "vi": "Không sớm thì muộn",
+    "category": "Tin nhắn – teencode",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 65
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  },
+  {
+    "code": "WO",
+    "en": "without",
+    "vi": "Không có",
+    "category": "Tin nhắn – teencode",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 81
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  },
+  {
+    "code": "ASIC",
+    "en": "as soon as I can",
+    "vi": "Sớm nhất tôi có thể",
+    "category": "Tin nhắn – teencode",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 87
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  },
+  {
+    "code": "G2B",
+    "en": "go to bed",
+    "vi": "Đi ngủ",
+    "category": "Tin nhắn – teencode",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 89
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  },
+  {
+    "code": "BT",
+    "en": "but",
+    "vi": "Nhưng",
+    "category": "Mạng xã hội",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 100
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  },
+  {
+    "code": "CUL",
+    "en": "see you later",
+    "vi": "Gặp lại sau",
+    "category": "Mạng xã hội",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 101
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  },
+  {
+    "code": "4EAE",
+    "en": "forever and ever",
+    "vi": "Mãi mãi",
+    "category": "Mạng xã hội",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 113
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  },
+  {
+    "code": "HPBD",
+    "en": "happy birthday",
+    "vi": "Chúc mừng sinh nhật",
+    "category": "Mạng xã hội",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 132
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  },
+  {
+    "code": "GTR",
+    "en": "getting ready",
+    "vi": "Đang chuẩn bị",
+    "category": "Mạng xã hội",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 135
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  },
+  {
+    "code": "HB",
+    "en": "hurry back",
+    "vi": "Mau quay lại",
+    "category": "Mạng xã hội",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 136
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  },
+  {
+    "code": "Comt",
+    "en": "comment",
+    "vi": "Bình luận",
+    "category": "Mạng xã hội",
+    "evidence": {
+      "id": "english-paste-20261207",
+      "line": 144
+    },
+    "status": "candidate",
+    "reason": "dạng ít rõ hoặc cần xác minh cách dùng"
+  }
+]
