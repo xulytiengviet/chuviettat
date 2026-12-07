@@ -1,34 +1,9 @@
-const {test}=require('node:test');
-const assert=require('node:assert/strict');
-const fs=require('node:fs');
-const path=require('node:path');
-const vm=require('node:vm');
-const html=fs.readFileSync(path.join(__dirname,'..','index.html'),'utf8');
-test('document metadata and offline structure',()=>{
- assert.match(html,/<html lang="vi">/);
- assert.match(html,/<meta charset="utf-8">/);
- assert.match(html,/<meta name="viewport"/);
- assert.doesNotMatch(html,/<(?:img|iframe|svg|canvas|video|object|embed)\b/i);
- assert.doesNotMatch(html,/<script[^>]+src\s*=|<link[^>]+rel=["']stylesheet/i);
- assert.doesNotMatch(html.match(/<style>([\s\S]*?)<\/style>/)[1],/url\s*\(/i);
-});
-test('archive records, ambiguous entries and historical counts',()=>{
- assert.equal((html.match(/<tr data-record/g)||[]).length,24);
- assert.equal((html.match(/data-source="CVT mới \/ hay nhất"/g)||[]).length,7);
- assert.equal((html.match(/data-source="Ví dụ trong nguồn"/g)||[]).length,7);
- assert.equal((html.match(/data-source="Thống kê \(chưa có nghĩa\)"/g)||[]).length,10);
- for(const [code,n] of [['USHR',8],['09-A-CDA',7],['t1/2',4],['ty',4],['∞mol',2],[':-]',1],['LGBT',1],['09-A-CGH',1],['02-B-C18',0],['04-A-ZPS',0]])assert.ok(html.includes('<tr><th scope="row">'+code+'</th><td>'+n+'</td></tr>'));
- assert.ok(html.includes('Eat Cake Soup'));
- assert.ok(html.includes('Eating fish ball noodles'));
-});
-test('all 26 archival alphabet links and original attribution',()=>{
- for(const c of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ')assert.ok(html.includes('/cvts/search/'+c+'"'));
- assert.ok(html.includes('Copyright © 2015'));
- assert.ok(html.includes('Để đánh giá đúng những vấn đề đặt ra'));
-});
-test('inline script compiles and dynamic entries use textContent',()=>{
- const script=html.match(/<script>([\s\S]*?)<\/script>/)[1];
- assert.doesNotThrow(()=>new vm.Script(script));
- assert.doesNotMatch(script,/\.innerHTML\s*=|\beval\s*\(/);
- assert.match(script,/cell\.textContent=value/);
-});
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto');
+const root=path.join(__dirname,'..'),html=fs.readFileSync(path.join(root,'index.html'),'utf8'),data=JSON.parse(fs.readFileSync(path.join(root,'data/dictionary.json'),'utf8'));
+const ctx=vm.createContext({});vm.runInContext(html.match(/<script id="search-core">([\s\S]*?)<\/script>/)[1],ctx);
+const search=(...args)=>ctx.search(...args);
+test('source integrity, all 450 entries, 89 single fields and 18 source groups',()=>{const expected=['c3c91524bbb4f7ecb586e8cd66dbe4d8cdc3e8f77267b4ea0a4366b796e5936c','05103778855e5f01631b4272c023db68e61e84d2ad90570101c65e72869afe61','50be43f9ea7d3fd8b3dec0c4431977ee399b21e47bc93465b17401a6d0795893'];for(const [i,p] of ['A-G','H-N','O-T'].entries())assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'data',p+'.txt'))).digest('hex'),expected[i]);assert.equal(data.length,450);assert.equal(data.filter(r=>r.single).length,89);assert.equal(new Set(data.map(r=>r.id)).size,450);assert.equal(new Set(data.map(r=>r.id.split('-')[0])).size,18);});
+test('exact match preserves alternate meanings',()=>{for(const [code,n] of [['ATF',3],['AIDS',2],['GSM',2],['EUR',22],['QS',2]])assert.equal(search(data,code,'code','',true).length,n);});
+test('Vietnamese accentless and English reverse search',()=>{assert.ok(search(data,'quyen su dung dat').some(r=>r.code==='QSDĐ'));assert.ok(search(data,'local area network','en').some(r=>r.code==='LAN'));assert.ok(search(data,'bo nho truy cap ngau nhien','vi').some(r=>r.code==='RAM'));});
+test('alphabet, absent entries, punctuation and exact rank',()=>{assert.equal(search(data,'','all','q').length,25);assert.equal(search(data,'zzzzzzzzz').length,0);assert.equal(search(data,'as/l','code','',true)[0].code,'A/S/L');assert.equal(search(data,'HTTP')[0].code,'HTTP');});
+test('static markup, source attribution, no images and script syntax',()=>{assert.equal((html.match(/<tr data-record/g)||[]).length,474);assert.doesNotMatch(html,/<(?:img|iframe|svg|canvas|video|object|embed)\b/i);assert.match(html,/Copyright © 2015/);for(const c of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ')assert.ok(html.includes('/cvts/search/'+c+'"'));for(const m of html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)){assert.doesNotThrow(()=>new vm.Script(m[1]));assert.doesNotMatch(m[1],/\.innerHTML\s*=|\beval\s*\(/);}});

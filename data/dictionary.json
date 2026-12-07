@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "A-1",
+    "code": "Atb",
+    "vi": "chúc mọi điều tốt lành",
+    "en": "all the best",
+    "single": "",
+    "source": "chuviettat_A.txt · 1"
+  },
+  {
+    "id": "A-2",
+    "code": "aka",
+    "vi": "",
+    "en": "",
+    "single": "also known as",
+    "source": "chuviettat_A.txt · 2"
+  },
+  {
+    "id": "A-3",
+    "code": "AFK",
+    "vi": "không ngồi cạnh bàn phím .",
+    "en": "Away from keyboard",
+    "single": "",
+    "source": "chuviettat_A.txt · 3"
+  },
+  {
+    "id": "A-4",
+    "code": "afaict",
+    "vi": "Cho đến tận lúc tôi có thể nói",
+    "en": "as far as I can tell",
+    "single": "",
+    "source": "chuviettat_A.txt · 4"
+  },
+  {
+    "id": "A-5",
+    "code": "ASA",
+    "vi": "Cơ quan tiêu chuẩn quảng cáo",
+    "en": "Advertising Standard Authority",
+    "single": "",
+    "source": "chuviettat_A.txt · 5"
+  },
+  {
+    "id": "A-6",
+    "code": "aamof",
+    "vi": "",
+    "en": "",
+    "single": "asa matter of fact",
+    "source": "chuviettat_A.txt · 6"
+  },
+  {
+    "id": "A-7",
+    "code": "A/S/L",
+    "vi": "tuổi /giới tính /nơi ở",
+    "en": "age/sex/location",
+    "single": "",
+    "source": "chuviettat_A.txt · 7"
+  },
+  {
+    "id": "A-8",
+    "code": "APL",
+    "vi": "Điều khoản cho vay phí tự động",
+    "en": "Automatic premium loan (APL) provision",
+    "single": "",
+    "source": "chuviettat_A.txt · 8"
+  },
+  {
+    "id": "A-9",
+    "code": "AIDS",
+    "vi": "Hội chứng suy giảm miễn dịch mắc phải",
+    "en": "Acquired Immuno Deficiency Syndrom",
+    "single": "",
+    "source": "chuviettat_A.txt · 9"
+  },
+  {
+    "id": "A-10",
+    "code": "AIDS",
+    "vi": "Triệu chứng suy giảm miễn dịch mắc phải",
+    "en": "Acquired Immune Deficiency Syndrome",
+    "single": "",
+    "source": "chuviettat_A.txt · 10"
+  },
+  {
+    "id": "A-11",
+    "code": "AD & D Rider",
+    "vi": "Điều khoản riêng về chết và tổn thất toàn bộ do tai nạn",
+    "en": "acidental death and dismemeberment rider",
+    "single": "",
+    "source": "chuviettat_A.txt · 11"
+  },
+  {
+    "id": "A-12",
+    "code": "AB",
+    "vi": "Bicabonat trong máu",
+    "en": "Anion Bicacbonat",
+    "single": "",
+    "source": "chuviettat_A.txt · 12"
+  },
+  {
+    "id": "A-13",
+    "code": "AYC",
+    "vi": "Kiểm soát sự trệch đường chủ động (xe hơi)",
+    "en": "Active Yaw Control",
+    "single": "",
+    "source": "chuviettat_A.txt · 13"
+  },
+  {
+    "id": "A-14",
+    "code": "AXOD-E",
+    "vi": "Ép truyền lực tự động - kiểm soát điện tử (xe hơi)",
+    "en": "Automatic Overdrive Transaxle - Electronically Controlled",
+    "single": "",
+    "source": "chuviettat_A.txt · 14"
+  },
+  {
+    "id": "A-15",
+    "code": "AXOD",
+    "vi": "Ép truyền lực tự động (xe hơi)",
+    "en": "Automatic Overdrive Transaxle",
+    "single": "",
+    "source": "chuviettat_A.txt · 15"
+  },
+  {
+    "id": "A-16",
+    "code": "AWG",
+    "vi": "(xe hơi)",
+    "en": "American Wire Gage",
+    "single": "",
+    "source": "chuviettat_A.txt · 16"
+  },
+  {
+    "id": "A-17",
+    "code": "AWD",
+    "vi": "Điều khiển mọi bánh (xe hơi)",
+    "en": "All Wheel Drive",
+    "single": "",
+    "source": "chuviettat_A.txt · 17"
+  },
+  {
+    "id": "A-18",
+    "code": "ATX",
+    "vi": "Truyền lực tự động (xe hơi)",
+    "en": "Automatic Transaxle",
+    "single": "",
+    "source": "chuviettat_A.txt · 18"
+  },
+  {
+    "id": "A-19",
+    "code": "ATTS",
+    "vi": "Hệ thống chuyển đổi mômen xoắn tân tiến (xe hơi)",
+    "en": "Advanced Torque Transfer System",
+    "single": "",
+    "source": "chuviettat_A.txt · 19"
+  },
+  {
+    "id": "A-20",
+    "code": "ATM",
+    "vi": "Chế độ khởi động máy kiểm tra (xe hơi)",
+    "en": "Actuator Test Mode",
+    "single": "",
+    "source": "chuviettat_A.txt · 20"
+  },
+  {
+    "id": "A-21",
+    "code": "ATF",
+    "vi": "Bộ chuyển đổi (xe hơi)",
+    "en": "Active Transfer Case",
+    "single": "",
+    "source": "chuviettat_A.txt · 21"
+  },
+  {
+    "id": "A-22",
+    "code": "ATF",
+    "vi": "Dầu/nhớt hộp số tự động (xe hơi)",
+    "en": "Automatic Transmission Fluid",
+    "single": "",
+    "source": "chuviettat_A.txt · 22"
+  },
+  {
+    "id": "A-23",
+    "code": "ATF",
+    "vi": "Bộ chuyển đổi tự động (xe hơi)",
+    "en": "Automatic Transfer Case",
+    "single": "",
+    "source": "chuviettat_A.txt · 23"
+  },
+  {
+    "id": "A-24",
+    "code": "ATDC",
+    "vi": "(xe hơi)",
+    "en": "After Top Dead Center",
+    "single": "",
+    "source": "chuviettat_A.txt · 24"
+  },
+  {
+    "id": "A-25",
+    "code": "ATC",
+    "vi": "Điều chỉnh nhiệt độ tự động (xe hơi)",
+    "en": "Automatic Temperature Control",
+    "single": "",
+    "source": "chuviettat_A.txt · 25"
+  },
+  {
+    "id": "B-1",
+    "code": "By",
+    "vi": "đang bận",
+    "en": "busy",
+    "single": "",
+    "source": "chuviettat_B.txt · 1"
+  },
+  {
+    "id": "B-2",
+    "code": "BRB",
+    "vi": "quay lại ngay đấy",
+    "en": "Be Right Back",
+    "single": "",
+    "source": "chuviettat_B.txt · 2"
+  },
+  {
+    "id": "B-3",
+    "code": "brb",
+    "vi": "",
+    "en": "",
+    "single": "be right back",
+    "source": "chuviettat_B.txt · 3"
+  },
+  {
+    "id": "B-4",
+    "code": "Bion",
+    "vi": "bạn có tin hay không?",
+    "en": "believe or not",
+    "single": "",
+    "source": "chuviettat_B.txt · 4"
+  },
+  {
+    "id": "B-5",
+    "code": "bion",
+    "vi": "tin hoạc không tin",
+    "en": "believe it or not",
+    "single": "",
+    "source": "chuviettat_B.txt · 5"
+  },
+  {
+    "id": "B-6",
+    "code": "bil",
+    "vi": "",
+    "en": "",
+    "single": "brother-in-law",
+    "source": "chuviettat_B.txt · 6"
+  },
+  {
+    "id": "B-7",
+    "code": "bbl",
+    "vi": "",
+    "en": "",
+    "single": "be back later",
+    "source": "chuviettat_B.txt · 7"
+  },
+  {
+    "id": "B-8",
+    "code": "BBL",
+    "vi": "trở lại sau",
+    "en": "Be Back Later",
+    "single": "",
+    "source": "chuviettat_B.txt · 8"
+  },
+  {
+    "id": "B-9",
+    "code": "bbiam",
+    "vi": "",
+    "en": "",
+    "single": "be back in a minute",
+    "source": "chuviettat_B.txt · 9"
+  },
+  {
+    "id": "B-10",
+    "code": "bbfn",
+    "vi": "",
+    "en": "",
+    "single": "bye bye for now",
+    "source": "chuviettat_B.txt · 10"
+  },
+  {
+    "id": "B-11",
+    "code": "b4n",
+    "vi": "tạm biệt",
+    "en": "bye for now",
+    "single": "",
+    "source": "chuviettat_B.txt · 11"
+  },
+  {
+    "id": "B-12",
+    "code": "B4n",
+    "vi": "bây giờ tạm biệt nhé",
+    "en": "bye for now",
+    "single": "",
+    "source": "chuviettat_B.txt · 12"
+  },
+  {
+    "id": "B-13",
+    "code": "b4",
+    "vi": "trước",
+    "en": "before",
+    "single": "",
+    "source": "chuviettat_B.txt · 13"
+  },
+  {
+    "id": "B-14",
+    "code": "b",
+    "vi": "",
+    "en": "",
+    "single": "be/bee",
+    "source": "chuviettat_B.txt · 14"
+  },
+  {
+    "id": "B-15",
+    "code": "BE",
+    "vi": "Kiềm dư (thừa hoặc thiếu)",
+    "en": "Base Excess",
+    "single": "",
+    "source": "chuviettat_B.txt · 15"
+  },
+  {
+    "id": "B-16",
+    "code": "BB",
+    "vi": "Ba zơ đệm (tổng số ba zơ của các hệ đệm của máu)",
+    "en": "Buffer Base",
+    "single": "",
+    "source": "chuviettat_B.txt · 16"
+  },
+  {
+    "id": "B-17",
+    "code": "B.N.A",
+    "vi": "Tên bảng danh pháp thống nhất (ra đời năm 1895)",
+    "en": "Basle Nomina Anatomica",
+    "single": "",
+    "source": "chuviettat_B.txt · 17"
+  },
+  {
+    "id": "B-18",
+    "code": "BZD",
+    "vi": "Ký hiệu tiền tệ BZD ( Dollars)  của Belize",
+    "en": "Belize, Dollars",
+    "single": "",
+    "source": "chuviettat_B.txt · 18"
+  },
+  {
+    "id": "B-19",
+    "code": "BYR",
+    "vi": "Ký hiệu tiền tệ BYR ( Rubles)  của Belarus",
+    "en": "Belarus, Rubles",
+    "single": "",
+    "source": "chuviettat_B.txt · 19"
+  },
+  {
+    "id": "B-20",
+    "code": "BWP",
+    "vi": "Ký hiệu tiền tệ BWP ( Pulas)  của Botswana",
+    "en": "Botswana, Pulas",
+    "single": "",
+    "source": "chuviettat_B.txt · 20"
+  },
+  {
+    "id": "B-21",
+    "code": "BTN",
+    "vi": "Ký hiệu tiền tệ BTN ( Ngultrum)  của Bhutan",
+    "en": "Bhutan, Ngultrum",
+    "single": "",
+    "source": "chuviettat_B.txt · 21"
+  },
+  {
+    "id": "B-22",
+    "code": "BSD",
+    "vi": "Ký hiệu tiền tệ BSD ( Dollars)  của Bahamas",
+    "en": "Bahamas, Dollars",
+    "single": "",
+    "source": "chuviettat_B.txt · 22"
+  },
+  {
+    "id": "B-23",
+    "code": "BRL",
+    "vi": "Ký hiệu tiền tệ BRL ( Real)  của Brazil",
+    "en": "Brazil, Real",
+    "single": "",
+    "source": "chuviettat_B.txt · 23"
+  },
+  {
+    "id": "B-24",
+    "code": "BOB",
+    "vi": "Ký hiệu tiền tệ BOB ( Bolivianos)  của Bolivia",
+    "en": "Bolivia, Bolivianos",
+    "single": "",
+    "source": "chuviettat_B.txt · 24"
+  },
+  {
+    "id": "B-25",
+    "code": "BND",
+    "vi": "Ký hiệu tiền tệ BND ( Dollars)  của Brunei Darussalam",
+    "en": "Brunei Darussalam, Dollars",
+    "single": "",
+    "source": "chuviettat_B.txt · 25"
+  },
+  {
+    "id": "C-1",
+    "code": "cwyl",
+    "vi": "chat với bạn sau nhé",
+    "en": "chat with you later",
+    "single": "",
+    "source": "chuviettat_C.txt · 1"
+  },
+  {
+    "id": "C-2",
+    "code": "cul8r",
+    "vi": "hẹn gặp sau",
+    "en": "see you later",
+    "single": "",
+    "source": "chuviettat_C.txt · 2"
+  },
+  {
+    "id": "C-3",
+    "code": "Cmiiw",
+    "vi": "cứ sửa nếu tôi nói sai .",
+    "en": "correct me if I wrong",
+    "single": "",
+    "source": "chuviettat_C.txt · 3"
+  },
+  {
+    "id": "C-4",
+    "code": "c",
+    "vi": "hiểu",
+    "en": "see/sea",
+    "single": "",
+    "source": "chuviettat_C.txt · 4"
+  },
+  {
+    "id": "C-5",
+    "code": "CI",
+    "vi": "Bảo hiểm bệnh hiểm nghèo",
+    "en": "Critical illness coverage (CI)",
+    "single": "",
+    "source": "chuviettat_C.txt · 5"
+  },
+  {
+    "id": "C-6",
+    "code": "CZK",
+    "vi": "Ký hiệu tiền tệ CZK ( Koruny)  của Czech Republic",
+    "en": "Czech Republic, Koruny",
+    "single": "",
+    "source": "chuviettat_C.txt · 6"
+  },
+  {
+    "id": "C-7",
+    "code": "CYP",
+    "vi": "Ký hiệu tiền tệ CYP ( Pounds)  của Cyprus",
+    "en": "Cyprus, Pounds",
+    "single": "",
+    "source": "chuviettat_C.txt · 7"
+  },
+  {
+    "id": "C-8",
+    "code": "CVE",
+    "vi": "Ký hiệu tiền tệ CVE ( Escudos)  của Cape Verde",
+    "en": "Cape Verde, Escudos",
+    "single": "",
+    "source": "chuviettat_C.txt · 8"
+  },
+  {
+    "id": "C-9",
+    "code": "CUP",
+    "vi": "Ký hiệu tiền tệ CUP ( Pesos)  của Cuba",
+    "en": "Cuba, Pesos",
+    "single": "",
+    "source": "chuviettat_C.txt · 9"
+  },
+  {
+    "id": "C-10",
+    "code": "CRC",
+    "vi": "Ký hiệu tiền tệ CRC ( Colones)  của Costa Rica",
+    "en": "Costa Rica, Colones",
+    "single": "",
+    "source": "chuviettat_C.txt · 10"
+  },
+  {
+    "id": "C-11",
+    "code": "COP",
+    "vi": "Ký hiệu tiền tệ COP ( Pesos)  của Colombia",
+    "en": "Colombia, Pesos",
+    "single": "",
+    "source": "chuviettat_C.txt · 11"
+  },
+  {
+    "id": "C-12",
+    "code": "COLA",
+    "vi": "Quyền lợi bảo hiểm điều chỉnh theo chi phí sinh hoạt.",
+    "en": "Cost of living adjustment (COLA) benefit",
+    "single": "",
+    "source": "chuviettat_C.txt · 12"
+  },
+  {
+    "id": "C-13",
+    "code": "COB",
+    "vi": "Điều khoản kết hợp quyền lợi.",
+    "en": "Coordination of benefit (COB) provision",
+    "single": "",
+    "source": "chuviettat_C.txt · 13"
+  },
+  {
+    "id": "C-14",
+    "code": "CNY",
+    "vi": "Ký hiệu tiền tệ CNY ( Yuan Renminbi)  của China",
+    "en": "China, Yuan Renminbi",
+    "single": "",
+    "source": "chuviettat_C.txt · 14"
+  },
+  {
+    "id": "C-15",
+    "code": "CLP",
+    "vi": "Ký hiệu tiền tệ CLP ( Pesos)  của Chile",
+    "en": "Chile, Pesos",
+    "single": "",
+    "source": "chuviettat_C.txt · 15"
+  },
+  {
+    "id": "C-16",
+    "code": "CLHIA",
+    "vi": "Tổ chức bảo vệ quyền lợi khách hàng bảo hiểm nhân thọ và sức khoẻ Canada",
+    "en": "Canadian life and health insurance compensation corporation (CLHIA)",
+    "single": "",
+    "source": "chuviettat_C.txt · 16"
+  },
+  {
+    "id": "C-17",
+    "code": "CHF",
+    "vi": "Ký hiệu tiền tệ CHF ( Francs)  của Switzerland",
+    "en": "Switzerland, Francs",
+    "single": "",
+    "source": "chuviettat_C.txt · 17"
+  },
+  {
+    "id": "C-18",
+    "code": "CHF",
+    "vi": "Ký hiệu tiền tệ CHF ( Switzerland Francs)  của Liechtenstein",
+    "en": "Liechtenstein, Switzerland Francs",
+    "single": "",
+    "source": "chuviettat_C.txt · 18"
+  },
+  {
+    "id": "C-19",
+    "code": "CCIR",
+    "vi": "Hiệp hội bảo hiểm nhân thọ và sức khoẻ Canada",
+    "en": "Canadian life and Health Insurance Association (CCIR)",
+    "single": "",
+    "source": "chuviettat_C.txt · 19"
+  },
+  {
+    "id": "C-20",
+    "code": "CAD",
+    "vi": "Ký hiệu tiền tệ CAD ( Dollars)  của Canada",
+    "en": "Canada, Dollars",
+    "single": "",
+    "source": "chuviettat_C.txt · 20"
+  },
+  {
+    "id": "C-21",
+    "code": "CW",
+    "vi": "Sóng mang",
+    "en": "Carrier Wawe",
+    "single": "",
+    "source": "chuviettat_C.txt · 21"
+  },
+  {
+    "id": "C-22",
+    "code": "CVT",
+    "vi": "Cơ cấu truyền động bằng đai thang tự động biến tốc vô cấp.",
+    "en": "continuously vriable transmission",
+    "single": "",
+    "source": "chuviettat_C.txt · 22"
+  },
+  {
+    "id": "C-23",
+    "code": "CSS",
+    "vi": "",
+    "en": "",
+    "single": "Cassading Style Sheet",
+    "source": "chuviettat_C.txt · 23"
+  },
+  {
+    "id": "C-24",
+    "code": "CSMA/CD",
+    "vi": "Giao thức truyền tin trên mạng theo phương thức lắng nghe đường truyền mạng để tránh sự đụng độ.",
+    "en": "Carrier Sense Multiple Access with Collision Detection",
+    "single": "",
+    "source": "chuviettat_C.txt · 24"
+  },
+  {
+    "id": "C-25",
+    "code": "CSMA",
+    "vi": "Đa truy nhập cảm nhận sóng mang",
+    "en": "Carrier Sensing Multiple Access",
+    "single": "",
+    "source": "chuviettat_C.txt · 25"
+  },
+  {
+    "id": "D-1",
+    "code": "dwisnwid",
+    "vi": "",
+    "en": "",
+    "single": "do what I say not what I do",
+    "source": "chuviettat_D.txt · 1"
+  },
+  {
+    "id": "D-2",
+    "code": "dtrt",
+    "vi": "",
+    "en": "",
+    "single": "do the right thing",
+    "source": "chuviettat_D.txt · 2"
+  },
+  {
+    "id": "D-3",
+    "code": "Dk",
+    "vi": "không biết",
+    "en": "don’t know",
+    "single": "",
+    "source": "chuviettat_D.txt · 3"
+  },
+  {
+    "id": "D-4",
+    "code": "Dif",
+    "vi": "tự làm đi",
+    "en": "do it yourself",
+    "single": "",
+    "source": "chuviettat_D.txt · 4"
+  },
+  {
+    "id": "D-5",
+    "code": "damhik",
+    "vi": "",
+    "en": "",
+    "single": "don't task me how I know",
+    "source": "chuviettat_D.txt · 5"
+  },
+  {
+    "id": "D-6",
+    "code": "Dur",
+    "vi": "Viết tắt tên thuốc",
+    "en": "Long Duration",
+    "single": "",
+    "source": "chuviettat_D.txt · 6"
+  },
+  {
+    "id": "D-7",
+    "code": "DPSP",
+    "vi": "Chương trình bảo hiểm chia sẻ lợinhuận",
+    "en": "Defferred profit sharing plan (DPSP)",
+    "single": "",
+    "source": "chuviettat_D.txt · 7"
+  },
+  {
+    "id": "D-8",
+    "code": "DD",
+    "vi": "Quyền lợi bảo hiểm cho một số bệnh (chết) hiểm nghèo.",
+    "en": "Dread disease (DD) benefit",
+    "single": "",
+    "source": "chuviettat_D.txt · 8"
+  },
+  {
+    "id": "D-9",
+    "code": "DZD",
+    "vi": "Ký hiệu tiền tệ DZD ( Dinars)  của Algeria",
+    "en": "Algeria, Dinars",
+    "single": "",
+    "source": "chuviettat_D.txt · 9"
+  },
+  {
+    "id": "D-10",
+    "code": "DOP",
+    "vi": "Ký hiệu tiền tệ DOP ( Pesos)  của Dominican Republic",
+    "en": "Dominican Republic, Pesos",
+    "single": "",
+    "source": "chuviettat_D.txt · 10"
+  },
+  {
+    "id": "D-11",
+    "code": "DKK",
+    "vi": "Ký hiệu tiền tệ DKK ( Denmark Kroner)  của Greenland",
+    "en": "Greenland, Denmark Kroner",
+    "single": "",
+    "source": "chuviettat_D.txt · 11"
+  },
+  {
+    "id": "D-12",
+    "code": "DKK",
+    "vi": "Ký hiệu tiền tệ DKK ( Denmark Kroner)  của Faroe Islands",
+    "en": "Faroe Islands, Denmark Kroner",
+    "single": "",
+    "source": "chuviettat_D.txt · 12"
+  },
+  {
+    "id": "D-13",
+    "code": "DKK",
+    "vi": "Ký hiệu tiền tệ DKK ( Kroner)  của Denmark",
+    "en": "Denmark, Kroner",
+    "single": "",
+    "source": "chuviettat_D.txt · 13"
+  },
+  {
+    "id": "D-14",
+    "code": "DJF",
+    "vi": "Ký hiệu tiền tệ DJF ( Francs)  của Djibouti",
+    "en": "Djibouti, Francs",
+    "single": "",
+    "source": "chuviettat_D.txt · 14"
+  },
+  {
+    "id": "D-15",
+    "code": "DVMRP",
+    "vi": "Một giao thức được sử dụng để nhân bản các tuyến đường multicast.",
+    "en": "Distance Vector multicast Routing Protocol",
+    "single": "",
+    "source": "chuviettat_D.txt · 15"
+  },
+  {
+    "id": "D-16",
+    "code": "DVD",
+    "vi": "Ðĩa video kỹ thuật số với sức chứa gấp 14 lần đĩa CD",
+    "en": "Digital Video Disc",
+    "single": "",
+    "source": "chuviettat_D.txt · 16"
+  },
+  {
+    "id": "D-17",
+    "code": "DTD",
+    "vi": "",
+    "en": "",
+    "single": "Document Type Definition",
+    "source": "chuviettat_D.txt · 17"
+  },
+  {
+    "id": "D-18",
+    "code": "dt",
+    "vi": "Dùng để chỉ cách bắn (trò chơi - game)",
+    "en": "double team",
+    "single": "",
+    "source": "chuviettat_D.txt · 18"
+  },
+  {
+    "id": "D-19",
+    "code": "DSS",
+    "vi": "Tiêu chuẩn chữ ký điện tử xác định thuật toán sử dụng cho chữ ký điện tử",
+    "en": "Digital Signature Standard",
+    "single": "",
+    "source": "chuviettat_D.txt · 19"
+  },
+  {
+    "id": "D-20",
+    "code": "DS-O",
+    "vi": "Tốc độ truyền số Bắc Mỹ",
+    "en": "North American Digital Speed",
+    "single": "",
+    "source": "chuviettat_D.txt · 20"
+  },
+  {
+    "id": "D-21",
+    "code": "DSG",
+    "vi": "Hộp điều tốc luân phiên.",
+    "en": "direct shift gearbox",
+    "single": "",
+    "source": "chuviettat_D.txt · 21"
+  },
+  {
+    "id": "D-22",
+    "code": "DSB",
+    "vi": "Những tín hiệu kỹ thuật số từ một vệ tinh",
+    "en": "Digital Satellite Broadcasting",
+    "single": "",
+    "source": "chuviettat_D.txt · 22"
+  },
+  {
+    "id": "D-23",
+    "code": "DSB",
+    "vi": "Hai dải băng (nguyên băng)",
+    "en": "Double Side Band",
+    "single": "",
+    "source": "chuviettat_D.txt · 23"
+  },
+  {
+    "id": "D-24",
+    "code": "DS",
+    "vi": "Tốc độ truyền số Bắc Mỹ",
+    "en": "North American Digital Speed",
+    "single": "",
+    "source": "chuviettat_D.txt · 24"
+  },
+  {
+    "id": "D-25",
+    "code": "DPSK",
+    "vi": "Khoá dịch pha tương đối",
+    "en": "Differential Coherent Psk",
+    "single": "",
+    "source": "chuviettat_D.txt · 25"
+  },
+  {
+    "id": "E-1",
+    "code": "eta",
+    "vi": "",
+    "en": "",
+    "single": "estimated time of arrival",
+    "source": "chuviettat_E.txt · 1"
+  },
+  {
+    "id": "E-2",
+    "code": "EFT",
+    "vi": "Phương pháp chuyển tiền điện tử",
+    "en": "Electronic Funds Transfer",
+    "single": "",
+    "source": "chuviettat_E.txt · 2"
+  },
+  {
+    "id": "E-3",
+    "code": "EEG",
+    "vi": "Chụp rơn-gen não điện tử” hoặc chụp tia X não điện tử",
+    "en": "Electro-Encephalograhp",
+    "single": "",
+    "source": "chuviettat_E.txt · 3"
+  },
+  {
+    "id": "E-4",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của Vatican City (The Holy See)",
+    "en": "Vatican City (The Holy See), Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 4"
+  },
+  {
+    "id": "E-5",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của Spain",
+    "en": "Spain, Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 5"
+  },
+  {
+    "id": "E-6",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của San Marino",
+    "en": "San Marino, Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 6"
+  },
+  {
+    "id": "E-7",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của Réunion",
+    "en": "Réunion, Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 7"
+  },
+  {
+    "id": "E-8",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của Portugal",
+    "en": "Portugal, Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 8"
+  },
+  {
+    "id": "E-9",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của Netherlands",
+    "en": "Netherlands, Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 9"
+  },
+  {
+    "id": "E-10",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của Monaco",
+    "en": "Monaco, Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 10"
+  },
+  {
+    "id": "E-11",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của Mayotte",
+    "en": "Mayotte, Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 11"
+  },
+  {
+    "id": "E-12",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của Martinique",
+    "en": "Martinique, Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 12"
+  },
+  {
+    "id": "E-13",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của Madeira Islands",
+    "en": "Madeira Islands, Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 13"
+  },
+  {
+    "id": "E-14",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của Luxembourg",
+    "en": "Luxembourg, Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 14"
+  },
+  {
+    "id": "E-15",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của Italy",
+    "en": "Italy, Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 15"
+  },
+  {
+    "id": "E-16",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của Ireland (Eire)",
+    "en": "Ireland (Eire), Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 16"
+  },
+  {
+    "id": "E-17",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của Greece",
+    "en": "Greece, Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 17"
+  },
+  {
+    "id": "E-18",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của Germany",
+    "en": "Germany, Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 18"
+  },
+  {
+    "id": "E-19",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của French Guiana",
+    "en": "French Guiana, Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 19"
+  },
+  {
+    "id": "E-20",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của France",
+    "en": "France, Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 20"
+  },
+  {
+    "id": "E-21",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của Finland",
+    "en": "Finland, Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 21"
+  },
+  {
+    "id": "E-22",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của Eire (Ireland)",
+    "en": "Eire (Ireland), Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 22"
+  },
+  {
+    "id": "E-23",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của Belgium",
+    "en": "Belgium, Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 23"
+  },
+  {
+    "id": "E-24",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của Azores",
+    "en": "Azores, Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 24"
+  },
+  {
+    "id": "E-25",
+    "code": "EUR",
+    "vi": "Ký hiệu tiền tệ EUR ( Euro)  của Austria",
+    "en": "Austria, Euro",
+    "single": "",
+    "source": "chuviettat_E.txt · 25"
+  },
+  {
+    "id": "G-1",
+    "code": "gtgn",
+    "vi": "tôi phải đi bây giờ",
+    "en": "go to go now",
+    "single": "",
+    "source": "chuviettat_G.txt · 1"
+  },
+  {
+    "id": "G-2",
+    "code": "gr8",
+    "vi": "tuyệt",
+    "en": "great/grate",
+    "single": "",
+    "source": "chuviettat_G.txt · 2"
+  },
+  {
+    "id": "G-3",
+    "code": "Gmta alike",
+    "vi": "tư tưởng lớn gặp nhau .",
+    "en": "great minds think",
+    "single": "",
+    "source": "chuviettat_G.txt · 3"
+  },
+  {
+    "id": "G-4",
+    "code": "gl",
+    "vi": "chúc may mắn",
+    "en": "good luck",
+    "single": "",
+    "source": "chuviettat_G.txt · 4"
+  },
+  {
+    "id": "G-5",
+    "code": "Gj",
+    "vi": "làm tốt lắm",
+    "en": "good job",
+    "single": "",
+    "source": "chuviettat_G.txt · 5"
+  },
+  {
+    "id": "G-6",
+    "code": "gigo",
+    "vi": "",
+    "en": "",
+    "single": "garbage in garbage out",
+    "source": "chuviettat_G.txt · 6"
+  },
+  {
+    "id": "G-7",
+    "code": "ga",
+    "vi": "",
+    "en": "",
+    "single": "go ahead",
+    "source": "chuviettat_G.txt · 7"
+  },
+  {
+    "id": "G-8",
+    "code": "g2g",
+    "vi": "",
+    "en": "",
+    "single": "got to got",
+    "source": "chuviettat_G.txt · 8"
+  },
+  {
+    "id": "G-9",
+    "code": "GYD",
+    "vi": "Ký hiệu tiền tệ GYD ( Dollars)  của Guyana",
+    "en": "Guyana, Dollars",
+    "single": "",
+    "source": "chuviettat_G.txt · 9"
+  },
+  {
+    "id": "G-10",
+    "code": "GTQ",
+    "vi": "Ký hiệu tiền tệ GTQ ( Quetzales)  của Guatemala",
+    "en": "Guatemala, Quetzales",
+    "single": "",
+    "source": "chuviettat_G.txt · 10"
+  },
+  {
+    "id": "G-11",
+    "code": "GNF",
+    "vi": "Ký hiệu tiền tệ GNF ( Francs)  của Guinea",
+    "en": "Guinea, Francs",
+    "single": "",
+    "source": "chuviettat_G.txt · 11"
+  },
+  {
+    "id": "G-12",
+    "code": "GMD",
+    "vi": "Ký hiệu tiền tệ GMD ( Dalasi)  của Gambia",
+    "en": "Gambia, Dalasi",
+    "single": "",
+    "source": "chuviettat_G.txt · 12"
+  },
+  {
+    "id": "G-13",
+    "code": "GI",
+    "vi": "Quyền lợi về khả năng bảo hiểm được đảm bảo",
+    "en": "Guaranteeed insurability benefit",
+    "single": "",
+    "source": "chuviettat_G.txt · 13"
+  },
+  {
+    "id": "G-14",
+    "code": "GHC",
+    "vi": "Ký hiệu tiền tệ GHC ( Cedis)  của Ghana",
+    "en": "Ghana, Cedis",
+    "single": "",
+    "source": "chuviettat_G.txt · 14"
+  },
+  {
+    "id": "G-15",
+    "code": "GEL",
+    "vi": "Ký hiệu tiền tệ GEL ( Lari)  của Georgia",
+    "en": "Georgia, Lari",
+    "single": "",
+    "source": "chuviettat_G.txt · 15"
+  },
+  {
+    "id": "G-16",
+    "code": "GBP",
+    "vi": "Ký hiệu tiền tệ GBP ( Pounds)  của United Kingdom",
+    "en": "United Kingdom, Pounds",
+    "single": "",
+    "source": "chuviettat_G.txt · 16"
+  },
+  {
+    "id": "G-17",
+    "code": "GUI",
+    "vi": "Giao diện đồ hoạ người sử dụng",
+    "en": "Graphic User Interface",
+    "single": "",
+    "source": "chuviettat_G.txt · 17"
+  },
+  {
+    "id": "G-18",
+    "code": "gtg",
+    "vi": "Từ dùng trong trò chơi",
+    "en": "gotta go",
+    "single": "",
+    "source": "chuviettat_G.txt · 18"
+  },
+  {
+    "id": "G-19",
+    "code": "GSM",
+    "vi": "Hệ thống truyền thông di dộng toàn cầu",
+    "en": "Global System for Mobile Communications",
+    "single": "",
+    "source": "chuviettat_G.txt · 19"
+  },
+  {
+    "id": "G-20",
+    "code": "GSM",
+    "vi": "Hệ thông tin di động toàn cầu",
+    "en": "Global System Communication Mobile",
+    "single": "",
+    "source": "chuviettat_G.txt · 20"
+  },
+  {
+    "id": "G-21",
+    "code": "GMDSS",
+    "vi": "Hệ thống an toàn và tai nạn biển toàn cầu",
+    "en": "Global Maritime Distress And Safety System",
+    "single": "",
+    "source": "chuviettat_G.txt · 21"
+  },
+  {
+    "id": "G-22",
+    "code": "gl",
+    "vi": "Từ dùng để khen (trò chơi - game)",
+    "en": "good luck",
+    "single": "",
+    "source": "chuviettat_G.txt · 22"
+  },
+  {
+    "id": "G-23",
+    "code": "gj",
+    "vi": "Từ dùng để khen (trò chơi - game)",
+    "en": "good job",
+    "single": "",
+    "source": "chuviettat_G.txt · 23"
+  },
+  {
+    "id": "G-24",
+    "code": "gg",
+    "vi": "Từ dùng để khen (trò chơi - game)",
+    "en": "good game",
+    "single": "",
+    "source": "chuviettat_G.txt · 24"
+  },
+  {
+    "id": "G-25",
+    "code": "Gy",
+    "vi": "",
+    "en": "",
+    "single": "gray",
+    "source": "chuviettat_G.txt · 25"
+  },
+  {
+    "id": "H-1",
+    "code": "Hth",
+    "vi": "hy vọng nó có ích .",
+    "en": "hope this help",
+    "single": "",
+    "source": "chuviettat_H.txt · 1"
+  },
+  {
+    "id": "H-2",
+    "code": "hhok",
+    "vi": "",
+    "en": "",
+    "single": "ha ha only kidding",
+    "source": "chuviettat_H.txt · 2"
+  },
+  {
+    "id": "H-3",
+    "code": "hanw",
+    "vi": "chúc cuối tuần vui vẻ",
+    "en": "have a nice weekend",
+    "single": "",
+    "source": "chuviettat_H.txt · 3"
+  },
+  {
+    "id": "H-4",
+    "code": "Hand",
+    "vi": "chúc một ngày tốt lành",
+    "en": "have a nice day",
+    "single": "",
+    "source": "chuviettat_H.txt · 4"
+  },
+  {
+    "id": "H-5",
+    "code": "h2",
+    "vi": "thế nào",
+    "en": "how to",
+    "single": "",
+    "source": "chuviettat_H.txt · 5"
+  },
+  {
+    "id": "H-6",
+    "code": "HMO",
+    "vi": "Tổ chức bảo trì sức khỏe",
+    "en": "Health maintenance organization",
+    "single": "",
+    "source": "chuviettat_H.txt · 6"
+  },
+  {
+    "id": "H-7",
+    "code": "H5N1",
+    "vi": "",
+    "en": "",
+    "single": "Vi rút cúm gia cầm",
+    "source": "chuviettat_H.txt · 7"
+  },
+  {
+    "id": "H-8",
+    "code": "HUF",
+    "vi": "Ký hiệu tiền tệ HUF ( Forint)  của Hungary",
+    "en": "Hungary, Forint",
+    "single": "",
+    "source": "chuviettat_H.txt · 8"
+  },
+  {
+    "id": "H-9",
+    "code": "HTG",
+    "vi": "Ký hiệu tiền tệ HTG ( Gourdes)  của Haiti",
+    "en": "Haiti, Gourdes",
+    "single": "",
+    "source": "chuviettat_H.txt · 9"
+  },
+  {
+    "id": "H-10",
+    "code": "HRK",
+    "vi": "Ký hiệu tiền tệ HRK ( Kuna)  của Croatia",
+    "en": "Croatia, Kuna",
+    "single": "",
+    "source": "chuviettat_H.txt · 10"
+  },
+  {
+    "id": "H-11",
+    "code": "HNL",
+    "vi": "Ký hiệu tiền tệ HNL ( Lempiras)  của Honduras",
+    "en": "Honduras, Lempiras",
+    "single": "",
+    "source": "chuviettat_H.txt · 11"
+  },
+  {
+    "id": "H-12",
+    "code": "HKD",
+    "vi": "Ký hiệu tiền tệ HKD ( Dollars)  của Hong Kong",
+    "en": "Hong Kong, Dollars",
+    "single": "",
+    "source": "chuviettat_H.txt · 12"
+  },
+  {
+    "id": "H-13",
+    "code": "HTTP",
+    "vi": "Giao thức truyền tải File dưới dạng siêu văn bản.",
+    "en": "Hyper Text Transfer Protocol",
+    "single": "",
+    "source": "chuviettat_H.txt · 13"
+  },
+  {
+    "id": "H-14",
+    "code": "HTML",
+    "vi": "Ngôn ngữ đánh dấu siêu văn bản.",
+    "en": "Hyper Text Markup Language",
+    "single": "",
+    "source": "chuviettat_H.txt · 14"
+  },
+  {
+    "id": "H-15",
+    "code": "HT",
+    "vi": "Công nghệ siêu phân luồng.",
+    "en": "Hyper Threading",
+    "single": "",
+    "source": "chuviettat_H.txt · 15"
+  },
+  {
+    "id": "H-16",
+    "code": "HH",
+    "vi": "Trục dẫn",
+    "en": "Home Hub",
+    "single": "",
+    "source": "chuviettat_H.txt · 16"
+  },
+  {
+    "id": "H-17",
+    "code": "HF",
+    "vi": "Tần số cao",
+    "en": "High Frenquency",
+    "single": "",
+    "source": "chuviettat_H.txt · 17"
+  },
+  {
+    "id": "H-18",
+    "code": "HDTV",
+    "vi": "Truyền hình độ nét cao",
+    "en": "High Density Tv",
+    "single": "",
+    "source": "chuviettat_H.txt · 18"
+  },
+  {
+    "id": "H-19",
+    "code": "HDD",
+    "vi": "Ổ Đĩa cứng - là phương tiện lưu trữ chính.",
+    "en": "Hard Disk Drive",
+    "single": "",
+    "source": "chuviettat_H.txt · 19"
+  },
+  {
+    "id": "H-20",
+    "code": "HYNCDMA",
+    "vi": "",
+    "en": "",
+    "single": "CDMA Hưng Yên (32190 - mã tỉnh, dịch vụ)",
+    "source": "chuviettat_H.txt · 20"
+  },
+  {
+    "id": "H-21",
+    "code": "HYN",
+    "vi": "",
+    "en": "",
+    "single": "Hưng Yên (321 - mã tỉnh, dịch vụ)",
+    "source": "chuviettat_H.txt · 21"
+  },
+  {
+    "id": "H-22",
+    "code": "HYD",
+    "vi": "",
+    "en": "",
+    "single": "Học viện Y học cổ truyền",
+    "source": "chuviettat_H.txt · 22"
+  },
+  {
+    "id": "H-23",
+    "code": "HVNH",
+    "vi": "",
+    "en": "",
+    "single": "Học viện Ngân hàng",
+    "source": "chuviettat_H.txt · 23"
+  },
+  {
+    "id": "H-24",
+    "code": "HVNCLC",
+    "vi": "",
+    "en": "",
+    "single": "Hàng Việt Nam chất lượng cao",
+    "source": "chuviettat_H.txt · 24"
+  },
+  {
+    "id": "H-25",
+    "code": "HVNCL",
+    "vi": "",
+    "en": "",
+    "single": "Hàng Việt Nam chất lượng",
+    "source": "chuviettat_H.txt · 25"
+  },
+  {
+    "id": "I-1",
+    "code": "iwik",
+    "vi": "ước gì tôi biết được",
+    "en": "I wish I knew",
+    "single": "",
+    "source": "chuviettat_I.txt · 1"
+  },
+  {
+    "id": "I-2",
+    "code": "iou",
+    "vi": "",
+    "en": "",
+    "single": "I owe you",
+    "source": "chuviettat_I.txt · 2"
+  },
+  {
+    "id": "I-3",
+    "code": "Imo",
+    "vi": "theo ý tôi",
+    "en": "in my opinion",
+    "single": "",
+    "source": "chuviettat_I.txt · 3"
+  },
+  {
+    "id": "I-4",
+    "code": "ily4e",
+    "vi": "tôi mãi yêu bạn",
+    "en": "I love you forever",
+    "single": "",
+    "source": "chuviettat_I.txt · 4"
+  },
+  {
+    "id": "I-5",
+    "code": "ilu2",
+    "vi": "tôi cũng yêu bạn",
+    "en": "I love you too",
+    "single": "",
+    "source": "chuviettat_I.txt · 5"
+  },
+  {
+    "id": "I-6",
+    "code": "ilu/ily",
+    "vi": "tôi yêu bạn",
+    "en": "I love you",
+    "single": "",
+    "source": "chuviettat_I.txt · 6"
+  },
+  {
+    "id": "I-7",
+    "code": "Ikwum",
+    "vi": "tôi biết bạn có ý gì",
+    "en": "I know what you mean",
+    "single": "",
+    "source": "chuviettat_I.txt · 7"
+  },
+  {
+    "id": "I-8",
+    "code": "iccl",
+    "vi": "",
+    "en": "",
+    "single": "I couldn't care less",
+    "source": "chuviettat_I.txt · 8"
+  },
+  {
+    "id": "I-9",
+    "code": "ic",
+    "vi": "tôi hiểu",
+    "en": "I see",
+    "single": "",
+    "source": "chuviettat_I.txt · 9"
+  },
+  {
+    "id": "I-10",
+    "code": "I cbw",
+    "vi": "tôi có thể nhầm .",
+    "en": "I coulb be wrong",
+    "single": "",
+    "source": "chuviettat_I.txt · 10"
+  },
+  {
+    "id": "I-11",
+    "code": "i",
+    "vi": "tôi/ mắt",
+    "en": "I/eye",
+    "single": "",
+    "source": "chuviettat_I.txt · 11"
+  },
+  {
+    "id": "I-12",
+    "code": "IMOAB",
+    "vi": "Ban tư vấn cho kỳ thi Toán học quốc tế",
+    "en": "Internation Mathematical Olympiads Advisory Board",
+    "single": "",
+    "source": "chuviettat_I.txt · 12"
+  },
+  {
+    "id": "I-13",
+    "code": "IMO",
+    "vi": "Kỳ thi Toán học quốc tế",
+    "en": "Internation Mathematical Olympiads",
+    "single": "",
+    "source": "chuviettat_I.txt · 13"
+  },
+  {
+    "id": "I-14",
+    "code": "IELTS",
+    "vi": "Hệ thống Kiểm tra tiếng Anh Quốc tế",
+    "en": "International English Language Testing system",
+    "single": "",
+    "source": "chuviettat_I.txt · 14"
+  },
+  {
+    "id": "I-15",
+    "code": "ICSI",
+    "vi": "Kỹ thuật tiêm tinh trùng vào bào tương của trứng",
+    "en": "Intra Cytoplasmic Sperm Injection",
+    "single": "",
+    "source": "chuviettat_I.txt · 15"
+  },
+  {
+    "id": "I-16",
+    "code": "ISK",
+    "vi": "Ký hiệu tiền tệ ISK ( Kronur)  của Iceland",
+    "en": "Iceland, Kronur",
+    "single": "",
+    "source": "chuviettat_I.txt · 16"
+  },
+  {
+    "id": "I-17",
+    "code": "IRR",
+    "vi": "Ký hiệu tiền tệ IRR ( Rials)  của Iran",
+    "en": "Iran, Rials",
+    "single": "",
+    "source": "chuviettat_I.txt · 17"
+  },
+  {
+    "id": "I-18",
+    "code": "IRA",
+    "vi": "Chương trình bảo hiểm hưu trí cá nhân (IRA tại Mỹ)",
+    "en": "Individual retiremenet arrangement",
+    "single": "",
+    "source": "chuviettat_I.txt · 18"
+  },
+  {
+    "id": "I-19",
+    "code": "IQD",
+    "vi": "Ký hiệu tiền tệ IQD ( Dinars)  của Iraq",
+    "en": "Iraq, Dinars",
+    "single": "",
+    "source": "chuviettat_I.txt · 19"
+  },
+  {
+    "id": "I-20",
+    "code": "INR",
+    "vi": "Ký hiệu tiền tệ INR ( Rupees)  của India",
+    "en": "India, Rupees",
+    "single": "",
+    "source": "chuviettat_I.txt · 20"
+  },
+  {
+    "id": "I-21",
+    "code": "ILS",
+    "vi": "Ký hiệu tiền tệ ILS ( New Shekels)  của Israel",
+    "en": "Israel, New Shekels",
+    "single": "",
+    "source": "chuviettat_I.txt · 21"
+  },
+  {
+    "id": "I-22",
+    "code": "IDR",
+    "vi": "Ký hiệu tiền tệ IDR ( Rupiahs)  của Indonesia",
+    "en": "Indonesia, Rupiahs",
+    "single": "",
+    "source": "chuviettat_I.txt · 22"
+  },
+  {
+    "id": "I-23",
+    "code": "IDR",
+    "vi": "Ký hiệu tiền tệ IDR ( Indonesia Rupiahs)  của East Timor",
+    "en": "East Timor, Indonesia Rupiahs",
+    "single": "",
+    "source": "chuviettat_I.txt · 23"
+  },
+  {
+    "id": "I-24",
+    "code": "IAS",
+    "vi": "Dịch vụ Tư Vấn Nhập Cảnh",
+    "en": "Immigration Advisory Service",
+    "single": "",
+    "source": "chuviettat_I.txt · 24"
+  },
+  {
+    "id": "I-25",
+    "code": "IAA",
+    "vi": "Cơ quan giải quyết khiếu nại nhập cảnh",
+    "en": "Immigration Appellate Authority",
+    "single": "",
+    "source": "chuviettat_I.txt · 25"
+  },
+  {
+    "id": "K-1",
+    "code": "kiss",
+    "vi": "",
+    "en": "",
+    "single": "keep it simple stupid",
+    "source": "chuviettat_K.txt · 1"
+  },
+  {
+    "id": "K-2",
+    "code": "k",
+    "vi": "được thôi",
+    "en": "okay",
+    "single": "",
+    "source": "chuviettat_K.txt · 2"
+  },
+  {
+    "id": "K-3",
+    "code": "KZT",
+    "vi": "Ký hiệu tiền tệ KZT ( Tenge)  của Kazakstan",
+    "en": "Kazakstan, Tenge",
+    "single": "",
+    "source": "chuviettat_K.txt · 3"
+  },
+  {
+    "id": "K-4",
+    "code": "KWD",
+    "vi": "Ký hiệu tiền tệ KWD ( Dinars)  của Kuwait",
+    "en": "Kuwait, Dinars",
+    "single": "",
+    "source": "chuviettat_K.txt · 4"
+  },
+  {
+    "id": "K-5",
+    "code": "KRW",
+    "vi": "Ký hiệu tiền tệ KRW ( Won)  của Korea (South)",
+    "en": "Korea (South), Won",
+    "single": "",
+    "source": "chuviettat_K.txt · 5"
+  },
+  {
+    "id": "K-6",
+    "code": "KPW",
+    "vi": "Ký hiệu tiền tệ KPW ( Won)  của Korea (North)",
+    "en": "Korea (North), Won",
+    "single": "",
+    "source": "chuviettat_K.txt · 6"
+  },
+  {
+    "id": "K-7",
+    "code": "KMF",
+    "vi": "Ký hiệu tiền tệ KMF ( Francs)  của Comoros",
+    "en": "Comoros, Francs",
+    "single": "",
+    "source": "chuviettat_K.txt · 7"
+  },
+  {
+    "id": "K-8",
+    "code": "KHR",
+    "vi": "Ký hiệu tiền tệ KHR ( Riels)  của Cambodia",
+    "en": "Cambodia, Riels",
+    "single": "",
+    "source": "chuviettat_K.txt · 8"
+  },
+  {
+    "id": "K-9",
+    "code": "KGS",
+    "vi": "Ký hiệu tiền tệ KGS ( Soms)  của Kyrgyzstan",
+    "en": "Kyrgyzstan, Soms",
+    "single": "",
+    "source": "chuviettat_K.txt · 9"
+  },
+  {
+    "id": "K-10",
+    "code": "KES",
+    "vi": "Ký hiệu tiền tệ KES ( Shillings)  của Kenya",
+    "en": "Kenya, Shillings",
+    "single": "",
+    "source": "chuviettat_K.txt · 10"
+  },
+  {
+    "id": "K-11",
+    "code": "kser",
+    "vi": "Điều khiển trò chơi",
+    "en": "kill stealer",
+    "single": "",
+    "source": "chuviettat_K.txt · 11"
+  },
+  {
+    "id": "K-12",
+    "code": "ks",
+    "vi": "Điều khiển trò chơi",
+    "en": "kill steal",
+    "single": "",
+    "source": "chuviettat_K.txt · 12"
+  },
+  {
+    "id": "K-13",
+    "code": "KR",
+    "vi": "",
+    "en": "",
+    "single": "K=4/3 Instandard Atmosphere Radius",
+    "source": "chuviettat_K.txt · 13"
+  },
+  {
+    "id": "K-14",
+    "code": "KXH",
+    "vi": "",
+    "en": "",
+    "single": "Kinh Xuất Hội.",
+    "source": "chuviettat_K.txt · 14"
+  },
+  {
+    "id": "K-15",
+    "code": "kW",
+    "vi": "",
+    "en": "",
+    "single": "kilo oát(kilowatt)",
+    "source": "chuviettat_K.txt · 15"
+  },
+  {
+    "id": "K-16",
+    "code": "KVH",
+    "vi": "",
+    "en": "",
+    "single": "Kinh Vào Học.",
+    "source": "chuviettat_K.txt · 16"
+  },
+  {
+    "id": "K-17",
+    "code": "KVĂC",
+    "vi": "",
+    "en": "",
+    "single": "Kinh Vào Ăn Cơm.",
+    "source": "chuviettat_K.txt · 17"
+  },
+  {
+    "id": "K-18",
+    "code": "KV3",
+    "vi": "",
+    "en": "",
+    "single": "Khu vực 3",
+    "source": "chuviettat_K.txt · 18"
+  },
+  {
+    "id": "K-19",
+    "code": "KV2",
+    "vi": "",
+    "en": "",
+    "single": "Khu vực 2",
+    "source": "chuviettat_K.txt · 19"
+  },
+  {
+    "id": "K-20",
+    "code": "KV1",
+    "vi": "",
+    "en": "",
+    "single": "Khu vực 1",
+    "source": "chuviettat_K.txt · 20"
+  },
+  {
+    "id": "K-21",
+    "code": "kV",
+    "vi": "",
+    "en": "",
+    "single": "kilovon(kilovolt)",
+    "source": "chuviettat_K.txt · 21"
+  },
+  {
+    "id": "K-22",
+    "code": "KV",
+    "vi": "",
+    "en": "",
+    "single": "Khu vực",
+    "source": "chuviettat_K.txt · 22"
+  },
+  {
+    "id": "K-23",
+    "code": "KTX",
+    "vi": "",
+    "en": "",
+    "single": "Ký túc xá",
+    "source": "chuviettat_K.txt · 23"
+  },
+  {
+    "id": "K-24",
+    "code": "KTVĐ",
+    "vi": "",
+    "en": "",
+    "single": "Kết thúc vấn đề",
+    "source": "chuviettat_K.txt · 24"
+  },
+  {
+    "id": "K-25",
+    "code": "KTV",
+    "vi": "",
+    "en": "",
+    "single": "Kỹ thuật viên",
+    "source": "chuviettat_K.txt · 25"
+  },
+  {
+    "id": "L-1",
+    "code": "LGBT",
+    "vi": "Cộng đồng những người đồng tính luyến ái nữ, nam, song tính, chuyển giới",
+    "en": "Lesbian, Gay, Bisexual, Transgender",
+    "single": "",
+    "source": "chuviettat_L.txt · 1"
+  },
+  {
+    "id": "L-2",
+    "code": "Lt ns",
+    "vi": "lâu lắm không gặp",
+    "en": "long time no see",
+    "single": "",
+    "source": "chuviettat_L.txt · 2"
+  },
+  {
+    "id": "L-3",
+    "code": "lol",
+    "vi": "",
+    "en": "",
+    "single": "laugh out loud",
+    "source": "chuviettat_L.txt · 3"
+  },
+  {
+    "id": "L-4",
+    "code": "LTC",
+    "vi": "Bảo hiểm chăm sóc y tế dài hạn",
+    "en": "Long term care (LTC) coverage",
+    "single": "",
+    "source": "chuviettat_L.txt · 4"
+  },
+  {
+    "id": "L-5",
+    "code": "LP",
+    "vi": "Viết tắt tên thuốc",
+    "en": "Libération Prolongée",
+    "single": "",
+    "source": "chuviettat_L.txt · 5"
+  },
+  {
+    "id": "L-6",
+    "code": "LA",
+    "vi": "Viết tắt tên thuốc",
+    "en": "Long Acting",
+    "single": "",
+    "source": "chuviettat_L.txt · 6"
+  },
+  {
+    "id": "L-7",
+    "code": "LYD",
+    "vi": "Ký hiệu tiền tệ LYD ( Dinars)  của Libya",
+    "en": "Libya, Dinars",
+    "single": "",
+    "source": "chuviettat_L.txt · 7"
+  },
+  {
+    "id": "L-8",
+    "code": "LVL",
+    "vi": "Ký hiệu tiền tệ LVL ( Lati)  của Latvia",
+    "en": "Latvia, Lati",
+    "single": "",
+    "source": "chuviettat_L.txt · 8"
+  },
+  {
+    "id": "L-9",
+    "code": "LTL",
+    "vi": "Ký hiệu tiền tệ LTL ( Litai)  của Lithuania",
+    "en": "Lithuania, Litai",
+    "single": "",
+    "source": "chuviettat_L.txt · 9"
+  },
+  {
+    "id": "L-10",
+    "code": "LTC",
+    "vi": "Quyền lợi bảo hiểm chăm sóc ý tế dài hạn",
+    "en": "Long term care (LTC) benefit",
+    "single": "",
+    "source": "chuviettat_L.txt · 10"
+  },
+  {
+    "id": "L-11",
+    "code": "LSL",
+    "vi": "Ký hiệu tiền tệ LSL ( Maloti)  của Lesotho",
+    "en": "Lesotho, Maloti",
+    "single": "",
+    "source": "chuviettat_L.txt · 11"
+  },
+  {
+    "id": "L-12",
+    "code": "LRD",
+    "vi": "Ký hiệu tiền tệ LRD ( Dollars)  của Liberia",
+    "en": "Liberia, Dollars",
+    "single": "",
+    "source": "chuviettat_L.txt · 12"
+  },
+  {
+    "id": "L-13",
+    "code": "LKR",
+    "vi": "Ký hiệu tiền tệ LKR ( Rupees)  của Sri Lanka",
+    "en": "Sri Lanka, Rupees",
+    "single": "",
+    "source": "chuviettat_L.txt · 13"
+  },
+  {
+    "id": "L-14",
+    "code": "LBP",
+    "vi": "Ký hiệu tiền tệ LBP ( Pounds)  của Lebanon",
+    "en": "Lebanon, Pounds",
+    "single": "",
+    "source": "chuviettat_L.txt · 14"
+  },
+  {
+    "id": "L-15",
+    "code": "LAK",
+    "vi": "Ký hiệu tiền tệ LAK ( Kips)  của Laos",
+    "en": "Laos, Kips",
+    "single": "",
+    "source": "chuviettat_L.txt · 15"
+  },
+  {
+    "id": "L-16",
+    "code": "LTE",
+    "vi": "Thiết bị truyền dẫn sóng ánh sáng",
+    "en": "Lightwave Transmission Equipment",
+    "single": "",
+    "source": "chuviettat_L.txt · 16"
+  },
+  {
+    "id": "L-17",
+    "code": "LSSB",
+    "vi": "Đơn băng thấp",
+    "en": "Lower Single Side Band",
+    "single": "",
+    "source": "chuviettat_L.txt · 17"
+  },
+  {
+    "id": "L-18",
+    "code": "LOS",
+    "vi": "Mất tín hiệu",
+    "en": "Loss Of Signal",
+    "single": "",
+    "source": "chuviettat_L.txt · 18"
+  },
+  {
+    "id": "L-19",
+    "code": "lol",
+    "vi": "Điều khiển trò chơi",
+    "en": "laugh out loud",
+    "single": "",
+    "source": "chuviettat_L.txt · 19"
+  },
+  {
+    "id": "L-20",
+    "code": "LED",
+    "vi": "Diode phát quang",
+    "en": "Light Emitting Diode",
+    "single": "",
+    "source": "chuviettat_L.txt · 20"
+  },
+  {
+    "id": "L-21",
+    "code": "LDM",
+    "vi": "Diode tuyến tính",
+    "en": "Linear Dm",
+    "single": "",
+    "source": "chuviettat_L.txt · 21"
+  },
+  {
+    "id": "L-22",
+    "code": "LD",
+    "vi": "Diode laser",
+    "en": "Laser Diode",
+    "single": "",
+    "source": "chuviettat_L.txt · 22"
+  },
+  {
+    "id": "L-23",
+    "code": "LASER",
+    "vi": "Nguồn sáng khuếch đại bức xạ cưỡng bức",
+    "en": "Light Amplication by Stimulated of",
+    "single": "",
+    "source": "chuviettat_L.txt · 23"
+  },
+  {
+    "id": "L-24",
+    "code": "LAN",
+    "vi": "Mạng máy tính cục bộ.",
+    "en": "Local Area Network",
+    "single": "",
+    "source": "chuviettat_L.txt · 24"
+  },
+  {
+    "id": "L-25",
+    "code": "LTQĐTD",
+    "vi": "",
+    "en": "",
+    "single": "lây truyền qua đường tình dục",
+    "source": "chuviettat_L.txt · 25"
+  },
+  {
+    "id": "M-1",
+    "code": "Myob",
+    "vi": "lo việc của mình đi",
+    "en": "mind your our bussiness",
+    "single": "",
+    "source": "chuviettat_M.txt · 1"
+  },
+  {
+    "id": "M-2",
+    "code": "mil",
+    "vi": "",
+    "en": "",
+    "single": "mother-in-law",
+    "source": "chuviettat_M.txt · 2"
+  },
+  {
+    "id": "M-3",
+    "code": "M/F",
+    "vi": "con gái/con trai?",
+    "en": "male /female",
+    "single": "",
+    "source": "chuviettat_M.txt · 3"
+  },
+  {
+    "id": "M-4",
+    "code": "MKTG",
+    "vi": "Tiếp thị",
+    "en": "Marketing",
+    "single": "",
+    "source": "chuviettat_M.txt · 4"
+  },
+  {
+    "id": "M-5",
+    "code": "MZM",
+    "vi": "Ký hiệu tiền tệ MZM ( Meticais)  của Mozambique",
+    "en": "Mozambique, Meticais",
+    "single": "",
+    "source": "chuviettat_M.txt · 5"
+  },
+  {
+    "id": "M-6",
+    "code": "MYR",
+    "vi": "Ký hiệu tiền tệ MYR ( Ringgits)  của Malaysia",
+    "en": "Malaysia, Ringgits",
+    "single": "",
+    "source": "chuviettat_M.txt · 6"
+  },
+  {
+    "id": "M-7",
+    "code": "MXN",
+    "vi": "Ký hiệu tiền tệ MXN ( Pesos)  của Mexico",
+    "en": "Mexico, Pesos",
+    "single": "",
+    "source": "chuviettat_M.txt · 7"
+  },
+  {
+    "id": "M-8",
+    "code": "MWK",
+    "vi": "Ký hiệu tiền tệ MWK ( Kwachas)  của Malawi",
+    "en": "Malawi, Kwachas",
+    "single": "",
+    "source": "chuviettat_M.txt · 8"
+  },
+  {
+    "id": "M-9",
+    "code": "MVR",
+    "vi": "Ký hiệu tiền tệ MVR ( Rufiyaa)  của Maldives (Maldive Islands)",
+    "en": "Maldives (Maldive Islands), Rufiyaa",
+    "single": "",
+    "source": "chuviettat_M.txt · 9"
+  },
+  {
+    "id": "M-10",
+    "code": "MUR",
+    "vi": "Ký hiệu tiền tệ MUR ( Rupees)  của Mauritius",
+    "en": "Mauritius, Rupees",
+    "single": "",
+    "source": "chuviettat_M.txt · 10"
+  },
+  {
+    "id": "M-11",
+    "code": "MTL",
+    "vi": "Ký hiệu tiền tệ MTL ( Liri)  của Malta",
+    "en": "Malta, Liri",
+    "single": "",
+    "source": "chuviettat_M.txt · 11"
+  },
+  {
+    "id": "M-12",
+    "code": "MRO",
+    "vi": "Ký hiệu tiền tệ MRO ( Ouguiyas)  của Mauritania",
+    "en": "Mauritania, Ouguiyas",
+    "single": "",
+    "source": "chuviettat_M.txt · 12"
+  },
+  {
+    "id": "M-13",
+    "code": "MOP",
+    "vi": "Ký hiệu tiền tệ MOP ( Patacas)  của Macao",
+    "en": "Macao, Patacas",
+    "single": "",
+    "source": "chuviettat_M.txt · 13"
+  },
+  {
+    "id": "M-14",
+    "code": "MNT",
+    "vi": "Ký hiệu tiền tệ MNT ( Tugriks)  của Mongolia",
+    "en": "Mongolia, Tugriks",
+    "single": "",
+    "source": "chuviettat_M.txt · 14"
+  },
+  {
+    "id": "M-15",
+    "code": "MMK",
+    "vi": "Ký hiệu tiền tệ MMK ( Kyats)  của Myanmar (Burma)",
+    "en": "Myanmar (Burma), Kyats",
+    "single": "",
+    "source": "chuviettat_M.txt · 15"
+  },
+  {
+    "id": "M-16",
+    "code": "MKD",
+    "vi": "Ký hiệu tiền tệ MKD ( Denars)  của Macedonia",
+    "en": "Macedonia, Denars",
+    "single": "",
+    "source": "chuviettat_M.txt · 16"
+  },
+  {
+    "id": "M-17",
+    "code": "MGF",
+    "vi": "Ký hiệu tiền tệ MGF ( Malagasy Francs)  của Madagascar",
+    "en": "Madagascar, Malagasy Francs",
+    "single": "",
+    "source": "chuviettat_M.txt · 17"
+  },
+  {
+    "id": "M-18",
+    "code": "MDO",
+    "vi": "Đơn bảo hiểm đóng phí tháng tại nhà",
+    "en": "Monthly debit ordinary (MDO) policy",
+    "single": "",
+    "source": "chuviettat_M.txt · 18"
+  },
+  {
+    "id": "M-19",
+    "code": "MDL",
+    "vi": "Ký hiệu tiền tệ MDL ( Lei)  của Moldova",
+    "en": "Moldova, Lei",
+    "single": "",
+    "source": "chuviettat_M.txt · 19"
+  },
+  {
+    "id": "M-20",
+    "code": "MAD",
+    "vi": "Ký hiệu tiền tệ MAD ( Morocco Dirhams)  của Western Sahara",
+    "en": "Western Sahara, Morocco Dirhams",
+    "single": "",
+    "source": "chuviettat_M.txt · 20"
+  },
+  {
+    "id": "M-21",
+    "code": "MAD",
+    "vi": "Ký hiệu tiền tệ MAD ( Dirhams)  của Morocco",
+    "en": "Morocco, Dirhams",
+    "single": "",
+    "source": "chuviettat_M.txt · 21"
+  },
+  {
+    "id": "M-22",
+    "code": "MUX",
+    "vi": "Bộ ghép kênh",
+    "en": "Multiplex",
+    "single": "",
+    "source": "chuviettat_M.txt · 22"
+  },
+  {
+    "id": "M-23",
+    "code": "MUF",
+    "vi": "Tần số cao nhất có thể sử dụng được",
+    "en": "Maximum Usable Frequency",
+    "single": "",
+    "source": "chuviettat_M.txt · 23"
+  },
+  {
+    "id": "M-24",
+    "code": "MTS",
+    "vi": "Nguồn ghép kênh thời gian",
+    "en": "Multiplexing Time Source",
+    "single": "",
+    "source": "chuviettat_M.txt · 24"
+  },
+  {
+    "id": "M-25",
+    "code": "MSN",
+    "vi": "Dịch vụ nhắn tin qua mạng của Microsoft.",
+    "en": "Microsoft Network",
+    "single": "",
+    "source": "chuviettat_M.txt · 25"
+  },
+  {
+    "id": "N-1",
+    "code": "nyp",
+    "vi": "không vấn đề gì",
+    "en": "not your problem",
+    "single": "",
+    "source": "chuviettat_N.txt · 1"
+  },
+  {
+    "id": "N-2",
+    "code": "Noyb",
+    "vi": "không việc gì đến bạn.",
+    "en": "none of your bussiness",
+    "single": "",
+    "source": "chuviettat_N.txt · 2"
+  },
+  {
+    "id": "N-3",
+    "code": "nmp",
+    "vi": "không phải vấn đề của tôi",
+    "en": "not my problem",
+    "single": "",
+    "source": "chuviettat_N.txt · 3"
+  },
+  {
+    "id": "N-4",
+    "code": "N/m",
+    "vi": "đừng ngại",
+    "en": "never mind",
+    "single": "",
+    "source": "chuviettat_N.txt · 4"
+  },
+  {
+    "id": "N-5",
+    "code": "N.A",
+    "vi": "Danh từ giải phẩu quốc tế",
+    "en": "Nomina Anatomica",
+    "single": "",
+    "source": "chuviettat_N.txt · 5"
+  },
+  {
+    "id": "N-6",
+    "code": "NZD",
+    "vi": "Ký hiệu tiền tệ NZD ( New Zealand Dollars)  của Tokelau",
+    "en": "Tokelau, New Zealand Dollars",
+    "single": "",
+    "source": "chuviettat_N.txt · 6"
+  },
+  {
+    "id": "N-7",
+    "code": "NZD",
+    "vi": "Ký hiệu tiền tệ NZD ( New Zealand Dollars)  của Niue",
+    "en": "Niue, New Zealand Dollars",
+    "single": "",
+    "source": "chuviettat_N.txt · 7"
+  },
+  {
+    "id": "N-8",
+    "code": "NZD",
+    "vi": "Ký hiệu tiền tệ NZD ( Dollars)  của New Zealand",
+    "en": "New Zealand, Dollars",
+    "single": "",
+    "source": "chuviettat_N.txt · 8"
+  },
+  {
+    "id": "N-9",
+    "code": "NZD",
+    "vi": "Ký hiệu tiền tệ NZD ( New Zealand Dollars)  của Cook Islands",
+    "en": "Cook Islands, New Zealand Dollars",
+    "single": "",
+    "source": "chuviettat_N.txt · 9"
+  },
+  {
+    "id": "N-10",
+    "code": "NPR",
+    "vi": "Ký hiệu tiền tệ NPR ( Rupees)  của Nepal",
+    "en": "Nepal, Rupees",
+    "single": "",
+    "source": "chuviettat_N.txt · 10"
+  },
+  {
+    "id": "N-11",
+    "code": "NOK",
+    "vi": "Ký hiệu tiền tệ NOK ( Kroner)  của Norway",
+    "en": "Norway, Kroner",
+    "single": "",
+    "source": "chuviettat_N.txt · 11"
+  },
+  {
+    "id": "N-12",
+    "code": "NIO",
+    "vi": "Ký hiệu tiền tệ NIO ( Gold Cordobas)  của Nicaragua",
+    "en": "Nicaragua, Gold Cordobas",
+    "single": "",
+    "source": "chuviettat_N.txt · 12"
+  },
+  {
+    "id": "N-13",
+    "code": "NGN",
+    "vi": "Ký hiệu tiền tệ NGN ( Nairas)  của Nigeria",
+    "en": "Nigeria, Nairas",
+    "single": "",
+    "source": "chuviettat_N.txt · 13"
+  },
+  {
+    "id": "N-14",
+    "code": "NAIC",
+    "vi": "Hiệp hội các cơ quan quản lý bảo hiểm quốc gia",
+    "en": "National Association of Insurance Commisioners",
+    "single": "",
+    "source": "chuviettat_N.txt · 14"
+  },
+  {
+    "id": "N-15",
+    "code": "nvm",
+    "vi": "Từ dùng trong trò chơi",
+    "en": "nevermind",
+    "single": "",
+    "source": "chuviettat_N.txt · 15"
+  },
+  {
+    "id": "N-16",
+    "code": "NTFS",
+    "vi": "Hệ thống tập tin theo công nghệ mới - công nghệ bảo mật hơn dựa trên nền tảng là Windows NT.",
+    "en": "New Technology File System",
+    "single": "",
+    "source": "chuviettat_N.txt · 16"
+  },
+  {
+    "id": "N-17",
+    "code": "nt",
+    "vi": "Từ dùng để khen (trò chơi - game)",
+    "en": "nice try",
+    "single": "",
+    "source": "chuviettat_N.txt · 17"
+  },
+  {
+    "id": "N-18",
+    "code": "ns",
+    "vi": "Từ dùng để khen (game)",
+    "en": "nice shoot",
+    "single": "",
+    "source": "chuviettat_N.txt · 18"
+  },
+  {
+    "id": "N-19",
+    "code": "NNI",
+    "vi": "Giao diện nút mạng",
+    "en": "Network Node Interface",
+    "single": "",
+    "source": "chuviettat_N.txt · 19"
+  },
+  {
+    "id": "N-20",
+    "code": "Nmap",
+    "vi": "Chương trình quét hàng đầu với tốc độ cực nhanh và cực mạnh",
+    "en": "Network exploration tool and security scanner",
+    "single": "",
+    "source": "chuviettat_N.txt · 20"
+  },
+  {
+    "id": "N-21",
+    "code": "nk",
+    "vi": "Từ dùng để khen (game)",
+    "en": "nice kill",
+    "single": "",
+    "source": "chuviettat_N.txt · 21"
+  },
+  {
+    "id": "N-22",
+    "code": "NIS",
+    "vi": "",
+    "en": "",
+    "single": "Network Information Server",
+    "source": "chuviettat_N.txt · 22"
+  },
+  {
+    "id": "N-23",
+    "code": "NIC",
+    "vi": "Card giao tiếp mạng.",
+    "en": "Network Interface Card",
+    "single": "",
+    "source": "chuviettat_N.txt · 23"
+  },
+  {
+    "id": "N-24",
+    "code": "nb",
+    "vi": "Từ dùng để khen (trò chơi - game)",
+    "en": "nice bunge",
+    "single": "",
+    "source": "chuviettat_N.txt · 24"
+  },
+  {
+    "id": "N-25",
+    "code": "NAV",
+    "vi": "Chương trình quét Virus rất nổi tiếng và phổ biến",
+    "en": "Norton Anti-Virus",
+    "single": "",
+    "source": "chuviettat_N.txt · 25"
+  },
+  {
+    "id": "O-1",
+    "code": "one",
+    "vi": "No1",
+    "en": "No",
+    "single": "",
+    "source": "chuviettat_O.txt · 1"
+  },
+  {
+    "id": "O-2",
+    "code": "OIC",
+    "vi": "à, tôi biết!",
+    "en": "oh I see",
+    "single": "",
+    "source": "chuviettat_O.txt · 2"
+  },
+  {
+    "id": "O-3",
+    "code": "OAT",
+    "vi": "bệnh nhân có tinh trùng ít, yếu, di dạng",
+    "en": "oligo-astheno-teratozoospermia",
+    "single": "",
+    "source": "chuviettat_O.txt · 3"
+  },
+  {
+    "id": "O-4",
+    "code": "OMR",
+    "vi": "Ký hiệu tiền tệ OMR ( Rials)  của Oman",
+    "en": "Oman, Rials",
+    "single": "",
+    "source": "chuviettat_O.txt · 4"
+  },
+  {
+    "id": "O-5",
+    "code": "OWF",
+    "vi": "Tần số làm việc tối đa",
+    "en": "Optimum Working Frequency",
+    "single": "",
+    "source": "chuviettat_O.txt · 5"
+  },
+  {
+    "id": "O-6",
+    "code": "OWA",
+    "vi": "Module của Microsoft Exchanger Server (một Server phục vụ Mail) truy cập và quản trị Mailbox của họ từ xa",
+    "en": "Outlock Web Access",
+    "single": "",
+    "source": "chuviettat_O.txt · 6"
+  },
+  {
+    "id": "O-7",
+    "code": "OU",
+    "vi": "Đơn vị tổ chức trong AD.",
+    "en": "Organization Unit",
+    "single": "",
+    "source": "chuviettat_O.txt · 7"
+  },
+  {
+    "id": "O-8",
+    "code": "OSI",
+    "vi": "Mô hình liên kết hệ thống mở - chuẩn hóa quốc tế.",
+    "en": "Open System Interconnection",
+    "single": "",
+    "source": "chuviettat_O.txt · 8"
+  },
+  {
+    "id": "O-9",
+    "code": "OSI",
+    "vi": "Mô hình chuẩn OSI liên kết các máy tính từ các nhà cung cấp khác nhau",
+    "en": "Open System Interconnection",
+    "single": "",
+    "source": "chuviettat_O.txt · 9"
+  },
+  {
+    "id": "O-10",
+    "code": "OS Support",
+    "vi": "Hệ điều hành được hổ trợ.",
+    "en": "Operating System Support",
+    "single": "",
+    "source": "chuviettat_O.txt · 10"
+  },
+  {
+    "id": "O-11",
+    "code": "OS",
+    "vi": "Hệ điều hành máy tính.",
+    "en": "Operating System",
+    "single": "",
+    "source": "chuviettat_O.txt · 11"
+  },
+  {
+    "id": "O-12",
+    "code": "OS",
+    "vi": "Hệ điều hành",
+    "en": "Operation System",
+    "single": "",
+    "source": "chuviettat_O.txt · 12"
+  },
+  {
+    "id": "O-13",
+    "code": "OPM",
+    "vi": "Modules bảo vệ quang",
+    "en": "Optical Protection Mudules",
+    "single": "",
+    "source": "chuviettat_O.txt · 13"
+  },
+  {
+    "id": "O-14",
+    "code": "OPCS",
+    "vi": "Điều khiển chuyển mạch bảo vệ quang",
+    "en": "Optical Protection Switching Controller",
+    "single": "",
+    "source": "chuviettat_O.txt · 14"
+  },
+  {
+    "id": "O-15",
+    "code": "OOF",
+    "vi": "Ngoài khung",
+    "en": "Out Of Frame",
+    "single": "",
+    "source": "chuviettat_O.txt · 15"
+  },
+  {
+    "id": "O-16",
+    "code": "omg",
+    "vi": "Điều khiển trò chơi",
+    "en": "oh my god",
+    "single": "",
+    "source": "chuviettat_O.txt · 16"
+  },
+  {
+    "id": "O-17",
+    "code": "omfg",
+    "vi": "Điều khiển trò chơi",
+    "en": "oh my fuking god",
+    "single": "",
+    "source": "chuviettat_O.txt · 17"
+  },
+  {
+    "id": "O-18",
+    "code": "OLTM",
+    "vi": "Bộ ghép đường dây quang",
+    "en": "Optical Line Terminating Mutiplexers",
+    "single": "",
+    "source": "chuviettat_O.txt · 18"
+  },
+  {
+    "id": "O-19",
+    "code": "OHV",
+    "vi": "Trục cam nằm dưới và tác động vào van qua các tay đòn.",
+    "en": "overhead valves",
+    "single": "",
+    "source": "chuviettat_O.txt · 19"
+  },
+  {
+    "id": "O-20",
+    "code": "OFDM",
+    "vi": "Ghép kênh phân chia tần số quang",
+    "en": "Optical Frequency Division Mutiplexing",
+    "single": "",
+    "source": "chuviettat_O.txt · 20"
+  },
+  {
+    "id": "O-21",
+    "code": "ODP",
+    "vi": "Bảo vệ thay đổi quang",
+    "en": "Optical Diverse Protection",
+    "single": "",
+    "source": "chuviettat_O.txt · 21"
+  },
+  {
+    "id": "O-22",
+    "code": "oK",
+    "vi": "",
+    "en": "",
+    "single": "độ Kelvin",
+    "source": "chuviettat_O.txt · 22"
+  },
+  {
+    "id": "O-23",
+    "code": "OK",
+    "vi": "",
+    "en": "",
+    "single": "Tốt",
+    "source": "chuviettat_O.txt · 23"
+  },
+  {
+    "id": "O-24",
+    "code": "oF",
+    "vi": "",
+    "en": "",
+    "single": "độ Fahrenheit",
+    "source": "chuviettat_O.txt · 24"
+  },
+  {
+    "id": "O-25",
+    "code": "Od",
+    "vi": "",
+    "en": "",
+    "single": "Các chất ổn định (Stabilizers)",
+    "source": "chuviettat_O.txt · 25"
+  },
+  {
+    "id": "P-1",
+    "code": "Ptmy",
+    "vi": "rất vui đựoc gặp bạn",
+    "en": "pleased to meet you",
+    "single": "",
+    "source": "chuviettat_P.txt · 1"
+  },
+  {
+    "id": "P-2",
+    "code": "PM",
+    "vi": "tin nhắn riêng",
+    "en": "private message",
+    "single": "",
+    "source": "chuviettat_P.txt · 2"
+  },
+  {
+    "id": "P-3",
+    "code": "Pest",
+    "vi": "xin lỗi vì tôi đánh máy hơi chậm.",
+    "en": "please excuse slow typing",
+    "single": "",
+    "source": "chuviettat_P.txt · 3"
+  },
+  {
+    "id": "P-4",
+    "code": "Pcb",
+    "vi": "gọi lại cho tôi nhé",
+    "en": "please call back",
+    "single": "",
+    "source": "chuviettat_P.txt · 4"
+  },
+  {
+    "id": "P-5",
+    "code": "P2P",
+    "vi": "chat riêng",
+    "en": "person to person",
+    "single": "",
+    "source": "chuviettat_P.txt · 5"
+  },
+  {
+    "id": "P-6",
+    "code": "PPO",
+    "vi": "Tổ chức chữa trị chọn lọc",
+    "en": "Preferred provider organization",
+    "single": "",
+    "source": "chuviettat_P.txt · 6"
+  },
+  {
+    "id": "P-7",
+    "code": "PCP",
+    "vi": "Bác sỹ gia đình",
+    "en": "Primary care physician",
+    "single": "",
+    "source": "chuviettat_P.txt · 7"
+  },
+  {
+    "id": "P-8",
+    "code": "P.N.A",
+    "vi": "Tên bảng danh pháp thống nhất (ra đời năm 1955) dùng thống nhất cho đến nay",
+    "en": "Paris Nomina Anatomica",
+    "single": "",
+    "source": "chuviettat_P.txt · 8"
+  },
+  {
+    "id": "P-9",
+    "code": "PYG",
+    "vi": "Ký hiệu tiền tệ PYG ( Guarani)  của Paraguay",
+    "en": "Paraguay, Guarani",
+    "single": "",
+    "source": "chuviettat_P.txt · 9"
+  },
+  {
+    "id": "P-10",
+    "code": "PLN",
+    "vi": "Ký hiệu tiền tệ PLN ( Zlotych)  của Poland",
+    "en": "Poland, Zlotych",
+    "single": "",
+    "source": "chuviettat_P.txt · 10"
+  },
+  {
+    "id": "P-11",
+    "code": "PKR",
+    "vi": "Ký hiệu tiền tệ PKR ( Rupees)  của Pakistan",
+    "en": "Pakistan, Rupees",
+    "single": "",
+    "source": "chuviettat_P.txt · 11"
+  },
+  {
+    "id": "P-12",
+    "code": "PHP",
+    "vi": "Ký hiệu tiền tệ PHP ( Pesos)  của Philippines",
+    "en": "Philippines, Pesos",
+    "single": "",
+    "source": "chuviettat_P.txt · 12"
+  },
+  {
+    "id": "P-13",
+    "code": "PGK",
+    "vi": "Ký hiệu tiền tệ PGK ( Kina)  của Papua New Guinea",
+    "en": "Papua New Guinea, Kina",
+    "single": "",
+    "source": "chuviettat_P.txt · 13"
+  },
+  {
+    "id": "P-14",
+    "code": "PEN",
+    "vi": "Ký hiệu tiền tệ PEN ( Nuevos Soles)  của Peru",
+    "en": "Peru, Nuevos Soles",
+    "single": "",
+    "source": "chuviettat_P.txt · 14"
+  },
+  {
+    "id": "P-15",
+    "code": "PAB",
+    "vi": "Ký hiệu tiền tệ PAB ( Balboa)  của Panama",
+    "en": "Panama, Balboa",
+    "single": "",
+    "source": "chuviettat_P.txt · 15"
+  },
+  {
+    "id": "P-16",
+    "code": "PWM",
+    "vi": "Điều chế độ rộng xung",
+    "en": "Pulse Width Modulation",
+    "single": "",
+    "source": "chuviettat_P.txt · 16"
+  },
+  {
+    "id": "P-17",
+    "code": "PU",
+    "vi": "Từ dùng trong trò chơi",
+    "en": "power user",
+    "single": "",
+    "source": "chuviettat_P.txt · 17"
+  },
+  {
+    "id": "P-18",
+    "code": "PT",
+    "vi": "",
+    "en": "",
+    "single": "Payload Type",
+    "source": "chuviettat_P.txt · 18"
+  },
+  {
+    "id": "P-19",
+    "code": "PSTN",
+    "vi": "Mạng điện thoại chuyển mạch công cộng",
+    "en": "Public Switching Telephone Network",
+    "single": "",
+    "source": "chuviettat_P.txt · 19"
+  },
+  {
+    "id": "P-20",
+    "code": "PSK",
+    "vi": "Khoá dịch pha",
+    "en": "Phase Shift Keying",
+    "single": "",
+    "source": "chuviettat_P.txt · 20"
+  },
+  {
+    "id": "P-21",
+    "code": "PSC",
+    "vi": "Bộ điều khiển chuyển mạch bảo vệ",
+    "en": "Protection Switching Controler",
+    "single": "",
+    "source": "chuviettat_P.txt · 21"
+  },
+  {
+    "id": "P-22",
+    "code": "PS",
+    "vi": "Bộ chia công suất",
+    "en": "Power Spliter",
+    "single": "",
+    "source": "chuviettat_P.txt · 22"
+  },
+  {
+    "id": "P-23",
+    "code": "PRM",
+    "vi": "Phương pháp tham khảo giao thức",
+    "en": "Protocol Reference Model",
+    "single": "",
+    "source": "chuviettat_P.txt · 23"
+  },
+  {
+    "id": "P-24",
+    "code": "PPP",
+    "vi": "Giao thức kết nối Internet tin cậy thông qua Modem",
+    "en": "Point-to-Point",
+    "single": "",
+    "source": "chuviettat_P.txt · 24"
+  },
+  {
+    "id": "P-25",
+    "code": "PPM",
+    "vi": "Điều chế vị trí xung",
+    "en": "Pulse Position Modulation",
+    "single": "",
+    "source": "chuviettat_P.txt · 25"
+  },
+  {
+    "id": "Q-1",
+    "code": "QAR",
+    "vi": "Ký hiệu tiền tệ QAR ( Rials)  của Qatar",
+    "en": "Qatar, Rials",
+    "single": "",
+    "source": "chuviettat_Q.txt · 1"
+  },
+  {
+    "id": "Q-2",
+    "code": "QAM",
+    "vi": "Điều biên vuông",
+    "en": "Quardrature Am",
+    "single": "",
+    "source": "chuviettat_Q.txt · 2"
+  },
+  {
+    "id": "Q-3",
+    "code": "QTKD",
+    "vi": "",
+    "en": "",
+    "single": "Quản trị kinh doanh",
+    "source": "chuviettat_Q.txt · 3"
+  },
+  {
+    "id": "Q-4",
+    "code": "QTI",
+    "vi": "",
+    "en": "",
+    "single": "Quảng Trị (53 - mã tỉnh, dịch vụ)",
+    "source": "chuviettat_Q.txt · 4"
+  },
+  {
+    "id": "Q-5",
+    "code": "QTE",
+    "vi": "",
+    "en": "",
+    "single": "Quốc Tế (0 - mã tỉnh, dịch vụ)",
+    "source": "chuviettat_Q.txt · 5"
+  },
+  {
+    "id": "Q-6",
+    "code": "QTCSDL",
+    "vi": "",
+    "en": "",
+    "single": "Quản trị Cơ sở dữ liệu",
+    "source": "chuviettat_Q.txt · 6"
+  },
+  {
+    "id": "Q-7",
+    "code": "QT",
+    "vi": "",
+    "en": "",
+    "single": "Quốc tế",
+    "source": "chuviettat_Q.txt · 7"
+  },
+  {
+    "id": "Q-8",
+    "code": "QSX",
+    "vi": "",
+    "en": "",
+    "single": "ĐH KHXH và NV-QGTP.HCM",
+    "source": "chuviettat_Q.txt · 8"
+  },
+  {
+    "id": "Q-9",
+    "code": "QST",
+    "vi": "",
+    "en": "",
+    "single": "ĐH  KH Tự nhiên-QGTP.HCM",
+    "source": "chuviettat_Q.txt · 9"
+  },
+  {
+    "id": "Q-10",
+    "code": "QSQ",
+    "vi": "",
+    "en": "",
+    "single": "ĐH  Quốc Tế-ĐHQGTP.HCM",
+    "source": "chuviettat_Q.txt · 10"
+  },
+  {
+    "id": "Q-11",
+    "code": "QSK",
+    "vi": "",
+    "en": "",
+    "single": "Khoa Kinh tế-ĐHQGTP.HCM",
+    "source": "chuviettat_Q.txt · 11"
+  },
+  {
+    "id": "Q-12",
+    "code": "QSDĐ",
+    "vi": "",
+    "en": "",
+    "single": "quyền sử dụng đất",
+    "source": "chuviettat_Q.txt · 12"
+  },
+  {
+    "id": "Q-13",
+    "code": "QSD",
+    "vi": "",
+    "en": "",
+    "single": "quyền sử dụng",
+    "source": "chuviettat_Q.txt · 13"
+  },
+  {
+    "id": "Q-14",
+    "code": "QSB",
+    "vi": "",
+    "en": "",
+    "single": "ĐH  Bách khoa-QGTP.HCM",
+    "source": "chuviettat_Q.txt · 14"
+  },
+  {
+    "id": "Q-15",
+    "code": "QS",
+    "vi": "",
+    "en": "",
+    "single": "Quân sự",
+    "source": "chuviettat_Q.txt · 15"
+  },
+  {
+    "id": "Q-16",
+    "code": "QS",
+    "vi": "",
+    "en": "",
+    "single": "Môn học quân sự",
+    "source": "chuviettat_Q.txt · 16"
+  },
+  {
+    "id": "Q-17",
+    "code": "QRT",
+    "vi": "",
+    "en": "",
+    "single": "Đài Phát thanh - Truyền hình Quảng Nam",
+    "source": "chuviettat_Q.txt · 17"
+  },
+  {
+    "id": "Q-18",
+    "code": "QPTD",
+    "vi": "",
+    "en": "",
+    "single": "Quốc phòng toàn dân",
+    "source": "chuviettat_Q.txt · 18"
+  },
+  {
+    "id": "Q-19",
+    "code": "QNM",
+    "vi": "",
+    "en": "",
+    "single": "Quảng Nam (510 - mã tỉnh, dịch vụ)",
+    "source": "chuviettat_Q.txt · 19"
+  },
+  {
+    "id": "Q-20",
+    "code": "QNI",
+    "vi": "",
+    "en": "",
+    "single": "Quảng Ngãi (55 - mã tỉnh, dịch vụ)",
+    "source": "chuviettat_Q.txt · 20"
+  },
+  {
+    "id": "Q-21",
+    "code": "QNH",
+    "vi": "",
+    "en": "",
+    "single": "Quảng Ninh (33 - mã tỉnh, dịch vụ)",
+    "source": "chuviettat_Q.txt · 21"
+  },
+  {
+    "id": "Q-22",
+    "code": "QNĐN",
+    "vi": "",
+    "en": "",
+    "single": "Quảng Nam Đà Nẵng",
+    "source": "chuviettat_Q.txt · 22"
+  },
+  {
+    "id": "Q-23",
+    "code": "QN",
+    "vi": "",
+    "en": "",
+    "single": "Quảng Ninh",
+    "source": "chuviettat_Q.txt · 23"
+  },
+  {
+    "id": "Q-24",
+    "code": "QLTT",
+    "vi": "",
+    "en": "",
+    "single": "Quản lý thị trường",
+    "source": "chuviettat_Q.txt · 24"
+  },
+  {
+    "id": "Q-25",
+    "code": "QLĐT",
+    "vi": "",
+    "en": "",
+    "single": "Quản lý Đào tạo",
+    "source": "chuviettat_Q.txt · 25"
+  },
+  {
+    "id": "R-1",
+    "code": "rumf",
+    "vi": "Bạn là nam hay nữ?",
+    "en": "are you male or female?",
+    "single": "",
+    "source": "chuviettat_R.txt · 1"
+  },
+  {
+    "id": "R-2",
+    "code": "Rotfllaughing",
+    "vi": "cười lăn lộn",
+    "en": "rolling on the floor",
+    "single": "",
+    "source": "chuviettat_R.txt · 2"
+  },
+  {
+    "id": "R-3",
+    "code": "r",
+    "vi": "thì, là",
+    "en": "are",
+    "single": "",
+    "source": "chuviettat_R.txt · 3"
+  },
+  {
+    "id": "R-4",
+    "code": "RWF",
+    "vi": "Ký hiệu tiền tệ RWF ( Francs)  của Rwanda",
+    "en": "Rwanda, Francs",
+    "single": "",
+    "source": "chuviettat_R.txt · 4"
+  },
+  {
+    "id": "R-5",
+    "code": "RUR",
+    "vi": "Ký hiệu tiền tệ RUR ( Russia Rubles)  của Tajikistan",
+    "en": "Tajikistan, Russia Rubles",
+    "single": "",
+    "source": "chuviettat_R.txt · 5"
+  },
+  {
+    "id": "R-6",
+    "code": "RUR",
+    "vi": "Ký hiệu tiền tệ RUR ( Rubles)  của Russia",
+    "en": "Russia, Rubles",
+    "single": "",
+    "source": "chuviettat_R.txt · 6"
+  },
+  {
+    "id": "R-7",
+    "code": "ROL",
+    "vi": "Ký hiệu tiền tệ ROL ( Lei)  của Romania",
+    "en": "Romania, Lei",
+    "single": "",
+    "source": "chuviettat_R.txt · 7"
+  },
+  {
+    "id": "R-8",
+    "code": "RSS",
+    "vi": "",
+    "en": "",
+    "single": "Rich Site Summary",
+    "source": "chuviettat_R.txt · 8"
+  },
+  {
+    "id": "R-9",
+    "code": "RR",
+    "vi": "Qui định radio",
+    "en": "Radio Regulation",
+    "single": "",
+    "source": "chuviettat_R.txt · 9"
+  },
+  {
+    "id": "R-10",
+    "code": "RPM",
+    "vi": "Số vòng quay trên mỗi phút.",
+    "en": "Revolutions Per Minute",
+    "single": "",
+    "source": "chuviettat_R.txt · 10"
+  },
+  {
+    "id": "R-11",
+    "code": "ROM",
+    "vi": "Bộ nhớ chỉ đọc, không thể ghi - xóa.",
+    "en": "Read Only Memory",
+    "single": "",
+    "source": "chuviettat_R.txt · 11"
+  },
+  {
+    "id": "R-12",
+    "code": "Roadster",
+    "vi": "",
+    "en": "",
+    "single": "Kiểu xe coupe mui trần và chỉ có 2 chỗ ngồi.",
+    "source": "chuviettat_R.txt · 12"
+  },
+  {
+    "id": "R-13",
+    "code": "RIS",
+    "vi": "Dịch vụ cài đặt từ xa thông qua LAN.",
+    "en": "Remote Installation Service",
+    "single": "",
+    "source": "chuviettat_R.txt · 13"
+  },
+  {
+    "id": "R-14",
+    "code": "RIP",
+    "vi": "chạy trên cổng 512",
+    "en": "Routing Information Protocol",
+    "single": "",
+    "source": "chuviettat_R.txt · 14"
+  },
+  {
+    "id": "R-15",
+    "code": "RIMM",
+    "vi": "",
+    "en": "",
+    "single": "Ram bus Inline Memory Module .",
+    "source": "chuviettat_R.txt · 15"
+  },
+  {
+    "id": "R-16",
+    "code": "RFC",
+    "vi": "Tập hợp những tài liệu về kiến nghị, đề xuất và những lời bình luận liên quan trực tiếp hoặc gián tiếp đến công nghệ, nghi thức mạng INTERNET",
+    "en": "Request For Comment",
+    "single": "",
+    "source": "chuviettat_R.txt · 16"
+  },
+  {
+    "id": "R-17",
+    "code": "RF",
+    "vi": "Tần số radio",
+    "en": "Radio Frequency",
+    "single": "",
+    "source": "chuviettat_R.txt · 17"
+  },
+  {
+    "id": "R-18",
+    "code": "RDF",
+    "vi": "",
+    "en": "",
+    "single": "Resource Description Framework",
+    "source": "chuviettat_R.txt · 18"
+  },
+  {
+    "id": "R-19",
+    "code": "RAM",
+    "vi": "Bộ nhớ truy cập ngẫu nhiên",
+    "en": "Random Access Memory:",
+    "single": "",
+    "source": "chuviettat_R.txt · 19"
+  },
+  {
+    "id": "R-20",
+    "code": "RAID",
+    "vi": "Tích hợp nhiều đĩa cứng dung lượng nhỏ thành một đĩa cứng dung lượng lớn",
+    "en": "Redundant Arrays of Inexpensive Disks",
+    "single": "",
+    "source": "chuviettat_R.txt · 20"
+  },
+  {
+    "id": "R-21",
+    "code": "RAID",
+    "vi": "Hệ thống quản l‎ý nhiều ổ đĩa cùng một lúc.",
+    "en": "Redundant Array of Independent Disks",
+    "single": "",
+    "source": "chuviettat_R.txt · 21"
+  },
+  {
+    "id": "R-22",
+    "code": "ROBOCON",
+    "vi": "",
+    "en": "",
+    "single": "Cuộc thi sáng tạo Robot Châu Á - Thái Bình Dương",
+    "source": "chuviettat_R.txt · 22"
+  },
+  {
+    "id": "R-23",
+    "code": "RLCD",
+    "vi": "",
+    "en": "",
+    "single": "rối loạn cương dương",
+    "source": "chuviettat_R.txt · 23"
+  },
+  {
+    "id": "R-24",
+    "code": "RLC",
+    "vi": "",
+    "en": "",
+    "single": "rối loạn cương",
+    "source": "chuviettat_R.txt · 24"
+  },
+  {
+    "id": "R-25",
+    "code": "RHM",
+    "vi": "",
+    "en": "",
+    "single": "Răng Hàm Mặt",
+    "source": "chuviettat_R.txt · 25"
+  },
+  {
+    "id": "S-1",
+    "code": "sul/syl",
+    "vi": "hẹn gặp sau",
+    "en": "see you later",
+    "single": "",
+    "source": "chuviettat_S.txt · 1"
+  },
+  {
+    "id": "S-2",
+    "code": "sot",
+    "vi": "chút xíu nữa",
+    "en": "short of time",
+    "single": "",
+    "source": "chuviettat_S.txt · 2"
+  },
+  {
+    "id": "S-3",
+    "code": "sit",
+    "vi": "",
+    "en": "",
+    "single": "stay in touch",
+    "source": "chuviettat_S.txt · 3"
+  },
+  {
+    "id": "S-4",
+    "code": "sil",
+    "vi": "",
+    "en": "",
+    "single": "sister-in-law",
+    "source": "chuviettat_S.txt · 4"
+  },
+  {
+    "id": "S-5",
+    "code": "sah",
+    "vi": "ở nhà",
+    "en": "stay at home",
+    "single": "",
+    "source": "chuviettat_S.txt · 5"
+  },
+  {
+    "id": "S-6",
+    "code": "SR",
+    "vi": "Viết tắt tên thuốc",
+    "en": "Sustained Release",
+    "single": "",
+    "source": "chuviettat_S.txt · 6"
+  },
+  {
+    "id": "S-7",
+    "code": "SNF",
+    "vi": "Cơ sở điều dưỡng chuyên môn",
+    "en": "Skilled nursing facility",
+    "single": "",
+    "source": "chuviettat_S.txt · 7"
+  },
+  {
+    "id": "S-8",
+    "code": "SIDA",
+    "vi": "Hội chứng suy giảm miễn dịch mắc phải (tiếng pháp)",
+    "en": "Syndrome d'Immuno Deficience Acquise (fr)",
+    "single": "",
+    "source": "chuviettat_S.txt · 8"
+  },
+  {
+    "id": "S-9",
+    "code": "SB",
+    "vi": "Bicabonat chuẩn",
+    "en": "Standard Bicacbonat",
+    "single": "",
+    "source": "chuviettat_S.txt · 9"
+  },
+  {
+    "id": "S-10",
+    "code": "SARS",
+    "vi": "Hội Chứng Hô Hấp Cấp Tính Nặng",
+    "en": "Severe Acute Respiratory Syndrome",
+    "single": "",
+    "source": "chuviettat_S.txt · 10"
+  },
+  {
+    "id": "S-11",
+    "code": "SARS",
+    "vi": "Hội chứng suy hô hấp cấp",
+    "en": "Severe Atypical Respiratory Syndrome",
+    "single": "",
+    "source": "chuviettat_S.txt · 11"
+  },
+  {
+    "id": "S-12",
+    "code": "SYP",
+    "vi": "Ký hiệu tiền tệ SYP ( Pounds)  của Syria",
+    "en": "Syria, Pounds",
+    "single": "",
+    "source": "chuviettat_S.txt · 12"
+  },
+  {
+    "id": "S-13",
+    "code": "SVC",
+    "vi": "Ký hiệu tiền tệ SVC ( Colones)  của El Salvador",
+    "en": "El Salvador, Colones",
+    "single": "",
+    "source": "chuviettat_S.txt · 13"
+  },
+  {
+    "id": "S-14",
+    "code": "SRG",
+    "vi": "Ký hiệu tiền tệ SRG ( Guilders)  của Suriname",
+    "en": "Suriname, Guilders",
+    "single": "",
+    "source": "chuviettat_S.txt · 14"
+  },
+  {
+    "id": "S-15",
+    "code": "SOS",
+    "vi": "Ký hiệu tiền tệ SOS ( Shillings)  của Somalia",
+    "en": "Somalia, Shillings",
+    "single": "",
+    "source": "chuviettat_S.txt · 15"
+  },
+  {
+    "id": "S-16",
+    "code": "SLL",
+    "vi": "Ký hiệu tiền tệ SLL ( Leones)  của Sierra Leone",
+    "en": "Sierra Leone, Leones",
+    "single": "",
+    "source": "chuviettat_S.txt · 16"
+  },
+  {
+    "id": "S-17",
+    "code": "SKK",
+    "vi": "Ký hiệu tiền tệ SKK ( Koruny)  của Slovakia",
+    "en": "Slovakia, Koruny",
+    "single": "",
+    "source": "chuviettat_S.txt · 17"
+  },
+  {
+    "id": "S-18",
+    "code": "SIT",
+    "vi": "Ký hiệu tiền tệ SIT ( Tolars)  của Slovenia",
+    "en": "Slovenia, Tolars",
+    "single": "",
+    "source": "chuviettat_S.txt · 18"
+  },
+  {
+    "id": "S-19",
+    "code": "SGD",
+    "vi": "Ký hiệu tiền tệ SGD ( Dollars)  của Singapore",
+    "en": "Singapore, Dollars",
+    "single": "",
+    "source": "chuviettat_S.txt · 19"
+  },
+  {
+    "id": "S-20",
+    "code": "SEK",
+    "vi": "Ký hiệu tiền tệ SEK ( Kronor)  của Sweden",
+    "en": "Sweden, Kronor",
+    "single": "",
+    "source": "chuviettat_S.txt · 20"
+  },
+  {
+    "id": "S-21",
+    "code": "SDD",
+    "vi": "Ký hiệu tiền tệ SDD ( Dinars)  của Sudan",
+    "en": "Sudan, Dinars",
+    "single": "",
+    "source": "chuviettat_S.txt · 21"
+  },
+  {
+    "id": "S-22",
+    "code": "SCR",
+    "vi": "Ký hiệu tiền tệ SCR ( Rupees)  của Seychelles",
+    "en": "Seychelles, Rupees",
+    "single": "",
+    "source": "chuviettat_S.txt · 22"
+  },
+  {
+    "id": "S-23",
+    "code": "SBD",
+    "vi": "Ký hiệu tiền tệ SBD ( Dollars)  của Solomon Islands",
+    "en": "Solomon Islands, Dollars",
+    "single": "",
+    "source": "chuviettat_S.txt · 23"
+  },
+  {
+    "id": "S-24",
+    "code": "SAR",
+    "vi": "Ký hiệu tiền tệ SAR ( Riyals)  của Saudi Arabia",
+    "en": "Saudi Arabia, Riyals",
+    "single": "",
+    "source": "chuviettat_S.txt · 24"
+  },
+  {
+    "id": "S-25",
+    "code": "SYNTRAN",
+    "vi": "Truyền đồng bộ",
+    "en": "Synchronization Transmission",
+    "single": "",
+    "source": "chuviettat_S.txt · 25"
+  },
+  {
+    "id": "T-1",
+    "code": "THUHA",
+    "vi": "",
+    "en": "",
+    "single": "Thu Hà test",
+    "source": "chuviettat_T.txt · 1"
+  },
+  {
+    "id": "T-2",
+    "code": "twimc",
+    "vi": "",
+    "en": "",
+    "single": "to whom it may concern",
+    "source": "chuviettat_T.txt · 2"
+  },
+  {
+    "id": "T-3",
+    "code": "TTYL",
+    "vi": "hẹn nói chuyện với bạn sau.",
+    "en": "Talk to you later",
+    "single": "",
+    "source": "chuviettat_T.txt · 3"
+  },
+  {
+    "id": "T-4",
+    "code": "ttul/ttyl",
+    "vi": "nói chuyện với bạn sau",
+    "en": "talk to you later",
+    "single": "",
+    "source": "chuviettat_T.txt · 4"
+  },
+  {
+    "id": "T-5",
+    "code": "tmiktliu",
+    "vi": "",
+    "en": "",
+    "single": "the more I know the less I understand",
+    "source": "chuviettat_T.txt · 5"
+  },
+  {
+    "id": "T-6",
+    "code": "tigf",
+    "vi": "",
+    "en": "",
+    "single": "thanks God, it's Friday",
+    "source": "chuviettat_T.txt · 6"
+  },
+  {
+    "id": "T-7",
+    "code": "tia",
+    "vi": "",
+    "en": "",
+    "single": "thanks in advance",
+    "source": "chuviettat_T.txt · 7"
+  },
+  {
+    "id": "T-8",
+    "code": "tc",
+    "vi": "cẩn thận",
+    "en": "take care",
+    "single": "",
+    "source": "chuviettat_T.txt · 8"
+  },
+  {
+    "id": "T-9",
+    "code": "t",
+    "vi": "trà",
+    "en": "tea",
+    "single": "",
+    "source": "chuviettat_T.txt · 9"
+  },
+  {
+    "id": "T-10",
+    "code": "TZS",
+    "vi": "Ký hiệu tiền tệ TZS ( Shillings)  của Tanzania",
+    "en": "Tanzania, Shillings",
+    "single": "",
+    "source": "chuviettat_T.txt · 10"
+  },
+  {
+    "id": "T-11",
+    "code": "TWD",
+    "vi": "Ký hiệu tiền tệ TWD ( New Dollars)  của Taiwan",
+    "en": "Taiwan, New Dollars",
+    "single": "",
+    "source": "chuviettat_T.txt · 11"
+  },
+  {
+    "id": "T-12",
+    "code": "TVD",
+    "vi": "Ký hiệu tiền tệ TVD ( Tuvalu Dollars)  của Tuvalu",
+    "en": "Tuvalu, Tuvalu Dollars",
+    "single": "",
+    "source": "chuviettat_T.txt · 12"
+  },
+  {
+    "id": "T-13",
+    "code": "TTD",
+    "vi": "Ký hiệu tiền tệ TTD ( Dollars)  của Trinidad and Tobago",
+    "en": "Trinidad and Tobago, Dollars",
+    "single": "",
+    "source": "chuviettat_T.txt · 13"
+  },
+  {
+    "id": "T-14",
+    "code": "TRL",
+    "vi": "Ký hiệu tiền tệ TRL ( Liras)  của Turkey",
+    "en": "Turkey, Liras",
+    "single": "",
+    "source": "chuviettat_T.txt · 14"
+  },
+  {
+    "id": "T-15",
+    "code": "TOP",
+    "vi": "Ký hiệu tiền tệ TOP ( Pa'anga)  của Tonga",
+    "en": "Tonga, Pa'anga",
+    "single": "",
+    "source": "chuviettat_T.txt · 15"
+  },
+  {
+    "id": "T-16",
+    "code": "TND",
+    "vi": "Ký hiệu tiền tệ TND ( Dinars)  của Tunisia",
+    "en": "Tunisia, Dinars",
+    "single": "",
+    "source": "chuviettat_T.txt · 16"
+  },
+  {
+    "id": "T-17",
+    "code": "TMM",
+    "vi": "Ký hiệu tiền tệ TMM ( Manats)  của Turkmenistan",
+    "en": "Turkmenistan, Manats",
+    "single": "",
+    "source": "chuviettat_T.txt · 17"
+  },
+  {
+    "id": "T-18",
+    "code": "THB",
+    "vi": "Ký hiệu tiền tệ THB ( Baht)  của Thailand",
+    "en": "Thailand, Baht",
+    "single": "",
+    "source": "chuviettat_T.txt · 18"
+  },
+  {
+    "id": "T-19",
+    "code": "ty",
+    "vi": "Từ dùng để khen (trò chơi - game)",
+    "en": "thank you",
+    "single": "",
+    "source": "chuviettat_T.txt · 19"
+  },
+  {
+    "id": "T-20",
+    "code": "TUG",
+    "vi": "Nhóm đơn vị nhánh",
+    "en": "Tributary Unit Group",
+    "single": "",
+    "source": "chuviettat_T.txt · 20"
+  },
+  {
+    "id": "T-21",
+    "code": "TU",
+    "vi": "Đơn vị nhánh",
+    "en": "Tributary Unit",
+    "single": "",
+    "source": "chuviettat_T.txt · 21"
+  },
+  {
+    "id": "T-22",
+    "code": "tt",
+    "vi": "Dùng để chỉ cách bắn (trò chơi - game)",
+    "en": "tripe team",
+    "single": "",
+    "source": "chuviettat_T.txt · 22"
+  },
+  {
+    "id": "T-23",
+    "code": "TSI",
+    "vi": "Trao đổi khe thời gian",
+    "en": "Time Slot Interchange",
+    "single": "",
+    "source": "chuviettat_T.txt · 23"
+  },
+  {
+    "id": "T-24",
+    "code": "TSA",
+    "vi": "Ấn định khe thời gian",
+    "en": "Time Slot Assignment",
+    "single": "",
+    "source": "chuviettat_T.txt · 24"
+  },
+  {
+    "id": "T-25",
+    "code": "TRS",
+    "vi": "Hệ thống trung kế vô tuyến",
+    "en": "Trunk Radio System",
+    "single": "",
+    "source": "chuviettat_T.txt · 25"
+  }
+]

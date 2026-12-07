@@ -1,46 +1,28 @@
-# Chữ Viết Tắt
+# Chữ Viết Tắt v1.1 — tra cứu Việt–Anh
 
-Bản phục dựng tối giản đen trắng của trang chủ **chuviettat.com**, dựa trên bản lưu Wayback Machine ngày 28/02/2019 do người dùng cung cấp.
+Phục dựng Chuviettat.com từ trang chủ lưu ngày 28/02/2019 và ZIP chuviettat_data.zip do người dùng cung cấp. Giao diện đen trắng, HTML/CSS/JS thuần, không ảnh, không backend, không CDN. Mở index.html trực tiếp hoặc dùng GitHub Pages.
 
-- [Nguồn lịch sử](https://web.archive.org/web/20190228102004/http://www.chuviettat.com/)
-- [Website dự kiến khi bật Pages](https://xulytiengviet.github.io/chuviettat/)
+## Dữ liệu
+- 450 dòng mới, 18 tệp nguồn (A B C D E G H I K L M N O P Q R S T), mỗi tệp 25 dòng.
+- 361 dòng có hai trường nghĩa; 89 dòng chỉ còn một trường vì TXT mất thông tin cột trống. Giữ nguyên trong trường single; không tự điền vào cột Việt/Anh.
+- 398 mã nếu không phân biệt hoa thường trong bộ 450 dòng. Không xóa các nghĩa khác nhau hay các dòng lịch sử.
+- 24 dòng trang chủ giữ lại riêng, gồm 10 thống kê thiếu nghĩa và 2 ABC thiếu nghĩa. Tổng 474 dòng lịch sử, không phải 474 mã duy nhất.
+- data/A-G.txt, H-N.txt, O-T.txt: bản trích dòng theo thứ tự nguồn, phân cách |; mỗi nhóm 150 dòng. SHA-256 kiểm tra trong tests/site.test.cjs.
+- data/dictionary.json: dữ liệu cấu trúc id/code/vi/en/single/source, có tên tệp nguồn và STT.
+- index.html chứa toàn bộ bảng tĩnh, dùng được ngoại tuyến và đọc được khi JS tắt. Không cần fetch.
+- Dữ liệu chỉ gồm trang đầu của 18 danh mục, không phải toàn bộ website lịch sử; thiếu F J U V W X Y Z trong ZIP mới. Giữ chính tả, nghĩa và thuật ngữ cũ như nguồn, không chứng nhận chính xác chuyên ngành.
 
-## Phạm vi
-
-| Hạng mục | Phục hồi |
-| --- | ---: |
-| CVT mới / hay nhất | 7 dòng (2 dòng ABC không có nghĩa) |
-| Ví dụ trong hướng dẫn và thư ngỏ | 7 dòng |
-| CVT xem nhiều nhất | 10 dòng và số lượt xem lịch sử |
-| Liên kết A–Z | 26 |
-| Thư ngỏ | Toàn văn trong bản HTML |
-| Bài viết, nghiên cứu, slide, video và liên kết website | Tiêu đề, mô tả và liên kết có trong nguồn |
-| Hình ảnh, iframe, mã quảng cáo, theo dõi, thư viện cũ | Không đưa vào website |
-
-24 dòng không đồng nghĩa với 24 mã duy nhất hoặc 24 nghĩa đã xác minh. Các nội dung nguồn có thể chứa sai sót, ví dụ các nghĩa của ABC; giữ nguyên để bảo tồn dữ liệu, không tự sửa hoặc suy diễn. Các mục thống kê không có nghĩa trong nguồn. Không có cơ sở dữ liệu máy chủ, mã nguồn máy tìm kiếm gốc, toàn văn trang con hay nội dung âm thanh/video trong ZIP; các trang con được dẫn về bản lưu, không cam kết còn truy cập được. Nội dung chữ có thể đọc từ ảnh được chuyển thành văn bản; hình ảnh và chi tiết thị giác không được phục dựng. Từ điển cá nhân là chức năng mới, không phải cơ sở dữ liệu gốc.
-
-## Sử dụng
-
-Mở `index.html` trong trình duyệt hiện đại hoặc chạy:
-
-```sh
-python -m http.server 8000
-```
-
-Mở http://localhost:8000. Tìm theo mã hoặc nghĩa, không phân biệt dấu và hoa thường. Bộ lọc A–Z kết hợp với truy vấn; nút Xóa lọc trở về toàn bộ dữ liệu. Mục cá nhân lưu cục bộ bằng localStorage, xuất JSON hoặc xóa được; không đồng bộ lên máy chủ. Không cần cài npm, CDN hay backend.
+## Tra cứu
+Tìm theo chữ tắt hoặc nghĩa Việt/Anh, không dấu, không phân biệt hoa thường. Ưu tiên mã chính xác, hỗ trợ khớp ký hiệu rút gọn, lọc A–Z và #, phân trang 25/50/100. Nghĩa đơn tìm bằng chế độ Tất cả. Mục cá nhân lưu LocalStorage; xuất JSON kết quả hoặc dữ liệu cá nhân. Không gửi thông tin lên máy chủ.
 
 ## Kiểm tra
-
 ```sh
 node --test tests/site.test.cjs
 ```
-
-Bài kiểm tra xác nhận cấu trúc, số dòng nguồn, liên kết A–Z, thống kê, không nhúng media và cú pháp JavaScript. Đây không phải kiểm thử trình duyệt đầu cuối hay kiểm định nội dung toàn bộ website lịch sử.
+Các kiểm tra gồm checksum nguồn, số dòng, mã trùng, tìm kiếm hai chiều, dấu tiếng Việt, cú pháp và HTML. Không thay thế kiểm thử trình duyệt đầu cuối.
 
 ## GitHub Pages
-
-Trong Settings → Pages, chọn Deploy from a branch → main → /(root) → Save. Website tĩnh có thể chạy trực tiếp từ nhánh main. Không cần workflow xây dựng. Trạng thái xuất bản phụ thuộc vào cấu hình Pages thực tế của repository.
-
-## Bảo tồn
-
-Giữ dòng bản quyền lịch sử năm 2015. Bản phục dựng không tự nhận là website gốc đang vận hành; không thay đổi quyền sở hữu nội dung gốc.
+Settings → Pages → Deploy from a branch → main → /(root) → Save.
+Website: https://xulytiengviet.github.io/chuviettat/
+Nguồn lịch sử: https://web.archive.org/web/20190228102004/http://www.chuviettat.com/
+Giữ bản quyền lịch sử năm 2015. Bài viết/trang con chưa có toàn văn được giữ liên kết gốc.
