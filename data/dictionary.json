@@ -3598,5 +3598,101 @@
     "en": "Trunk Radio System",
     "single": "",
     "source": "chuviettat_T.txt · 25"
+  },
+  {
+    "id": "home-1",
+    "code": "TTYL",
+    "vi": "",
+    "en": "Talk to you later",
+    "single": "",
+    "source": "Bản lưu trang chủ"
+  },
+  {
+    "id": "home-2",
+    "code": "foaf",
+    "vi": "",
+    "en": "friend of friend",
+    "single": "",
+    "source": "Bản lưu trang chủ"
+  },
+  {
+    "id": "home-3",
+    "code": "ahrs",
+    "vi": "",
+    "en": "Amp Hours",
+    "single": "",
+    "source": "Bản lưu trang chủ"
+  },
+  {
+    "id": "home-4",
+    "code": "ABC",
+    "vi": "",
+    "en": "Eat Cake Soup",
+    "single": "",
+    "source": "Bản lưu trang chủ"
+  },
+  {
+    "id": "home-5",
+    "code": "ABC",
+    "vi": "",
+    "en": "Eating fish ball noodles",
+    "single": "",
+    "source": "Bản lưu trang chủ"
+  },
+  {
+    "id": "home-8",
+    "code": "UBND",
+    "vi": "Uỷ ban Nhân dân",
+    "en": "",
+    "single": "",
+    "source": "Bản lưu trang chủ"
+  },
+  {
+    "id": "home-9",
+    "code": "HĐND",
+    "vi": "Hội đồng Nhân dân",
+    "en": "",
+    "single": "",
+    "source": "Bản lưu trang chủ"
+  },
+  {
+    "id": "home-10",
+    "code": "GD&ĐT",
+    "vi": "Bộ Giáo dục và Đào tạo",
+    "en": "",
+    "single": "",
+    "source": "Bản lưu trang chủ"
+  },
+  {
+    "id": "home-11",
+    "code": "/QĐ-ĐHĐN",
+    "vi": "số công văn",
+    "en": "",
+    "single": "",
+    "source": "Bản lưu trang chủ"
+  },
+  {
+    "id": "home-12",
+    "code": "IMHO",
+    "vi": "",
+    "en": "in my humble opinion",
+    "single": "",
+    "source": "Bản lưu trang chủ"
+  },
+  {
+    "id": "home-13",
+    "code": "U",
+    "vi": "",
+    "en": "you",
+    "single": "",
+    "source": "Bản lưu trang chủ"
+  },
+  {
+    "id": "home-14",
+    "code": "4",
+    "vi": "",
+    "en": "for",
+    "single": "",
+    "source": "Bản lưu trang chủ"
   }
 ]
