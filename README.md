@@ -4,7 +4,7 @@ Công cụ tra cứu chữ viết tắt Việt–Anh tối giản. Phát triển
 
 - Website: https://xulytiengviet.github.io/chuviettat/
 - Tìm theo chữ tắt hoặc nghĩa; lọc A–Z, số và ký hiệu; không phân biệt hoa thường hoặc dấu tiếng Việt.
-- Dữ liệu 2026 dòng; mục tiêu 100.000 chưa đạt.
+- Dữ liệu 2228 dòng; mục tiêu 100.000 chưa đạt.
 - 89 dòng từ tệp nguồn có một trường nghĩa chưa xác định cột, hiển thị không gắn nhãn ngôn ngữ.
 - Dữ liệu cá nhân lưu cục bộ theo khóa LocalStorage tương thích phiên bản trước.
 - Không có menu, bài viết, hình ảnh, liên kết lịch sử, analytics, CDN, backend hoặc yêu cầu mạng khi tra cứu.
@@ -51,3 +51,27 @@ New public rows: 134; 69 existing rows linked to source evidence; 20 uncertain s
 # Gen Z 217 — v1.9.1
 
 Nguồn do người dùng cung cấp, 217 mục, 24 diễn giải bị cắt cuối. 200 mục mới, 17 mục liên kết với nghĩa đã có. Chỉ dùng phần nguồn còn đọc được; nghĩa diễn giải ngắn, không sao chép toàn văn. Các dạng đầy đủ tiếng Anh của mã CV, GPA, DTR, IYKYK, MVP, OP, OT... là bổ sung biên tập, chưa xác minh độc lập. Không khẳng định hiệu quả mewing. Phân loại general_term cho từ ngữ thông dụng; không tính là chữ viết tắt. Giữ đa nghĩa OP, OT, Cap, NPC. Nguồn line và ordinal trong evidence; danh mục tiếp nhận genz217-intake.json. Các mục mới status=review. Không thay đổi giao diện tối giản.
+
+# v1.9.2 — Gen Z, Teencode & Emoji
+
+Source: three user-supplied files, 63 JS groups (83 variants), 145 slang CSV rows, 73 emoji CSV rows. Repository https://github.com/NandKishor-10/gen-Z-directory has no license or static slang dataset in inspected tree; app calls Supabase. No remote data retrieved, no upstream code copied. It informs architecture only.
+
+{
+  "slang": {
+    "added": 103,
+    "linked": 37,
+    "candidate": 6
+  },
+  "emoji": {
+    "added": 65,
+    "linked": 0,
+    "candidate": 8
+  },
+  "words": {
+    "added": 34,
+    "linked": 47,
+    "candidate": 2
+  }
+}
+
+One slang source (Asl) has two senses. Source row counts differ from outcome counts. Held items are kept in research/genz192-candidates.json (term and reason only), not public search. Definitions independently phrased in Vietnamese, review pending. Emoji are Unicode text, not pictures, and meanings depend on context. Variation selectors and spaces ignored for emoji exact lookup. The MIT license applies to original software, not unknown third-party datasets. See corpus100k-audit.json for metrics; 100K remains target.

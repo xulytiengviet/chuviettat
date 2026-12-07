@@ -1,0 +1,2100 @@
+[
+  {
+    "source": "slang",
+    "ordinal": 1,
+    "code": "W",
+    "outcome": "added",
+    "id": "genz192-slang-0001"
+  },
+  {
+    "source": "slang",
+    "ordinal": 2,
+    "code": "L",
+    "outcome": "added",
+    "id": "genz192-slang-0002"
+  },
+  {
+    "source": "slang",
+    "ordinal": 3,
+    "code": "L+ratio",
+    "outcome": "added",
+    "id": "genz192-slang-0003"
+  },
+  {
+    "source": "slang",
+    "ordinal": 4,
+    "code": "Dank",
+    "outcome": "added",
+    "id": "genz192-slang-0004"
+  },
+  {
+    "source": "slang",
+    "ordinal": 5,
+    "code": "Cheugy",
+    "outcome": "added",
+    "id": "genz192-slang-0005"
+  },
+  {
+    "source": "slang",
+    "ordinal": 6,
+    "code": "TFW",
+    "outcome": "added",
+    "id": "genz192-slang-0006"
+  },
+  {
+    "source": "slang",
+    "ordinal": 7,
+    "code": "Woke",
+    "outcome": "added",
+    "id": "genz192-slang-0007"
+  },
+  {
+    "source": "slang",
+    "ordinal": 8,
+    "code": "Bop",
+    "outcome": "linked",
+    "id": "genz19-015"
+  },
+  {
+    "source": "slang",
+    "ordinal": 9,
+    "code": "G.O.A.T",
+    "outcome": "added",
+    "id": "genz192-slang-0008"
+  },
+  {
+    "source": "slang",
+    "ordinal": 10,
+    "code": "Smol",
+    "outcome": "added",
+    "id": "genz192-slang-0009"
+  },
+  {
+    "source": "slang",
+    "ordinal": 11,
+    "code": "Fam",
+    "outcome": "added",
+    "id": "genz192-slang-0010"
+  },
+  {
+    "source": "slang",
+    "ordinal": 12,
+    "code": "Glow up",
+    "outcome": "linked",
+    "id": "genz19-074"
+  },
+  {
+    "source": "slang",
+    "ordinal": 13,
+    "code": "Stan",
+    "outcome": "linked",
+    "id": "genz19-178"
+  },
+  {
+    "source": "slang",
+    "ordinal": 14,
+    "code": "Ghosting",
+    "outcome": "added",
+    "id": "genz192-slang-0011"
+  },
+  {
+    "source": "slang",
+    "ordinal": 15,
+    "code": "Salty",
+    "outcome": "linked",
+    "id": "genz19-160"
+  },
+  {
+    "source": "slang",
+    "ordinal": 16,
+    "code": "Sip tea",
+    "outcome": "added",
+    "id": "genz192-slang-0012"
+  },
+  {
+    "source": "slang",
+    "ordinal": 17,
+    "code": "Drip",
+    "outcome": "added",
+    "id": "genz192-slang-0013"
+  },
+  {
+    "source": "slang",
+    "ordinal": 18,
+    "code": "Iykyk",
+    "outcome": "linked",
+    "id": "genz19-096"
+  },
+  {
+    "source": "slang",
+    "ordinal": 19,
+    "code": "Rent free",
+    "outcome": "linked",
+    "id": "genz19-155"
+  },
+  {
+    "source": "slang",
+    "ordinal": 20,
+    "code": "Catch these hands",
+    "outcome": "added",
+    "id": "genz192-slang-0014"
+  },
+  {
+    "source": "slang",
+    "ordinal": 21,
+    "code": "Drag",
+    "outcome": "added",
+    "id": "genz192-slang-0015"
+  },
+  {
+    "source": "slang",
+    "ordinal": 22,
+    "code": "Bussin’",
+    "outcome": "added",
+    "id": "genz192-slang-0016"
+  },
+  {
+    "source": "slang",
+    "ordinal": 23,
+    "code": "Snatched",
+    "outcome": "linked",
+    "id": "genz19-173"
+  },
+  {
+    "source": "slang",
+    "ordinal": 24,
+    "code": "Cancel culture",
+    "outcome": "added",
+    "id": "genz192-slang-0017"
+  },
+  {
+    "source": "slang",
+    "ordinal": 25,
+    "code": "Ffs",
+    "outcome": "added",
+    "id": "genz192-slang-0018"
+  },
+  {
+    "source": "slang",
+    "ordinal": 26,
+    "code": "e-boy",
+    "outcome": "added",
+    "id": "genz192-slang-0019"
+  },
+  {
+    "source": "slang",
+    "ordinal": 27,
+    "code": "e-girl",
+    "outcome": "added",
+    "id": "genz192-slang-0020"
+  },
+  {
+    "source": "slang",
+    "ordinal": 28,
+    "code": "Big yikes",
+    "outcome": "added",
+    "id": "genz192-slang-0021"
+  },
+  {
+    "source": "slang",
+    "ordinal": 29,
+    "code": "Finna",
+    "outcome": "added",
+    "id": "genz192-slang-0022"
+  },
+  {
+    "source": "slang",
+    "ordinal": 30,
+    "code": "cap",
+    "outcome": "linked",
+    "id": "genz19-025"
+  },
+  {
+    "source": "slang",
+    "ordinal": 31,
+    "code": "High-key",
+    "outcome": "added",
+    "id": "genz192-slang-0023"
+  },
+  {
+    "source": "slang",
+    "ordinal": 32,
+    "code": "Simp",
+    "outcome": "linked",
+    "id": "genz19-168"
+  },
+  {
+    "source": "slang",
+    "ordinal": 33,
+    "code": "Camp",
+    "outcome": "added",
+    "id": "genz192-slang-0024"
+  },
+  {
+    "source": "slang",
+    "ordinal": 34,
+    "code": "Snack",
+    "outcome": "added",
+    "id": "genz192-slang-0025"
+  },
+  {
+    "source": "slang",
+    "ordinal": 35,
+    "code": "Take several seats",
+    "outcome": "added",
+    "id": "genz192-slang-0026"
+  },
+  {
+    "source": "slang",
+    "ordinal": 36,
+    "code": "Sheesh",
+    "outcome": "added",
+    "id": "genz192-slang-0027"
+  },
+  {
+    "source": "slang",
+    "ordinal": 37,
+    "code": "Hits different",
+    "outcome": "added",
+    "id": "genz192-slang-0028"
+  },
+  {
+    "source": "slang",
+    "ordinal": 38,
+    "code": "Bet",
+    "outcome": "added",
+    "id": "genz192-slang-0029"
+  },
+  {
+    "source": "slang",
+    "ordinal": 39,
+    "code": "Periodt",
+    "outcome": "added",
+    "id": "genz192-slang-0030"
+  },
+  {
+    "source": "slang",
+    "ordinal": 40,
+    "code": "Finesse",
+    "outcome": "added",
+    "id": "genz192-slang-0031"
+  },
+  {
+    "source": "slang",
+    "ordinal": 41,
+    "code": "I’m weak",
+    "outcome": "added",
+    "id": "genz192-slang-0032"
+  },
+  {
+    "source": "slang",
+    "ordinal": 42,
+    "code": "Main character",
+    "outcome": "linked",
+    "id": "genz19-110"
+  },
+  {
+    "source": "slang",
+    "ordinal": 43,
+    "code": "Sis",
+    "outcome": "linked",
+    "id": "en17-0029"
+  },
+  {
+    "source": "slang",
+    "ordinal": 44,
+    "code": "Sending me",
+    "outcome": "added",
+    "id": "genz192-slang-0033"
+  },
+  {
+    "source": "slang",
+    "ordinal": 45,
+    "code": "Gaup",
+    "outcome": "candidate"
+  },
+  {
+    "source": "slang",
+    "ordinal": 46,
+    "code": "This ain’t it, chief",
+    "outcome": "added",
+    "id": "genz192-slang-0034"
+  },
+  {
+    "source": "slang",
+    "ordinal": 47,
+    "code": "Extra",
+    "outcome": "added",
+    "id": "genz192-slang-0035"
+  },
+  {
+    "source": "slang",
+    "ordinal": 48,
+    "code": "Clapback",
+    "outcome": "added",
+    "id": "genz192-slang-0036"
+  },
+  {
+    "source": "slang",
+    "ordinal": 49,
+    "code": "@ me",
+    "outcome": "added",
+    "id": "genz192-slang-0037"
+  },
+  {
+    "source": "slang",
+    "ordinal": 50,
+    "code": "Asl",
+    "outcome": "added",
+    "id": "genz192-slang-0038"
+  },
+  {
+    "source": "slang",
+    "ordinal": 50,
+    "code": "Asl",
+    "outcome": "added",
+    "id": "genz192-slang-0039"
+  },
+  {
+    "source": "slang",
+    "ordinal": 51,
+    "code": "Bang 30s",
+    "outcome": "candidate"
+  },
+  {
+    "source": "slang",
+    "ordinal": 52,
+    "code": "Based",
+    "outcome": "linked",
+    "id": "genz19-009"
+  },
+  {
+    "source": "slang",
+    "ordinal": 53,
+    "code": "Beat your face",
+    "outcome": "added",
+    "id": "genz192-slang-0040"
+  },
+  {
+    "source": "slang",
+    "ordinal": 54,
+    "code": "Big mad",
+    "outcome": "added",
+    "id": "genz192-slang-0041"
+  },
+  {
+    "source": "slang",
+    "ordinal": 55,
+    "code": "Body count",
+    "outcome": "added",
+    "id": "genz192-slang-0042"
+  },
+  {
+    "source": "slang",
+    "ordinal": 56,
+    "code": "Boujee",
+    "outcome": "added",
+    "id": "genz192-slang-0043"
+  },
+  {
+    "source": "slang",
+    "ordinal": 57,
+    "code": "Bussy",
+    "outcome": "added",
+    "id": "genz192-slang-0044"
+  },
+  {
+    "source": "slang",
+    "ordinal": 58,
+    "code": "Cringe",
+    "outcome": "linked",
+    "id": "genz19-038"
+  },
+  {
+    "source": "slang",
+    "ordinal": 59,
+    "code": "Ded",
+    "outcome": "added",
+    "id": "genz192-slang-0045"
+  },
+  {
+    "source": "slang",
+    "ordinal": 60,
+    "code": "Facts",
+    "outcome": "added",
+    "id": "genz192-slang-0046"
+  },
+  {
+    "source": "slang",
+    "ordinal": 61,
+    "code": "Glow-up",
+    "outcome": "added",
+    "id": "genz192-slang-0047"
+  },
+  {
+    "source": "slang",
+    "ordinal": 62,
+    "code": "I oop",
+    "outcome": "added",
+    "id": "genz192-slang-0048"
+  },
+  {
+    "source": "slang",
+    "ordinal": 63,
+    "code": "t's giving…",
+    "outcome": "candidate"
+  },
+  {
+    "source": "slang",
+    "ordinal": 64,
+    "code": "Lit",
+    "outcome": "linked",
+    "id": "genz19-103"
+  },
+  {
+    "source": "slang",
+    "ordinal": 65,
+    "code": "Mid",
+    "outcome": "added",
+    "id": "genz192-slang-0049"
+  },
+  {
+    "source": "slang",
+    "ordinal": 66,
+    "code": "Not you",
+    "outcome": "added",
+    "id": "genz192-slang-0050"
+  },
+  {
+    "source": "slang",
+    "ordinal": 67,
+    "code": "NPC",
+    "outcome": "linked",
+    "id": "genz19-129"
+  },
+  {
+    "source": "slang",
+    "ordinal": 68,
+    "code": "OK boomer",
+    "outcome": "added",
+    "id": "genz192-slang-0051"
+  },
+  {
+    "source": "slang",
+    "ordinal": 69,
+    "code": "On god",
+    "outcome": "added",
+    "id": "genz192-slang-0052"
+  },
+  {
+    "source": "slang",
+    "ordinal": 70,
+    "code": "Ratio",
+    "outcome": "added",
+    "id": "genz192-slang-0053"
+  },
+  {
+    "source": "slang",
+    "ordinal": 71,
+    "code": "Rizz",
+    "outcome": "linked",
+    "id": "genz19-157"
+  },
+  {
+    "source": "slang",
+    "ordinal": 72,
+    "code": "Sksksk",
+    "outcome": "added",
+    "id": "genz192-slang-0054"
+  },
+  {
+    "source": "slang",
+    "ordinal": 73,
+    "code": "Slaps",
+    "outcome": "added",
+    "id": "genz192-slang-0055"
+  },
+  {
+    "source": "slang",
+    "ordinal": 74,
+    "code": "Sus",
+    "outcome": "linked",
+    "id": "genz19-180"
+  },
+  {
+    "source": "slang",
+    "ordinal": 75,
+    "code": "Slay",
+    "outcome": "linked",
+    "id": "slang-0067"
+  },
+  {
+    "source": "slang",
+    "ordinal": 76,
+    "code": "Tea",
+    "outcome": "linked",
+    "id": "genz19-184"
+  },
+  {
+    "source": "slang",
+    "ordinal": 77,
+    "code": "Understood the assignment",
+    "outcome": "added",
+    "id": "genz192-slang-0056"
+  },
+  {
+    "source": "slang",
+    "ordinal": 78,
+    "code": "Valid",
+    "outcome": "added",
+    "id": "genz192-slang-0057"
+  },
+  {
+    "source": "slang",
+    "ordinal": 79,
+    "code": "Vibe Check",
+    "outcome": "linked",
+    "id": "genz19-211"
+  },
+  {
+    "source": "slang",
+    "ordinal": 80,
+    "code": "Vibing",
+    "outcome": "added",
+    "id": "genz192-slang-0058"
+  },
+  {
+    "source": "slang",
+    "ordinal": 81,
+    "code": "Wig",
+    "outcome": "added",
+    "id": "genz192-slang-0059"
+  },
+  {
+    "source": "slang",
+    "ordinal": 82,
+    "code": "Word",
+    "outcome": "added",
+    "id": "genz192-slang-0060"
+  },
+  {
+    "source": "slang",
+    "ordinal": 83,
+    "code": "Af",
+    "outcome": "linked",
+    "id": "c100k-00501"
+  },
+  {
+    "source": "slang",
+    "ordinal": 84,
+    "code": "Big brain",
+    "outcome": "candidate"
+  },
+  {
+    "source": "slang",
+    "ordinal": 85,
+    "code": "Chad",
+    "outcome": "added",
+    "id": "genz192-slang-0061"
+  },
+  {
+    "source": "slang",
+    "ordinal": 86,
+    "code": "Clapped",
+    "outcome": "added",
+    "id": "genz192-slang-0062"
+  },
+  {
+    "source": "slang",
+    "ordinal": 87,
+    "code": "Clown",
+    "outcome": "added",
+    "id": "genz192-slang-0063"
+  },
+  {
+    "source": "slang",
+    "ordinal": 88,
+    "code": "Cringy",
+    "outcome": "added",
+    "id": "genz192-slang-0064"
+  },
+  {
+    "source": "slang",
+    "ordinal": 89,
+    "code": "fomo",
+    "outcome": "linked",
+    "id": "c100k-00477"
+  },
+  {
+    "source": "slang",
+    "ordinal": 90,
+    "code": "Fr",
+    "outcome": "added",
+    "id": "genz192-slang-0065"
+  },
+  {
+    "source": "slang",
+    "ordinal": 91,
+    "code": "I can’t even",
+    "outcome": "added",
+    "id": "genz192-slang-0066"
+  },
+  {
+    "source": "slang",
+    "ordinal": 92,
+    "code": "Ion",
+    "outcome": "added",
+    "id": "genz192-slang-0067"
+  },
+  {
+    "source": "slang",
+    "ordinal": 93,
+    "code": "IRL",
+    "outcome": "linked",
+    "id": "c100k-00488"
+  },
+  {
+    "source": "slang",
+    "ordinal": 94,
+    "code": "Karen",
+    "outcome": "added",
+    "id": "genz192-slang-0068"
+  },
+  {
+    "source": "slang",
+    "ordinal": 95,
+    "code": "Low key",
+    "outcome": "added",
+    "id": "genz192-slang-0069"
+  },
+  {
+    "source": "slang",
+    "ordinal": 96,
+    "code": "Mom",
+    "outcome": "added",
+    "id": "genz192-slang-0070"
+  },
+  {
+    "source": "slang",
+    "ordinal": 97,
+    "code": "Dad",
+    "outcome": "added",
+    "id": "genz192-slang-0071"
+  },
+  {
+    "source": "slang",
+    "ordinal": 98,
+    "code": "NGL",
+    "outcome": "linked",
+    "id": "c100k-00489"
+  },
+  {
+    "source": "slang",
+    "ordinal": 99,
+    "code": "Pick me girl",
+    "outcome": "added",
+    "id": "genz192-slang-0072"
+  },
+  {
+    "source": "slang",
+    "ordinal": 100,
+    "code": "Boomer",
+    "outcome": "added",
+    "id": "genz192-slang-0073"
+  },
+  {
+    "source": "slang",
+    "ordinal": 101,
+    "code": "Sleeping on",
+    "outcome": "added",
+    "id": "genz192-slang-0074"
+  },
+  {
+    "source": "slang",
+    "ordinal": 102,
+    "code": "Shade",
+    "outcome": "added",
+    "id": "genz192-slang-0075"
+  },
+  {
+    "source": "slang",
+    "ordinal": 103,
+    "code": "Shook",
+    "outcome": "added",
+    "id": "genz192-slang-0076"
+  },
+  {
+    "source": "slang",
+    "ordinal": 104,
+    "code": "Smh",
+    "outcome": "linked",
+    "id": "c100k-00505"
+  },
+  {
+    "source": "slang",
+    "ordinal": 105,
+    "code": "TBH",
+    "outcome": "linked",
+    "id": "c100k-00490"
+  },
+  {
+    "source": "slang",
+    "ordinal": 106,
+    "code": "Thirsty",
+    "outcome": "added",
+    "id": "genz192-slang-0077"
+  },
+  {
+    "source": "slang",
+    "ordinal": 107,
+    "code": "Thirst trap",
+    "outcome": "linked",
+    "id": "genz19-189"
+  },
+  {
+    "source": "slang",
+    "ordinal": 108,
+    "code": "Yas",
+    "outcome": "added",
+    "id": "genz192-slang-0078"
+  },
+  {
+    "source": "slang",
+    "ordinal": 109,
+    "code": "Yeet",
+    "outcome": "added",
+    "id": "genz192-slang-0079"
+  },
+  {
+    "source": "slang",
+    "ordinal": 110,
+    "code": "ick",
+    "outcome": "linked",
+    "id": "genz19-092"
+  },
+  {
+    "source": "slang",
+    "ordinal": 111,
+    "code": "naur",
+    "outcome": "added",
+    "id": "genz192-slang-0080"
+  },
+  {
+    "source": "slang",
+    "ordinal": 112,
+    "code": "Say less",
+    "outcome": "added",
+    "id": "genz192-slang-0081"
+  },
+  {
+    "source": "slang",
+    "ordinal": 113,
+    "code": "Unserious",
+    "outcome": "added",
+    "id": "genz192-slang-0082"
+  },
+  {
+    "source": "slang",
+    "ordinal": 114,
+    "code": "Gagged",
+    "outcome": "added",
+    "id": "genz192-slang-0083"
+  },
+  {
+    "source": "slang",
+    "ordinal": 115,
+    "code": "Ate",
+    "outcome": "linked",
+    "id": "genz19-004"
+  },
+  {
+    "source": "slang",
+    "ordinal": 116,
+    "code": "Poggers",
+    "outcome": "added",
+    "id": "genz192-slang-0084"
+  },
+  {
+    "source": "slang",
+    "ordinal": 117,
+    "code": "Heather",
+    "outcome": "added",
+    "id": "genz192-slang-0085"
+  },
+  {
+    "source": "slang",
+    "ordinal": 118,
+    "code": "Wth",
+    "outcome": "linked",
+    "id": "en17-0015"
+  },
+  {
+    "source": "slang",
+    "ordinal": 119,
+    "code": "Flex",
+    "outcome": "linked",
+    "id": "slang-0029"
+  },
+  {
+    "source": "slang",
+    "ordinal": 120,
+    "code": "Gucci",
+    "outcome": "added",
+    "id": "genz192-slang-0086"
+  },
+  {
+    "source": "slang",
+    "ordinal": 121,
+    "code": "Hot girl summer",
+    "outcome": "added",
+    "id": "genz192-slang-0087"
+  },
+  {
+    "source": "slang",
+    "ordinal": 122,
+    "code": "Sturdy",
+    "outcome": "added",
+    "id": "genz192-slang-0088"
+  },
+  {
+    "source": "slang",
+    "ordinal": 123,
+    "code": "Skill issue",
+    "outcome": "added",
+    "id": "genz192-slang-0089"
+  },
+  {
+    "source": "slang",
+    "ordinal": 124,
+    "code": "TNTL",
+    "outcome": "added",
+    "id": "genz192-slang-0090"
+  },
+  {
+    "source": "slang",
+    "ordinal": 125,
+    "code": "G2G",
+    "outcome": "added",
+    "id": "genz192-slang-0091"
+  },
+  {
+    "source": "slang",
+    "ordinal": 126,
+    "code": "YNK",
+    "outcome": "added",
+    "id": "genz192-slang-0092"
+  },
+  {
+    "source": "slang",
+    "ordinal": 127,
+    "code": "CSL",
+    "outcome": "added",
+    "id": "genz192-slang-0093"
+  },
+  {
+    "source": "slang",
+    "ordinal": 128,
+    "code": "GMTA",
+    "outcome": "added",
+    "id": "genz192-slang-0094"
+  },
+  {
+    "source": "slang",
+    "ordinal": 129,
+    "code": "IMO",
+    "outcome": "linked",
+    "id": "I-3"
+  },
+  {
+    "source": "slang",
+    "ordinal": 130,
+    "code": "IMOH",
+    "outcome": "candidate"
+  },
+  {
+    "source": "slang",
+    "ordinal": 131,
+    "code": "JK",
+    "outcome": "linked",
+    "id": "en17-0037"
+  },
+  {
+    "source": "slang",
+    "ordinal": 132,
+    "code": "Bae",
+    "outcome": "linked",
+    "id": "en17-0003"
+  },
+  {
+    "source": "slang",
+    "ordinal": 133,
+    "code": "SSDD",
+    "outcome": "added",
+    "id": "genz192-slang-0095"
+  },
+  {
+    "source": "slang",
+    "ordinal": 134,
+    "code": "WYWH",
+    "outcome": "added",
+    "id": "genz192-slang-0096"
+  },
+  {
+    "source": "slang",
+    "ordinal": 135,
+    "code": "Benching",
+    "outcome": "added",
+    "id": "genz192-slang-0097"
+  },
+  {
+    "source": "slang",
+    "ordinal": 136,
+    "code": "Breadcumbing",
+    "outcome": "candidate"
+  },
+  {
+    "source": "slang",
+    "ordinal": 137,
+    "code": "Cuffing",
+    "outcome": "added",
+    "id": "genz192-slang-0098"
+  },
+  {
+    "source": "slang",
+    "ordinal": 138,
+    "code": "DTR",
+    "outcome": "linked",
+    "id": "genz19-053"
+  },
+  {
+    "source": "slang",
+    "ordinal": 139,
+    "code": "Gaslighting",
+    "outcome": "added",
+    "id": "genz192-slang-0099"
+  },
+  {
+    "source": "slang",
+    "ordinal": 140,
+    "code": "ILY",
+    "outcome": "linked",
+    "id": "c100k-00508"
+  },
+  {
+    "source": "slang",
+    "ordinal": 141,
+    "code": "Pink flags",
+    "outcome": "added",
+    "id": "genz192-slang-0100"
+  },
+  {
+    "source": "slang",
+    "ordinal": 142,
+    "code": "Smash",
+    "outcome": "added",
+    "id": "genz192-slang-0101"
+  },
+  {
+    "source": "slang",
+    "ordinal": 143,
+    "code": "Situationship",
+    "outcome": "linked",
+    "id": "genz19-169"
+  },
+  {
+    "source": "slang",
+    "ordinal": 144,
+    "code": "Zaddy",
+    "outcome": "added",
+    "id": "genz192-slang-0102"
+  },
+  {
+    "source": "slang",
+    "ordinal": 145,
+    "code": "Zombie-ing",
+    "outcome": "added",
+    "id": "genz192-slang-0103"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 1,
+    "code": "💀",
+    "outcome": "added",
+    "id": "genz192-emoji-0104"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 2,
+    "code": "🤡",
+    "outcome": "added",
+    "id": "genz192-emoji-0105"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 3,
+    "code": "😭",
+    "outcome": "added",
+    "id": "genz192-emoji-0106"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 4,
+    "code": "😅",
+    "outcome": "added",
+    "id": "genz192-emoji-0107"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 5,
+    "code": "👍",
+    "outcome": "added",
+    "id": "genz192-emoji-0108"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 6,
+    "code": "🙏",
+    "outcome": "added",
+    "id": "genz192-emoji-0109"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 7,
+    "code": "🔥",
+    "outcome": "added",
+    "id": "genz192-emoji-0110"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 8,
+    "code": "♻️",
+    "outcome": "added",
+    "id": "genz192-emoji-0111"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 9,
+    "code": "👀",
+    "outcome": "added",
+    "id": "genz192-emoji-0112"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 10,
+    "code": "🙃",
+    "outcome": "added",
+    "id": "genz192-emoji-0113"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 11,
+    "code": "⏳",
+    "outcome": "added",
+    "id": "genz192-emoji-0114"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 12,
+    "code": "🤰",
+    "outcome": "added",
+    "id": "genz192-emoji-0115"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 13,
+    "code": "🙂",
+    "outcome": "added",
+    "id": "genz192-emoji-0116"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 14,
+    "code": "👁️👄👁️",
+    "outcome": "added",
+    "id": "genz192-emoji-0117"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 15,
+    "code": "😗",
+    "outcome": "added",
+    "id": "genz192-emoji-0118"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 16,
+    "code": "❤️",
+    "outcome": "added",
+    "id": "genz192-emoji-0119"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 17,
+    "code": "🤪",
+    "outcome": "added",
+    "id": "genz192-emoji-0120"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 18,
+    "code": "🧢",
+    "outcome": "added",
+    "id": "genz192-emoji-0121"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 19,
+    "code": "💳💥💳💥💳💥",
+    "outcome": "added",
+    "id": "genz192-emoji-0122"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 20,
+    "code": "👉👈",
+    "outcome": "added",
+    "id": "genz192-emoji-0123"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 21,
+    "code": "✨✨🧚🧚",
+    "outcome": "added",
+    "id": "genz192-emoji-0124"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 22,
+    "code": "😙👌",
+    "outcome": "added",
+    "id": "genz192-emoji-0125"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 23,
+    "code": "💅",
+    "outcome": "added",
+    "id": "genz192-emoji-0126"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 24,
+    "code": "🐸☕",
+    "outcome": "added",
+    "id": "genz192-emoji-0127"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 25,
+    "code": "🦦",
+    "outcome": "added",
+    "id": "genz192-emoji-0128"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 26,
+    "code": "🧍",
+    "outcome": "added",
+    "id": "genz192-emoji-0129"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 27,
+    "code": "🅱️",
+    "outcome": "added",
+    "id": "genz192-emoji-0130"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 28,
+    "code": "🅿",
+    "outcome": "added",
+    "id": "genz192-emoji-0131"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 29,
+    "code": "🍁",
+    "outcome": "added",
+    "id": "genz192-emoji-0132"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 30,
+    "code": "👀🕷️👀",
+    "outcome": "added",
+    "id": "genz192-emoji-0133"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 31,
+    "code": "🐐",
+    "outcome": "added",
+    "id": "genz192-emoji-0134"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 32,
+    "code": "🧎‍♀️🏌️‍♀️",
+    "outcome": "added",
+    "id": "genz192-emoji-0135"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 33,
+    "code": "🤸🚆",
+    "outcome": "added",
+    "id": "genz192-emoji-0136"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 34,
+    "code": "💨🚣",
+    "outcome": "added",
+    "id": "genz192-emoji-0137"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 35,
+    "code": "😃 👉🚪",
+    "outcome": "candidate"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 36,
+    "code": "👩‍🍼🤾‍♀️🗑️",
+    "outcome": "added",
+    "id": "genz192-emoji-0138"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 37,
+    "code": "😃🖕",
+    "outcome": "added",
+    "id": "genz192-emoji-0139"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 38,
+    "code": "🔫😃",
+    "outcome": "added",
+    "id": "genz192-emoji-0140"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 39,
+    "code": "🏃‍♀️💨",
+    "outcome": "added",
+    "id": "genz192-emoji-0141"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 40,
+    "code": "🍿🤏😯",
+    "outcome": "added",
+    "id": "genz192-emoji-0142"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 41,
+    "code": "🧍🚗💨",
+    "outcome": "candidate"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 42,
+    "code": "🦟🦗🦟🦗",
+    "outcome": "added",
+    "id": "genz192-emoji-0143"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 43,
+    "code": "🏃‍♀️🛺💨",
+    "outcome": "added",
+    "id": "genz192-emoji-0144"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 44,
+    "code": "🕳️👩‍🦯",
+    "outcome": "candidate"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 45,
+    "code": "👩‍🦽",
+    "outcome": "candidate"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 46,
+    "code": "🍑💨",
+    "outcome": "added",
+    "id": "genz192-emoji-0145"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 47,
+    "code": "✊😐",
+    "outcome": "added",
+    "id": "genz192-emoji-0146"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 48,
+    "code": "🌚🌝",
+    "outcome": "candidate"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 49,
+    "code": "🙄✋",
+    "outcome": "added",
+    "id": "genz192-emoji-0147"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 50,
+    "code": "🌜🤝🌛",
+    "outcome": "added",
+    "id": "genz192-emoji-0148"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 51,
+    "code": "👨‍💻🧴",
+    "outcome": "candidate"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 52,
+    "code": "🧨☄️👩‍🦽",
+    "outcome": "candidate"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 53,
+    "code": "🧃🐢",
+    "outcome": "added",
+    "id": "genz192-emoji-0149"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 54,
+    "code": "💪🐷",
+    "outcome": "added",
+    "id": "genz192-emoji-0150"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 55,
+    "code": "🚪👈😡",
+    "outcome": "added",
+    "id": "genz192-emoji-0151"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 56,
+    "code": "🎷🐛",
+    "outcome": "added",
+    "id": "genz192-emoji-0152"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 57,
+    "code": "🛏️🤺",
+    "outcome": "added",
+    "id": "genz192-emoji-0153"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 58,
+    "code": "☺️💅",
+    "outcome": "added",
+    "id": "genz192-emoji-0154"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 59,
+    "code": "🪂🕳️",
+    "outcome": "added",
+    "id": "genz192-emoji-0155"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 60,
+    "code": "👩🤏",
+    "outcome": "added",
+    "id": "genz192-emoji-0156"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 61,
+    "code": "🕳️🎢",
+    "outcome": "added",
+    "id": "genz192-emoji-0157"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 62,
+    "code": "🚪🚶‍♀️ 🏌️‍♀️",
+    "outcome": "added",
+    "id": "genz192-emoji-0158"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 63,
+    "code": "☝️😮",
+    "outcome": "added",
+    "id": "genz192-emoji-0159"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 64,
+    "code": "🤳🤼",
+    "outcome": "added",
+    "id": "genz192-emoji-0160"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 65,
+    "code": "👉🙄👈",
+    "outcome": "added",
+    "id": "genz192-emoji-0161"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 66,
+    "code": "🤡🪞",
+    "outcome": "added",
+    "id": "genz192-emoji-0162"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 67,
+    "code": "😎🕶️🤏🙂",
+    "outcome": "added",
+    "id": "genz192-emoji-0163"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 68,
+    "code": "🐂💩",
+    "outcome": "added",
+    "id": "genz192-emoji-0164"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 69,
+    "code": "👩‍🦽🧎‍♀️🦽",
+    "outcome": "added",
+    "id": "genz192-emoji-0165"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 70,
+    "code": "🎤🦆",
+    "outcome": "added",
+    "id": "genz192-emoji-0166"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 71,
+    "code": "🤰🤛",
+    "outcome": "candidate"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 72,
+    "code": "🔭🦔",
+    "outcome": "added",
+    "id": "genz192-emoji-0167"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 73,
+    "code": "👂🤏👂",
+    "outcome": "added",
+    "id": "genz192-emoji-0168"
+  },
+  {
+    "source": "words",
+    "ordinal": 1,
+    "code": "iu",
+    "outcome": "added",
+    "id": "genz192-words-0169"
+  },
+  {
+    "source": "words",
+    "ordinal": 2,
+    "code": "e",
+    "outcome": "linked",
+    "id": "exp-0002"
+  },
+  {
+    "source": "words",
+    "ordinal": 3,
+    "code": "a",
+    "outcome": "linked",
+    "id": "exp-0001"
+  },
+  {
+    "source": "words",
+    "ordinal": 4,
+    "code": "ng",
+    "outcome": "linked",
+    "id": "exp-0004"
+  },
+  {
+    "source": "words",
+    "ordinal": 5,
+    "code": "xynk",
+    "outcome": "added",
+    "id": "genz192-words-0170"
+  },
+  {
+    "source": "words",
+    "ordinal": 6,
+    "code": "c",
+    "outcome": "linked",
+    "id": "exp-0005"
+  },
+  {
+    "source": "words",
+    "ordinal": 6,
+    "code": "chj",
+    "outcome": "added",
+    "id": "genz192-words-0171"
+  },
+  {
+    "source": "words",
+    "ordinal": 7,
+    "code": "ad",
+    "outcome": "added",
+    "id": "genz192-words-0172"
+  },
+  {
+    "source": "words",
+    "ordinal": 8,
+    "code": "b",
+    "outcome": "linked",
+    "id": "exp-0003"
+  },
+  {
+    "source": "words",
+    "ordinal": 9,
+    "code": "mk",
+    "outcome": "linked",
+    "id": "exp-0006"
+  },
+  {
+    "source": "words",
+    "ordinal": 10,
+    "code": "cô vy",
+    "outcome": "added",
+    "id": "genz192-words-0173"
+  },
+  {
+    "source": "words",
+    "ordinal": 11,
+    "code": "ekip",
+    "outcome": "added",
+    "id": "genz192-words-0174"
+  },
+  {
+    "source": "words",
+    "ordinal": 11,
+    "code": "ê-kíp",
+    "outcome": "added",
+    "id": "genz192-words-0175"
+  },
+  {
+    "source": "words",
+    "ordinal": 12,
+    "code": "k",
+    "outcome": "linked",
+    "id": "exp-0007"
+  },
+  {
+    "source": "words",
+    "ordinal": 12,
+    "code": "ko",
+    "outcome": "linked",
+    "id": "exp-0008"
+  },
+  {
+    "source": "words",
+    "ordinal": 12,
+    "code": "hk",
+    "outcome": "linked",
+    "id": "exp-0009"
+  },
+  {
+    "source": "words",
+    "ordinal": 12,
+    "code": "hong",
+    "outcome": "added",
+    "id": "genz192-words-0176"
+  },
+  {
+    "source": "words",
+    "ordinal": 12,
+    "code": "hok",
+    "outcome": "linked",
+    "id": "c100k-00531"
+  },
+  {
+    "source": "words",
+    "ordinal": 12,
+    "code": "khg",
+    "outcome": "linked",
+    "id": "exp-0010"
+  },
+  {
+    "source": "words",
+    "ordinal": 12,
+    "code": "khum",
+    "outcome": "linked",
+    "id": "slang-0037"
+  },
+  {
+    "source": "words",
+    "ordinal": 13,
+    "code": "tui",
+    "outcome": "added",
+    "id": "genz192-words-0177"
+  },
+  {
+    "source": "words",
+    "ordinal": 13,
+    "code": "t",
+    "outcome": "linked",
+    "id": "exp-0011"
+  },
+  {
+    "source": "words",
+    "ordinal": 14,
+    "code": "ngt",
+    "outcome": "linked",
+    "id": "exp-0012"
+  },
+  {
+    "source": "words",
+    "ordinal": 14,
+    "code": "nt",
+    "outcome": "linked",
+    "id": "exp-0013"
+  },
+  {
+    "source": "words",
+    "ordinal": 14,
+    "code": "ngta",
+    "outcome": "linked",
+    "id": "exp-0014"
+  },
+  {
+    "source": "words",
+    "ordinal": 15,
+    "code": "r",
+    "outcome": "linked",
+    "id": "exp-0015"
+  },
+  {
+    "source": "words",
+    "ordinal": 16,
+    "code": "huhu",
+    "outcome": "added",
+    "id": "genz192-words-0178"
+  },
+  {
+    "source": "words",
+    "ordinal": 17,
+    "code": "mn",
+    "outcome": "linked",
+    "id": "exp-0016"
+  },
+  {
+    "source": "words",
+    "ordinal": 17,
+    "code": "mng",
+    "outcome": "linked",
+    "id": "exp-0017"
+  },
+  {
+    "source": "words",
+    "ordinal": 18,
+    "code": "dt",
+    "outcome": "linked",
+    "id": "exp-0018"
+  },
+  {
+    "source": "words",
+    "ordinal": 18,
+    "code": "đt",
+    "outcome": "linked",
+    "id": "exp-0019"
+  },
+  {
+    "source": "words",
+    "ordinal": 19,
+    "code": "dc",
+    "outcome": "linked",
+    "id": "exp-0020"
+  },
+  {
+    "source": "words",
+    "ordinal": 19,
+    "code": "đc",
+    "outcome": "linked",
+    "id": "exp-0021"
+  },
+  {
+    "source": "words",
+    "ordinal": 20,
+    "code": "trc",
+    "outcome": "linked",
+    "id": "exp-0022"
+  },
+  {
+    "source": "words",
+    "ordinal": 21,
+    "code": "wa",
+    "outcome": "added",
+    "id": "genz192-words-0179"
+  },
+  {
+    "source": "words",
+    "ordinal": 22,
+    "code": "hjhj",
+    "outcome": "added",
+    "id": "genz192-words-0180"
+  },
+  {
+    "source": "words",
+    "ordinal": 23,
+    "code": "vd",
+    "outcome": "linked",
+    "id": "exp-0023"
+  },
+  {
+    "source": "words",
+    "ordinal": 24,
+    "code": "bjt",
+    "outcome": "added",
+    "id": "genz192-words-0181"
+  },
+  {
+    "source": "words",
+    "ordinal": 24,
+    "code": "bt",
+    "outcome": "linked",
+    "id": "exp-0024"
+  },
+  {
+    "source": "words",
+    "ordinal": 25,
+    "code": "cx",
+    "outcome": "linked",
+    "id": "exp-0025"
+  },
+  {
+    "source": "words",
+    "ordinal": 26,
+    "code": "s",
+    "outcome": "linked",
+    "id": "exp-0026"
+  },
+  {
+    "source": "words",
+    "ordinal": 27,
+    "code": "he lo",
+    "outcome": "added",
+    "id": "genz192-words-0182"
+  },
+  {
+    "source": "words",
+    "ordinal": 27,
+    "code": "he lu",
+    "outcome": "added",
+    "id": "genz192-words-0183"
+  },
+  {
+    "source": "words",
+    "ordinal": 28,
+    "code": "vcl",
+    "outcome": "linked",
+    "id": "c100k-00565"
+  },
+  {
+    "source": "words",
+    "ordinal": 28,
+    "code": "vl",
+    "outcome": "linked",
+    "id": "c100k-00566"
+  },
+  {
+    "source": "words",
+    "ordinal": 29,
+    "code": "ntn",
+    "outcome": "linked",
+    "id": "exp-0027"
+  },
+  {
+    "source": "words",
+    "ordinal": 30,
+    "code": "haiz",
+    "outcome": "added",
+    "id": "genz192-words-0184"
+  },
+  {
+    "source": "words",
+    "ordinal": 30,
+    "code": "haizz",
+    "outcome": "added",
+    "id": "genz192-words-0185"
+  },
+  {
+    "source": "words",
+    "ordinal": 31,
+    "code": "ak",
+    "outcome": "added",
+    "id": "genz192-words-0186"
+  },
+  {
+    "source": "words",
+    "ordinal": 32,
+    "code": "ny",
+    "outcome": "linked",
+    "id": "exp-0028"
+  },
+  {
+    "source": "words",
+    "ordinal": 33,
+    "code": "vk",
+    "outcome": "linked",
+    "id": "c100k-00520"
+  },
+  {
+    "source": "words",
+    "ordinal": 34,
+    "code": "ck",
+    "outcome": "linked",
+    "id": "c100k-00519"
+  },
+  {
+    "source": "words",
+    "ordinal": 35,
+    "code": "ns",
+    "outcome": "linked",
+    "id": "exp-0029"
+  },
+  {
+    "source": "words",
+    "ordinal": 36,
+    "code": "nóng bỏng",
+    "outcome": "added",
+    "id": "genz192-words-0187"
+  },
+  {
+    "source": "words",
+    "ordinal": 37,
+    "code": "nhiu",
+    "outcome": "added",
+    "id": "genz192-words-0188"
+  },
+  {
+    "source": "words",
+    "ordinal": 38,
+    "code": "m",
+    "outcome": "linked",
+    "id": "exp-0030"
+  },
+  {
+    "source": "words",
+    "ordinal": 39,
+    "code": "hic",
+    "outcome": "added",
+    "id": "genz192-words-0189"
+  },
+  {
+    "source": "words",
+    "ordinal": 40,
+    "code": "mlem mlem",
+    "outcome": "linked",
+    "id": "slang-0055"
+  },
+  {
+    "source": "words",
+    "ordinal": 41,
+    "code": "vjp",
+    "outcome": "candidate"
+  },
+  {
+    "source": "words",
+    "ordinal": 42,
+    "code": "j",
+    "outcome": "linked",
+    "id": "c100k-00534"
+  },
+  {
+    "source": "words",
+    "ordinal": 43,
+    "code": "bia đia",
+    "outcome": "added",
+    "id": "genz192-words-0190"
+  },
+  {
+    "source": "words",
+    "ordinal": 43,
+    "code": "buê đuê",
+    "outcome": "added",
+    "id": "genz192-words-0191"
+  },
+  {
+    "source": "words",
+    "ordinal": 44,
+    "code": "fishu",
+    "outcome": "added",
+    "id": "genz192-words-0192"
+  },
+  {
+    "source": "words",
+    "ordinal": 45,
+    "code": "z",
+    "outcome": "linked",
+    "id": "c100k-00535"
+  },
+  {
+    "source": "words",
+    "ordinal": 46,
+    "code": "j z tr",
+    "outcome": "added",
+    "id": "genz192-words-0193"
+  },
+  {
+    "source": "words",
+    "ordinal": 47,
+    "code": "vs",
+    "outcome": "linked",
+    "id": "exp-0031"
+  },
+  {
+    "source": "words",
+    "ordinal": 48,
+    "code": "bùn",
+    "outcome": "added",
+    "id": "genz192-words-0194"
+  },
+  {
+    "source": "words",
+    "ordinal": 49,
+    "code": "hp",
+    "outcome": "linked",
+    "id": "exp-0032"
+  },
+  {
+    "source": "words",
+    "ordinal": 50,
+    "code": "xin lũi",
+    "outcome": "added",
+    "id": "genz192-words-0195"
+  },
+  {
+    "source": "words",
+    "ordinal": 51,
+    "code": "thg",
+    "outcome": "linked",
+    "id": "exp-0033"
+  },
+  {
+    "source": "words",
+    "ordinal": 52,
+    "code": "dthw",
+    "outcome": "candidate"
+  },
+  {
+    "source": "words",
+    "ordinal": 53,
+    "code": "đzai",
+    "outcome": "added",
+    "id": "genz192-words-0196"
+  },
+  {
+    "source": "words",
+    "ordinal": 54,
+    "code": "cđm",
+    "outcome": "linked",
+    "id": "exp-0034"
+  },
+  {
+    "source": "words",
+    "ordinal": 55,
+    "code": "qđ",
+    "outcome": "linked",
+    "id": "exp-0035"
+  },
+  {
+    "source": "words",
+    "ordinal": 56,
+    "code": "kkk",
+    "outcome": "added",
+    "id": "genz192-words-0197"
+  },
+  {
+    "source": "words",
+    "ordinal": 56,
+    "code": "kakaka",
+    "outcome": "added",
+    "id": "genz192-words-0198"
+  },
+  {
+    "source": "words",
+    "ordinal": 57,
+    "code": "ét o ét",
+    "outcome": "added",
+    "id": "genz192-words-0199"
+  },
+  {
+    "source": "words",
+    "ordinal": 58,
+    "code": "trap boy",
+    "outcome": "added",
+    "id": "genz192-words-0200"
+  },
+  {
+    "source": "words",
+    "ordinal": 59,
+    "code": "u là trời",
+    "outcome": "linked",
+    "id": "slang-0073"
+  },
+  {
+    "source": "words",
+    "ordinal": 60,
+    "code": "ô dề",
+    "outcome": "added",
+    "id": "genz192-words-0201"
+  },
+  {
+    "source": "words",
+    "ordinal": 61,
+    "code": "bjo",
+    "outcome": "added",
+    "id": "genz192-words-0202"
+  },
+  {
+    "source": "words",
+    "ordinal": 62,
+    "code": "xu cà na",
+    "outcome": "linked",
+    "id": "slang-0077"
+  },
+  {
+    "source": "words",
+    "ordinal": 63,
+    "code": "cty",
+    "outcome": "linked",
+    "id": "exp-0036"
+  }
+]

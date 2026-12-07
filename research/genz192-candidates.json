@@ -1,0 +1,114 @@
+[
+  {
+    "source": "slang",
+    "ordinal": 45,
+    "code": "Gaup",
+    "reason": "Cần xác minh cách viết hoặc nghĩa nguồn",
+    "status": "candidate"
+  },
+  {
+    "source": "slang",
+    "ordinal": 51,
+    "code": "Bang 30s",
+    "reason": "Cần xác minh cách viết hoặc nghĩa nguồn",
+    "status": "candidate"
+  },
+  {
+    "source": "slang",
+    "ordinal": 63,
+    "code": "t's giving…",
+    "reason": "Cần xác minh cách viết hoặc nghĩa nguồn",
+    "status": "candidate"
+  },
+  {
+    "source": "slang",
+    "ordinal": 84,
+    "code": "Big brain",
+    "reason": "Cần xác minh cách viết hoặc nghĩa nguồn",
+    "status": "candidate"
+  },
+  {
+    "source": "slang",
+    "ordinal": 130,
+    "code": "IMOH",
+    "reason": "Cần xác minh cách viết hoặc nghĩa nguồn",
+    "status": "candidate"
+  },
+  {
+    "source": "slang",
+    "ordinal": 136,
+    "code": "Breadcumbing",
+    "reason": "Cần xác minh cách viết hoặc nghĩa nguồn",
+    "status": "candidate"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 35,
+    "code": "😃 👉🚪",
+    "reason": "Ngữ cảnh không rõ hoặc có thể gây hiểu sai",
+    "status": "candidate"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 41,
+    "code": "🧍🚗💨",
+    "reason": "Ngữ cảnh không rõ hoặc có thể gây hiểu sai",
+    "status": "candidate"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 44,
+    "code": "🕳️👩‍🦯",
+    "reason": "Ngữ cảnh không rõ hoặc có thể gây hiểu sai",
+    "status": "candidate"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 45,
+    "code": "👩‍🦽",
+    "reason": "Ngữ cảnh không rõ hoặc có thể gây hiểu sai",
+    "status": "candidate"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 48,
+    "code": "🌚🌝",
+    "reason": "Ngữ cảnh không rõ hoặc có thể gây hiểu sai",
+    "status": "candidate"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 51,
+    "code": "👨‍💻🧴",
+    "reason": "Ngữ cảnh không rõ hoặc có thể gây hiểu sai",
+    "status": "candidate"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 52,
+    "code": "🧨☄️👩‍🦽",
+    "reason": "Ngữ cảnh không rõ hoặc có thể gây hiểu sai",
+    "status": "candidate"
+  },
+  {
+    "source": "emoji",
+    "ordinal": 71,
+    "code": "🤰🤛",
+    "reason": "Ngữ cảnh không rõ hoặc có thể gây hiểu sai",
+    "status": "candidate"
+  },
+  {
+    "source": "words",
+    "ordinal": 41,
+    "code": "vjp",
+    "reason": "Nghĩa hoặc cách tạo mã cần xác minh",
+    "status": "candidate"
+  },
+  {
+    "source": "words",
+    "ordinal": 52,
+    "code": "dthw",
+    "reason": "Nghĩa hoặc cách tạo mã cần xác minh",
+    "status": "candidate"
+  }
+]

@@ -1540,7 +1540,17 @@
     "vi": "theo ý tôi",
     "en": "in my opinion",
     "single": "",
-    "source": "chuviettat_I.txt · 3"
+    "source": "chuviettat_I.txt · 3",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 129,
+        "gloss": "Theo ý kiến của tôi"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "I-4",
@@ -3912,7 +3922,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 3,
+        "gloss": "anh"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0002",
@@ -3922,7 +3942,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 2,
+        "gloss": "em"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0003",
@@ -3932,7 +3962,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 8,
+        "gloss": "bạn"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0004",
@@ -3942,7 +3982,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 4,
+        "gloss": "người"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0005",
@@ -3952,7 +4002,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 6,
+        "gloss": "chị"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0006",
@@ -3962,7 +4022,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 9,
+        "gloss": "mình"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0007",
@@ -3972,7 +4042,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 12,
+        "gloss": "không"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0008",
@@ -3990,10 +4070,18 @@
         "refs": [
           8
         ]
+      },
+      {
+        "id": "genz192-words",
+        "ordinal": 12,
+        "gloss": "không"
       }
     ],
     "register": "thân mật",
-    "slang": true
+    "slang": true,
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0009",
@@ -4003,7 +4091,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 12,
+        "gloss": "không"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0010",
@@ -4013,7 +4111,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 12,
+        "gloss": "không"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0011",
@@ -4023,7 +4131,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 13,
+        "gloss": "tôi"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0012",
@@ -4033,7 +4151,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 14,
+        "gloss": "người ta"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0013",
@@ -4043,7 +4171,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 14,
+        "gloss": "người ta"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0014",
@@ -4053,7 +4191,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 14,
+        "gloss": "người ta"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0015",
@@ -4063,7 +4211,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 15,
+        "gloss": "rồi"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0016",
@@ -4073,7 +4231,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 17,
+        "gloss": "mọi người"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0017",
@@ -4083,7 +4251,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 17,
+        "gloss": "mọi người"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0018",
@@ -4093,7 +4271,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 18,
+        "gloss": "điện thoại"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0019",
@@ -4103,7 +4291,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 18,
+        "gloss": "điện thoại"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0020",
@@ -4113,7 +4311,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 19,
+        "gloss": "được"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0021",
@@ -4123,7 +4331,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 19,
+        "gloss": "được"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0022",
@@ -4133,7 +4351,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 20,
+        "gloss": "trước"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0023",
@@ -4143,7 +4371,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 23,
+        "gloss": "ví dụ"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0024",
@@ -4153,7 +4391,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 24,
+        "gloss": "biết"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0025",
@@ -4163,7 +4411,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 25,
+        "gloss": "cũng"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0026",
@@ -4173,7 +4431,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 26,
+        "gloss": "sao"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0027",
@@ -4183,7 +4451,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 29,
+        "gloss": "như thế nào"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0028",
@@ -4193,7 +4471,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 32,
+        "gloss": "người yêu"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0029",
@@ -4203,7 +4491,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 35,
+        "gloss": "nói"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0030",
@@ -4213,7 +4511,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 38,
+        "gloss": "mày"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0031",
@@ -4223,7 +4531,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 47,
+        "gloss": "với"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0032",
@@ -4233,7 +4551,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 49,
+        "gloss": "hạnh phúc"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0033",
@@ -4243,7 +4571,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 51,
+        "gloss": "thắng"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0034",
@@ -4253,7 +4591,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 54,
+        "gloss": "cộng đồng mạng"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0035",
@@ -4263,7 +4611,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 55,
+        "gloss": "quyết định"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0036",
@@ -4273,7 +4631,17 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 63,
+        "gloss": "công ty"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "exp-0037",
@@ -12383,10 +12751,16 @@
         "line": 190,
         "sourceTruncated": false,
         "gloss": "Sợ bỏ lỡ trải nghiệm mà người khác đang có"
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 89,
+        "gloss": "Sợ bỏ lỡ"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ]
   },
   {
@@ -12581,10 +12955,16 @@
       {
         "id": "english-paste-20261207",
         "line": 50
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 93,
+        "gloss": "Ngoài đời thực"
       }
     ],
     "contexts": [
-      "Tin nhắn – teencode"
+      "Tin nhắn – teencode",
+      "Ngôn ngữ mạng"
     ]
   },
   {
@@ -12605,10 +12985,16 @@
         "line": 364,
         "sourceTruncated": false,
         "gloss": "Nói thật nhé"
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 98,
+        "gloss": "Nói thật nhé"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ]
   },
   {
@@ -12633,11 +13019,17 @@
         "line": 550,
         "sourceTruncated": false,
         "gloss": "Thành thật mà nói"
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 105,
+        "gloss": "Thành thật mà nói"
       }
     ],
     "contexts": [
       "Tin nhắn – teencode",
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ]
   },
   {
@@ -12829,10 +13221,16 @@
       {
         "id": "english-paste-20261207",
         "line": 143
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 83,
+        "gloss": "Rất, cực kỳ (thô tục)"
       }
     ],
     "contexts": [
-      "Mạng xã hội"
+      "Mạng xã hội",
+      "Ngôn ngữ mạng"
     ]
   },
   {
@@ -12890,7 +13288,17 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 104,
+        "gloss": "Lắc đầu vì thất vọng hoặc ngán ngẩm"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "c100k-00506",
@@ -12949,10 +13357,16 @@
       {
         "id": "english-paste-20261207",
         "line": 11
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 140,
+        "gloss": "Tôi yêu bạn"
       }
     ],
     "contexts": [
-      "Tình yêu – giao tiếp"
+      "Tình yêu – giao tiếp",
+      "Ngôn ngữ mạng"
     ]
   },
   {
@@ -13141,7 +13555,17 @@
     "kind": "informal_variant",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 34,
+        "gloss": "chồng"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "c100k-00520",
@@ -13153,7 +13577,17 @@
     "kind": "informal_variant",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 33,
+        "gloss": "vợ"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "c100k-00521",
@@ -13285,7 +13719,17 @@
     "kind": "informal_variant",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 12,
+        "gloss": "không"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "c100k-00532",
@@ -13329,10 +13773,18 @@
         "refs": [
           8
         ]
+      },
+      {
+        "id": "genz192-words",
+        "ordinal": 42,
+        "gloss": "gì"
       }
     ],
     "register": "thân mật",
-    "slang": true
+    "slang": true,
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "c100k-00535",
@@ -13344,7 +13796,17 @@
     "kind": "informal_variant",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 45,
+        "gloss": "vậy"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "c100k-00536",
@@ -13713,7 +14175,17 @@
     "kind": "informal_variant",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 28,
+        "gloss": "Thán từ nhấn mạnh, thô tục"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "c100k-00566",
@@ -13725,7 +14197,17 @@
     "kind": "informal_variant",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 28,
+        "gloss": "Thán từ nhấn mạnh, thô tục"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   },
   {
     "id": "c100k-00567",
@@ -18577,10 +19059,16 @@
         "line": 184,
         "sourceTruncated": false,
         "gloss": "Khoe thành tích hoặc đồ có giá trị"
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 119,
+        "gloss": "Khoe khoang hoặc phô trương"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ]
   },
   {
@@ -18775,7 +19263,15 @@
         "refs": [
           34
         ]
+      },
+      {
+        "id": "genz192-words",
+        "ordinal": 12,
+        "gloss": "không"
       }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
     ]
   },
   {
@@ -19231,10 +19727,16 @@
         "line": 343,
         "sourceTruncated": false,
         "gloss": "Khen đồ ăn ngon hoặc ai đó hấp dẫn"
+      },
+      {
+        "id": "genz192-words",
+        "ordinal": 40,
+        "gloss": "Tượng thanh tiếng liếm; thể hiện sự thèm hoặc hấp dẫn"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ]
   },
   {
@@ -19519,10 +20021,16 @@
         "line": 514,
         "sourceTruncated": false,
         "gloss": "Thể hiện xuất sắc"
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 75,
+        "gloss": "Thể hiện rất xuất sắc"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ]
   },
   {
@@ -19677,10 +20185,16 @@
         "line": 619,
         "sourceTruncated": true,
         "gloss": "Thán từ ngạc nhiên"
+      },
+      {
+        "id": "genz192-words",
+        "ordinal": 59,
+        "gloss": "trời ơi"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ]
   },
   {
@@ -19780,10 +20294,16 @@
         "line": 652,
         "sourceTruncated": false,
         "gloss": "Xui xẻo, không may"
+      },
+      {
+        "id": "genz192-words",
+        "ordinal": 62,
+        "gloss": "xui xẻo"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ]
   },
   {
@@ -20011,10 +20531,16 @@
       {
         "id": "english-paste-20261207",
         "line": 14
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 132,
+        "gloss": "Cách gọi thân mật người yêu"
       }
     ],
     "contexts": [
-      "Tình yêu – giao tiếp"
+      "Tình yêu – giao tiếp",
+      "Ngôn ngữ mạng"
     ],
     "register": "thân mật",
     "slang": true
@@ -20287,10 +20813,16 @@
       {
         "id": "english-paste-20261207",
         "line": 41
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 118,
+        "gloss": "Cái quái gì"
       }
     ],
     "contexts": [
-      "Tin nhắn – teencode"
+      "Tin nhắn – teencode",
+      "Ngôn ngữ mạng"
     ],
     "register": "thô tục hoặc suồng sã",
     "slang": true
@@ -20609,10 +21141,16 @@
       {
         "id": "english-paste-20261207",
         "line": 74
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 43,
+        "gloss": "Cách gọi thân mật bạn bè"
       }
     ],
     "contexts": [
-      "Tin nhắn – teencode"
+      "Tin nhắn – teencode",
+      "Ngôn ngữ mạng"
     ],
     "register": "thân mật",
     "slang": true
@@ -20793,10 +21331,16 @@
       {
         "id": "english-paste-20261207",
         "line": 84
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 131,
+        "gloss": "Đùa thôi"
       }
     ],
     "contexts": [
-      "Tin nhắn – teencode"
+      "Tin nhắn – teencode",
+      "Ngôn ngữ mạng"
     ],
     "register": "thân mật",
     "slang": true
@@ -22968,10 +23512,16 @@
         "ordinal": 4,
         "line": 13,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 115,
+        "gloss": "Thể hiện xuất sắc"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -23092,10 +23642,16 @@
         "ordinal": 9,
         "line": 28,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 52,
+        "gloss": "Lời tán thành một quan điểm"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -23241,10 +23797,16 @@
         "ordinal": 15,
         "line": 46,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 8,
+        "gloss": "Bài hát hoặc album rất hay"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -23465,10 +24027,16 @@
         "ordinal": 25,
         "line": 76,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 30,
+        "gloss": "Nói dối hoặc nói quá"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -23787,10 +24355,16 @@
         "ordinal": 38,
         "line": 115,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 58,
+        "gloss": "Ngượng hoặc xấu hổ thay"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -24157,10 +24731,16 @@
         "ordinal": 53,
         "line": 160,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 138,
+        "gloss": "Xác định rõ mối quan hệ"
       }
     ],
     "contexts": [
-      "Tình yêu – quan hệ"
+      "Tình yêu – quan hệ",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -24580,10 +25160,16 @@
         "ordinal": 74,
         "line": 223,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 12,
+        "gloss": "Thay đổi theo hướng tốt hơn"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -25022,10 +25608,16 @@
         "ordinal": 92,
         "line": 277,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 110,
+        "gloss": "Cảm giác khó chịu hoặc đột ngột mất hứng"
       }
     ],
     "contexts": [
-      "Tình yêu – quan hệ"
+      "Tình yêu – quan hệ",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -25120,10 +25712,16 @@
         "ordinal": 96,
         "line": 289,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 18,
+        "gloss": "Ai biết thì biết"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -25244,10 +25842,16 @@
         "ordinal": 103,
         "line": 310,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 64,
+        "gloss": "Rất vui, hay hoặc nổi bật"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -25369,10 +25973,16 @@
         "ordinal": 110,
         "line": 331,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 42,
+        "gloss": "Người nổi bật hoặc trở thành trung tâm chú ý"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -25790,10 +26400,16 @@
         "ordinal": 129,
         "line": 388,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 67,
+        "gloss": "Chê người hành xử máy móc hoặc thiếu chính kiến"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -26433,10 +27049,16 @@
         "ordinal": 155,
         "line": 466,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 19,
+        "gloss": "Cứ nghĩ mãi về điều gì đó"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -26483,10 +27105,16 @@
         "ordinal": 157,
         "line": 472,
         "sourceTruncated": true
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 71,
+        "gloss": "Sức hút và khả năng tán tỉnh"
       }
     ],
     "contexts": [
-      "Tình yêu – quan hệ"
+      "Tình yêu – quan hệ",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -26558,10 +27186,16 @@
         "ordinal": 160,
         "line": 481,
         "sourceTruncated": true
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 15,
+        "gloss": "Cay cú hoặc ghen tị"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -26755,10 +27389,16 @@
         "ordinal": 168,
         "line": 505,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 32,
+        "gloss": "Chiều chuộng quá mức người mình thích"
       }
     ],
     "contexts": [
-      "Tình yêu – quan hệ"
+      "Tình yêu – quan hệ",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -26780,10 +27420,16 @@
         "ordinal": 169,
         "line": 508,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 143,
+        "gloss": "Mối quan hệ chưa xác định danh phận"
       }
     ],
     "contexts": [
-      "Tình yêu – quan hệ"
+      "Tình yêu – quan hệ",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -26855,10 +27501,16 @@
         "ordinal": 173,
         "line": 520,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 23,
+        "gloss": "Ngoại hình hoặc trang phục rất đẹp"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -26980,10 +27632,16 @@
         "ordinal": 178,
         "line": 535,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 13,
+        "gloss": "Hâm mộ hoặc ủng hộ nhiệt thành"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -27030,10 +27688,16 @@
         "ordinal": 180,
         "line": 541,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 74,
+        "gloss": "Đáng ngờ"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -27105,10 +27769,16 @@
         "ordinal": 184,
         "line": 553,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 76,
+        "gloss": "Tin đồn hoặc chuyện thị phi"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -27227,10 +27897,16 @@
         "ordinal": 189,
         "line": 568,
         "sourceTruncated": true
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 107,
+        "gloss": "Bài đăng gợi cảm nhằm thu hút chú ý"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -27722,10 +28398,16 @@
         "ordinal": 211,
         "line": 634,
         "sourceTruncated": false
+      },
+      {
+        "id": "genz192-slang",
+        "ordinal": 79,
+        "gloss": "Kiểm tra thái độ hoặc không khí giao tiếp"
       }
     ],
     "contexts": [
-      "Tiếng lóng – Gen Z – mạng xã hội"
+      "Tiếng lóng – Gen Z – mạng xã hội",
+      "Ngôn ngữ mạng"
     ],
     "slang": true
   },
@@ -27850,5 +28532,4918 @@
       "Tiếng lóng – Gen Z – mạng xã hội"
     ],
     "slang": true
+  },
+  {
+    "id": "genz192-slang-0001",
+    "code": "W",
+    "vi": "Thắng, chiến thắng",
+    "en": "win",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 1; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 1,
+        "gloss": "Thắng, chiến thắng"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0002",
+    "code": "L",
+    "vi": "Thua, thất bại",
+    "en": "loss",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 2; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 2,
+        "gloss": "Thua, thất bại"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0003",
+    "code": "L+ratio",
+    "vi": "Câu đáp chê một ý kiến hoặc hành động tệ trên mạng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 3; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 3,
+        "gloss": "Câu đáp chê một ý kiến hoặc hành động tệ trên mạng"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0004",
+    "code": "Dank",
+    "vi": "Rất hay hoặc chất lượng cao",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 4; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 4,
+        "gloss": "Rất hay hoặc chất lượng cao"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0005",
+    "code": "Cheugy",
+    "vi": "Chê phong cách cố chạy theo xu hướng nhưng đã lỗi thời",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "có thể miệt thị",
+    "slang": true,
+    "source": "genz_slang.csv; mục 5; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 5,
+        "gloss": "Chê phong cách cố chạy theo xu hướng nhưng đã lỗi thời"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0006",
+    "code": "TFW",
+    "vi": "Cảm giác khi...",
+    "en": "That feeling when",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 6; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 6,
+        "gloss": "Cảm giác khi..."
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0007",
+    "code": "Woke",
+    "vi": "Nhận thức về vấn đề xã hội hoặc chính trị",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 7; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 7,
+        "gloss": "Nhận thức về vấn đề xã hội hoặc chính trị"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0008",
+    "code": "G.O.A.T",
+    "vi": "Vĩ đại nhất mọi thời đại",
+    "en": "Greatest of all time",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 9; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 9,
+        "gloss": "Vĩ đại nhất mọi thời đại"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0009",
+    "code": "Smol",
+    "vi": "Nhỏ nhắn, đáng yêu",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 10; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 10,
+        "gloss": "Nhỏ nhắn, đáng yêu"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0010",
+    "code": "Fam",
+    "vi": "Cách gọi thân mật bạn bè như gia đình",
+    "en": "family",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 11; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 11,
+        "gloss": "Cách gọi thân mật bạn bè như gia đình"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0011",
+    "code": "Ghosting",
+    "vi": "Đột ngột ngừng liên lạc",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 14; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 14,
+        "gloss": "Đột ngột ngừng liên lạc"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0012",
+    "code": "Sip tea",
+    "vi": "Nói chuyện phiếm hoặc hóng chuyện",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 16; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 16,
+        "gloss": "Nói chuyện phiếm hoặc hóng chuyện"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0013",
+    "code": "Drip",
+    "vi": "Phong cách ăn mặc ấn tượng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 17; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 17,
+        "gloss": "Phong cách ăn mặc ấn tượng"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0014",
+    "code": "Catch these hands",
+    "vi": "Lời đe dọa đánh nhau",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 20; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 20,
+        "gloss": "Lời đe dọa đánh nhau"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0015",
+    "code": "Drag",
+    "vi": "Chỉ trích hoặc chế giễu",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 21; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 21,
+        "gloss": "Chỉ trích hoặc chế giễu"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0016",
+    "code": "Bussin’",
+    "vi": "Rất ngon hoặc rất hay",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 22; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 22,
+        "gloss": "Rất ngon hoặc rất hay"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0017",
+    "code": "Cancel culture",
+    "vi": "Hiện tượng tẩy chay công khai vì hành vi hoặc quan điểm",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 24; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 24,
+        "gloss": "Hiện tượng tẩy chay công khai vì hành vi hoặc quan điểm"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0018",
+    "code": "Ffs",
+    "vi": "Thán từ bực bội, thô tục",
+    "en": "For fuck's sake",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "thô tục hoặc nhạy cảm",
+    "slang": true,
+    "source": "genz_slang.csv; mục 25; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 25,
+        "gloss": "Thán từ bực bội, thô tục"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0019",
+    "code": "e-boy",
+    "vi": "Phong cách nam giới chịu ảnh hưởng emo hoặc goth trên mạng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 26; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 26,
+        "gloss": "Phong cách nam giới chịu ảnh hưởng emo hoặc goth trên mạng"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0020",
+    "code": "e-girl",
+    "vi": "Phong cách nữ giới chịu ảnh hưởng emo hoặc goth trên mạng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 27; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 27,
+        "gloss": "Phong cách nữ giới chịu ảnh hưởng emo hoặc goth trên mạng"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0021",
+    "code": "Big yikes",
+    "vi": "Rất ngượng hoặc đáng xấu hổ",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 28; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 28,
+        "gloss": "Rất ngượng hoặc đáng xấu hổ"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0022",
+    "code": "Finna",
+    "vi": "Sắp làm gì đó",
+    "en": "fixing to",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 29; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 29,
+        "gloss": "Sắp làm gì đó"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0023",
+    "code": "High-key",
+    "vi": "Công khai, rõ ràng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 31; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 31,
+        "gloss": "Công khai, rõ ràng"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0024",
+    "code": "Camp",
+    "vi": "Phong cách cố ý cường điệu, có tính trào phúng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 33; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 33,
+        "gloss": "Phong cách cố ý cường điệu, có tính trào phúng"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0025",
+    "code": "Snack",
+    "vi": "Người được xem là hấp dẫn",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 34; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 34,
+        "gloss": "Người được xem là hấp dẫn"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0026",
+    "code": "Take several seats",
+    "vi": "Cách nói yêu cầu ai đó bớt làm phiền",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 35; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 35,
+        "gloss": "Cách nói yêu cầu ai đó bớt làm phiền"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0027",
+    "code": "Sheesh",
+    "vi": "Thán từ khen ngợi hoặc ngạc nhiên",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 36; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 36,
+        "gloss": "Thán từ khen ngợi hoặc ngạc nhiên"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0028",
+    "code": "Hits different",
+    "vi": "Tạo cảm giác đặc biệt, khác hẳn thông thường",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 37; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 37,
+        "gloss": "Tạo cảm giác đặc biệt, khác hẳn thông thường"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0029",
+    "code": "Bet",
+    "vi": "Đồng ý, được thôi",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 38; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 38,
+        "gloss": "Đồng ý, được thôi"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0030",
+    "code": "Periodt",
+    "vi": "Nhấn mạnh rằng không cần tranh luận thêm",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 39; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 39,
+        "gloss": "Nhấn mạnh rằng không cần tranh luận thêm"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0031",
+    "code": "Finesse",
+    "vi": "Khéo xoay xở hoặc thao túng tình huống để đạt mục đích",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 40; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 40,
+        "gloss": "Khéo xoay xở hoặc thao túng tình huống để đạt mục đích"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0032",
+    "code": "I’m weak",
+    "vi": "Cười đến mức không chịu nổi",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 41; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 41,
+        "gloss": "Cười đến mức không chịu nổi"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0033",
+    "code": "Sending me",
+    "vi": "Khiến tôi cười không chịu được",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 44; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 44,
+        "gloss": "Khiến tôi cười không chịu được"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0034",
+    "code": "This ain’t it, chief",
+    "vi": "Cách bày tỏ không tán thành",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 46; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 46,
+        "gloss": "Cách bày tỏ không tán thành"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0035",
+    "code": "Extra",
+    "vi": "Cường điệu, thích làm quá",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 47; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 47,
+        "gloss": "Cường điệu, thích làm quá"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0036",
+    "code": "Clapback",
+    "vi": "Đáp trả nhanh và sắc sảo lời chỉ trích",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 48; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 48,
+        "gloss": "Đáp trả nhanh và sắc sảo lời chỉ trích"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0037",
+    "code": "@ me",
+    "vi": "Nhắc đích danh tài khoản trên mạng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 49; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 49,
+        "gloss": "Nhắc đích danh tài khoản trên mạng"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0038",
+    "code": "Asl",
+    "vi": "Rất, cực kỳ",
+    "en": "as hell",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 50; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 50,
+        "gloss": "Rất, cực kỳ"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0039",
+    "code": "Asl",
+    "vi": "Tuổi, giới tính, nơi ở",
+    "en": "Age/Sex/Location",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "giao tiếp mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 50; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 50,
+        "gloss": "Tuổi, giới tính, nơi ở"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0040",
+    "code": "Beat your face",
+    "vi": "Trang điểm khuôn mặt",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 53; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 53,
+        "gloss": "Trang điểm khuôn mặt"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0041",
+    "code": "Big mad",
+    "vi": "Rất tức giận",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 54; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 54,
+        "gloss": "Rất tức giận"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0042",
+    "code": "Body count",
+    "vi": "Số bạn tình từng có trong ngữ cảnh hẹn hò",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thô tục hoặc nhạy cảm",
+    "slang": true,
+    "source": "genz_slang.csv; mục 55; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 55,
+        "gloss": "Số bạn tình từng có trong ngữ cảnh hẹn hò"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0043",
+    "code": "Boujee",
+    "vi": "Sang chảnh hoặc chuộng vật chất",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 56; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 56,
+        "gloss": "Sang chảnh hoặc chuộng vật chất"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0044",
+    "code": "Bussy",
+    "vi": "Tiếng lóng thô tục chỉ hậu môn nam giới",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thô tục hoặc nhạy cảm",
+    "slang": true,
+    "source": "genz_slang.csv; mục 57; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 57,
+        "gloss": "Tiếng lóng thô tục chỉ hậu môn nam giới"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0045",
+    "code": "Ded",
+    "vi": "Cười đến mức như chết đi",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 59; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 59,
+        "gloss": "Cười đến mức như chết đi"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0046",
+    "code": "Facts",
+    "vi": "Đúng sự thật; lời đồng tình",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 60; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 60,
+        "gloss": "Đúng sự thật; lời đồng tình"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0047",
+    "code": "Glow-up",
+    "vi": "Cải thiện rõ rệt ngoại hình, sự tự tin hoặc phong cách",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 61; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 61,
+        "gloss": "Cải thiện rõ rệt ngoại hình, sự tự tin hoặc phong cách"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0048",
+    "code": "I oop",
+    "vi": "Thán từ ngạc nhiên, ngượng hoặc buồn cười",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 62; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 62,
+        "gloss": "Thán từ ngạc nhiên, ngượng hoặc buồn cười"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0049",
+    "code": "Mid",
+    "vi": "Tầm thường, không đặc sắc",
+    "en": "mediocre",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 65; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 65,
+        "gloss": "Tầm thường, không đặc sắc"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0050",
+    "code": "Not you",
+    "vi": "Cách nói trêu hoặc phê bình người khác",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 66; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 66,
+        "gloss": "Cách nói trêu hoặc phê bình người khác"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0051",
+    "code": "OK boomer",
+    "vi": "Câu đáp có thể miệt thị người lớn tuổi bị xem là lỗi thời",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "có thể miệt thị",
+    "slang": true,
+    "source": "genz_slang.csv; mục 68; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 68,
+        "gloss": "Câu đáp có thể miệt thị người lớn tuổi bị xem là lỗi thời"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0052",
+    "code": "On god",
+    "vi": "Thề là thật",
+    "en": "I swear to God",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 69; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 69,
+        "gloss": "Thề là thật"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0053",
+    "code": "Ratio",
+    "vi": "Nhiều phản hồi so với lượt thích, có thể biểu thị phản ứng tiêu cực",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 70; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 70,
+        "gloss": "Nhiều phản hồi so với lượt thích, có thể biểu thị phản ứng tiêu cực"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0054",
+    "code": "Sksksk",
+    "vi": "Mô phỏng tiếng cười hoặc sự hào hứng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 72; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 72,
+        "gloss": "Mô phỏng tiếng cười hoặc sự hào hứng"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0055",
+    "code": "Slaps",
+    "vi": "Rất hay, nhất là âm nhạc",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 73; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 73,
+        "gloss": "Rất hay, nhất là âm nhạc"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0056",
+    "code": "Understood the assignment",
+    "vi": "Hoàn thành đúng ý và rất tốt",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 77; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 77,
+        "gloss": "Hoàn thành đúng ý và rất tốt"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0057",
+    "code": "Valid",
+    "vi": "Có lý, đáng được công nhận",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 78; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 78,
+        "gloss": "Có lý, đáng được công nhận"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0058",
+    "code": "Vibing",
+    "vi": "Đang tận hưởng cảm giác dễ chịu",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 80; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 80,
+        "gloss": "Đang tận hưởng cảm giác dễ chịu"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0059",
+    "code": "Wig",
+    "vi": "Thán từ kinh ngạc trước màn thể hiện xuất sắc",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 81; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 81,
+        "gloss": "Thán từ kinh ngạc trước màn thể hiện xuất sắc"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0060",
+    "code": "Word",
+    "vi": "Được, đồng ý",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 82; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 82,
+        "gloss": "Được, đồng ý"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0061",
+    "code": "Chad",
+    "vi": "Hình tượng meme về nam giới tự tin hoặc hấp dẫn",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 85; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 85,
+        "gloss": "Hình tượng meme về nam giới tự tin hoặc hấp dẫn"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0062",
+    "code": "Clapped",
+    "vi": "Bị đánh bại hoàn toàn",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 86; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 86,
+        "gloss": "Bị đánh bại hoàn toàn"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0063",
+    "code": "Clown",
+    "vi": "Cách chê người có hành vi ngớ ngẩn",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "có thể miệt thị",
+    "slang": true,
+    "source": "genz_slang.csv; mục 87; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 87,
+        "gloss": "Cách chê người có hành vi ngớ ngẩn"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0064",
+    "code": "Cringy",
+    "vi": "Gây ngượng hoặc cố tỏ ra quá mức",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 88; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 88,
+        "gloss": "Gây ngượng hoặc cố tỏ ra quá mức"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0065",
+    "code": "Fr",
+    "vi": "Thật đấy",
+    "en": "For real",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 90; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 90,
+        "gloss": "Thật đấy"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0066",
+    "code": "I can’t even",
+    "vi": "Không biết nói gì vì quá vui, sốc hoặc bực",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 91; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 91,
+        "gloss": "Không biết nói gì vì quá vui, sốc hoặc bực"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0067",
+    "code": "Ion",
+    "vi": "Tôi không",
+    "en": "I don't",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 92; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 92,
+        "gloss": "Tôi không"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0068",
+    "code": "Karen",
+    "vi": "Nhãn chê người bị xem là đòi hỏi vô lý, thường nhắm vào phụ nữ",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "có thể miệt thị",
+    "slang": true,
+    "source": "genz_slang.csv; mục 94; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 94,
+        "gloss": "Nhãn chê người bị xem là đòi hỏi vô lý, thường nhắm vào phụ nữ"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0069",
+    "code": "Low key",
+    "vi": "Kín đáo, không phô trương",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 95; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 95,
+        "gloss": "Kín đáo, không phô trương"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0070",
+    "code": "Mom",
+    "vi": "Cách gọi đùa người mình rất ngưỡng mộ",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 96; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 96,
+        "gloss": "Cách gọi đùa người mình rất ngưỡng mộ"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0071",
+    "code": "Dad",
+    "vi": "Cách gọi đùa người mình rất ngưỡng mộ",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 97; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 97,
+        "gloss": "Cách gọi đùa người mình rất ngưỡng mộ"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0072",
+    "code": "Pick me girl",
+    "vi": "Nhãn chê cô gái bị xem là hạ thấp người khác để được chú ý",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "có thể miệt thị",
+    "slang": true,
+    "source": "genz_slang.csv; mục 99; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 99,
+        "gloss": "Nhãn chê cô gái bị xem là hạ thấp người khác để được chú ý"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0073",
+    "code": "Boomer",
+    "vi": "Cách gọi thế hệ baby boom hoặc người bị cho là lỗi thời",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "có thể miệt thị",
+    "slang": true,
+    "source": "genz_slang.csv; mục 100; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 100,
+        "gloss": "Cách gọi thế hệ baby boom hoặc người bị cho là lỗi thời"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0074",
+    "code": "Sleeping on",
+    "vi": "Đánh giá thấp hoặc bỏ qua điều gì đó",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 101; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 101,
+        "gloss": "Đánh giá thấp hoặc bỏ qua điều gì đó"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0075",
+    "code": "Shade",
+    "vi": "Lời mỉa mai hoặc chê bai gián tiếp",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 102; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 102,
+        "gloss": "Lời mỉa mai hoặc chê bai gián tiếp"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0076",
+    "code": "Shook",
+    "vi": "Rất sốc hoặc ngạc nhiên",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 103; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 103,
+        "gloss": "Rất sốc hoặc ngạc nhiên"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0077",
+    "code": "Thirsty",
+    "vi": "Quá khao khát được chú ý",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 106; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 106,
+        "gloss": "Quá khao khát được chú ý"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0078",
+    "code": "Yas",
+    "vi": "Cách nói yes đầy hào hứng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 108; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 108,
+        "gloss": "Cách nói yes đầy hào hứng"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0079",
+    "code": "Yeet",
+    "vi": "Thán từ khi ném mạnh vật gì hoặc hành động bộc phát",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 109; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 109,
+        "gloss": "Thán từ khi ném mạnh vật gì hoặc hành động bộc phát"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0080",
+    "code": "naur",
+    "vi": "Cách viết mô phỏng cách phát âm no",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 111; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 111,
+        "gloss": "Cách viết mô phỏng cách phát âm no"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0081",
+    "code": "Say less",
+    "vi": "Hiểu rồi, không cần nói thêm",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 112; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 112,
+        "gloss": "Hiểu rồi, không cần nói thêm"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0082",
+    "code": "Unserious",
+    "vi": "Không nghiêm túc, không thể xem trọng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 113; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 113,
+        "gloss": "Không nghiêm túc, không thể xem trọng"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0083",
+    "code": "Gagged",
+    "vi": "Sốc hoặc kinh ngạc",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 114; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 114,
+        "gloss": "Sốc hoặc kinh ngạc"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0084",
+    "code": "Poggers",
+    "vi": "Thán từ hào hứng trong cộng đồng game",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 116; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 116,
+        "gloss": "Thán từ hào hứng trong cộng đồng game"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0085",
+    "code": "Heather",
+    "vi": "Cách gọi người đáng ngưỡng mộ, đôi khi khiến người khác ghen tị",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 117; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 117,
+        "gloss": "Cách gọi người đáng ngưỡng mộ, đôi khi khiến người khác ghen tị"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0086",
+    "code": "Gucci",
+    "vi": "Ổn, tốt, chất",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 120; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 120,
+        "gloss": "Ổn, tốt, chất"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0087",
+    "code": "Hot girl summer",
+    "vi": "Tinh thần tận hưởng mùa hè và tự tin là chính mình",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 121; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 121,
+        "gloss": "Tinh thần tận hưởng mùa hè và tự tin là chính mình"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0088",
+    "code": "Sturdy",
+    "vi": "Phong cách nhảy có động tác chân, xoay và bật",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 122; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 122,
+        "gloss": "Phong cách nhảy có động tác chân, xoay và bật"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0089",
+    "code": "Skill issue",
+    "vi": "Câu trêu quy thất bại cho kỹ năng kém",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 123; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 123,
+        "gloss": "Câu trêu quy thất bại cho kỹ năng kém"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0090",
+    "code": "TNTL",
+    "vi": "Cố nhịn cười",
+    "en": "Trying not to laugh",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 124; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 124,
+        "gloss": "Cố nhịn cười"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0091",
+    "code": "G2G",
+    "vi": "Phải đi rồi",
+    "en": "Got to go",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 125; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 125,
+        "gloss": "Phải đi rồi"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0092",
+    "code": "YNK",
+    "vi": "Không ai biết trước",
+    "en": "You never know",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 126; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 126,
+        "gloss": "Không ai biết trước"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0093",
+    "code": "CSL",
+    "vi": "Không thể ngừng cười",
+    "en": "Can't stop laughing",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 127; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 127,
+        "gloss": "Không thể ngừng cười"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0094",
+    "code": "GMTA",
+    "vi": "Những người thông minh nghĩ giống nhau",
+    "en": "Great minds think alike",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 128; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 128,
+        "gloss": "Những người thông minh nghĩ giống nhau"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0095",
+    "code": "SSDD",
+    "vi": "Vẫn chuyện cũ, ngày khác",
+    "en": "Same stuff, different day",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 133; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 133,
+        "gloss": "Vẫn chuyện cũ, ngày khác"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0096",
+    "code": "WYWH",
+    "vi": "Ước gì bạn ở đây",
+    "en": "Wish you were here",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 134; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 134,
+        "gloss": "Ước gì bạn ở đây"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0097",
+    "code": "Benching",
+    "vi": "Giữ một người làm phương án dự phòng trong hẹn hò",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 135; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 135,
+        "gloss": "Giữ một người làm phương án dự phòng trong hẹn hò"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0098",
+    "code": "Cuffing",
+    "vi": "Bắt đầu một mối quan hệ",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 137; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 137,
+        "gloss": "Bắt đầu một mối quan hệ"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0099",
+    "code": "Gaslighting",
+    "vi": "Thao túng khiến người khác nghi ngờ nhận thức hoặc ký ức của mình",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 139; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 139,
+        "gloss": "Thao túng khiến người khác nghi ngờ nhận thức hoặc ký ức của mình"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0100",
+    "code": "Pink flags",
+    "vi": "Dấu hiệu đáng lưu ý nhẹ trong mối quan hệ",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 141; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 141,
+        "gloss": "Dấu hiệu đáng lưu ý nhẹ trong mối quan hệ"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0101",
+    "code": "Smash",
+    "vi": "Tiếng lóng chỉ quan hệ tình dục",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thô tục hoặc nhạy cảm",
+    "slang": true,
+    "source": "genz_slang.csv; mục 142; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 142,
+        "gloss": "Tiếng lóng chỉ quan hệ tình dục"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0102",
+    "code": "Zaddy",
+    "vi": "Người đàn ông hấp dẫn, ăn mặc đẹp",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 144; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 144,
+        "gloss": "Người đàn ông hấp dẫn, ăn mặc đẹp"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-slang-0103",
+    "code": "Zombie-ing",
+    "vi": "Liên lạc trở lại sau khi từng đột ngột biến mất",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "slang": true,
+    "source": "genz_slang.csv; mục 145; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-slang",
+        "ordinal": 145,
+        "gloss": "Liên lạc trở lại sau khi từng đột ngột biến mất"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-emoji-0104",
+    "code": "💀",
+    "vi": "Cười đến mức không chịu nổi",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 1; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 1,
+        "gloss": "Cười đến mức không chịu nổi"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0105",
+    "code": "🤡",
+    "vi": "Chê hành vi ngớ ngẩn hoặc tự giễu",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 2; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 2,
+        "gloss": "Chê hành vi ngớ ngẩn hoặc tự giễu"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0106",
+    "code": "😭",
+    "vi": "Cảm xúc mạnh, có thể là cười, xúc động hoặc buồn",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 3; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 3,
+        "gloss": "Cảm xúc mạnh, có thể là cười, xúc động hoặc buồn"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0107",
+    "code": "😅",
+    "vi": "Cười gượng khi căng thẳng",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 4; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 4,
+        "gloss": "Cười gượng khi căng thẳng"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0108",
+    "code": "👍",
+    "vi": "Đồng ý; đôi khi mỉa mai tùy ngữ cảnh",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 5; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 5,
+        "gloss": "Đồng ý; đôi khi mỉa mai tùy ngữ cảnh"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0109",
+    "code": "🙏",
+    "vi": "Cảm ơn hoặc cầu mong",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 6; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 6,
+        "gloss": "Cảm ơn hoặc cầu mong"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0110",
+    "code": "🔥",
+    "vi": "Khen rất hay, chất hoặc hấp dẫn",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 7; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 7,
+        "gloss": "Khen rất hay, chất hoặc hấp dẫn"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0111",
+    "code": "♻️",
+    "vi": "Nội dung bị đăng lại",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 8; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 8,
+        "gloss": "Nội dung bị đăng lại"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0112",
+    "code": "👀",
+    "vi": "Quan tâm, chú ý hoặc hóng chuyện",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 9; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 9,
+        "gloss": "Quan tâm, chú ý hoặc hóng chuyện"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0113",
+    "code": "🙃",
+    "vi": "Cười gượng, mỉa mai khi tình huống không ổn",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 10; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 10,
+        "gloss": "Cười gượng, mỉa mai khi tình huống không ổn"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0114",
+    "code": "⏳",
+    "vi": "Có thể khen ngoại hình trong một số ngữ cảnh mạng",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 11; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 11,
+        "gloss": "Có thể khen ngoại hình trong một số ngữ cảnh mạng"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0115",
+    "code": "🤰",
+    "vi": "Cảm thán phóng đại về sự hấp dẫn trong một số ngữ cảnh",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "có thể nhạy cảm; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 12; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 12,
+        "gloss": "Cảm thán phóng đại về sự hấp dẫn trong một số ngữ cảnh"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0116",
+    "code": "🙂",
+    "vi": "Cười nhẹ, đôi khi gượng gạo hoặc mỉa mai",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 13; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 13,
+        "gloss": "Cười nhẹ, đôi khi gượng gạo hoặc mỉa mai"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0117",
+    "code": "👁️👄👁️",
+    "vi": "Sốc, ngạc nhiên hoặc đứng hình",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 14; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 14,
+        "gloss": "Sốc, ngạc nhiên hoặc đứng hình"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0118",
+    "code": "😗",
+    "vi": "Đồng tình hoặc phản ứng kiểu ồ",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 15; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 15,
+        "gloss": "Đồng tình hoặc phản ứng kiểu ồ"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0119",
+    "code": "❤️",
+    "vi": "Thể hiện tình cảm; có thể làm dịu một lời từ chối",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 16; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 16,
+        "gloss": "Thể hiện tình cảm; có thể làm dịu một lời từ chối"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0120",
+    "code": "🤪",
+    "vi": "Đùa nghịch, ngớ ngẩn",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 17; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 17,
+        "gloss": "Đùa nghịch, ngớ ngẩn"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0121",
+    "code": "🧢",
+    "vi": "Chỉ lời nói dối trong tiếng lóng cap",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 18; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 18,
+        "gloss": "Chỉ lời nói dối trong tiếng lóng cap"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0122",
+    "code": "💳💥💳💥💳💥",
+    "vi": "Rất muốn mua món đồ vừa thấy",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 19; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 19,
+        "gloss": "Rất muốn mua món đồ vừa thấy"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0123",
+    "code": "👉👈",
+    "vi": "Ngại ngùng, rụt rè",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 20; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 20,
+        "gloss": "Ngại ngùng, rụt rè"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0124",
+    "code": "✨✨🧚🧚",
+    "vi": "Cách trang trí lời bình luận mỉa mai bằng biểu tượng dễ thương",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 21; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 21,
+        "gloss": "Cách trang trí lời bình luận mỉa mai bằng biểu tượng dễ thương"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0125",
+    "code": "😙👌",
+    "vi": "Khen rất ngon hoặc rất tốt",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 22; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 22,
+        "gloss": "Khen rất ngon hoặc rất tốt"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0126",
+    "code": "💅",
+    "vi": "Tỏ vẻ sang chảnh, tự tin",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 23; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 23,
+        "gloss": "Tỏ vẻ sang chảnh, tự tin"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0127",
+    "code": "🐸☕",
+    "vi": "Hóng chuyện nhưng không bình luận thêm",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 24; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 24,
+        "gloss": "Hóng chuyện nhưng không bình luận thêm"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0128",
+    "code": "🦦",
+    "vi": "Thư giãn, tận hưởng không khí",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 25; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 25,
+        "gloss": "Thư giãn, tận hưởng không khí"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0129",
+    "code": "🧍",
+    "vi": "Đứng hình, không biết phản ứng",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 26; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 26,
+        "gloss": "Đứng hình, không biết phản ứng"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0130",
+    "code": "🅱️",
+    "vi": "Thay chữ cái bằng biểu tượng B để gây cười",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 27; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 27,
+        "gloss": "Thay chữ cái bằng biểu tượng B để gây cười"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0131",
+    "code": "🅿",
+    "vi": "Biểu thị sự tích cực hoặc sống đúng chất trong một trào lưu",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 28; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 28,
+        "gloss": "Biểu thị sự tích cực hoặc sống đúng chất trong một trào lưu"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0132",
+    "code": "🍁",
+    "vi": "Có thể ám chỉ cần sa trong ngữ cảnh mạng",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "có thể nhạy cảm; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 29; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 29,
+        "gloss": "Có thể ám chỉ cần sa trong ngữ cảnh mạng"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0133",
+    "code": "👀🕷️👀",
+    "vi": "Biểu thị sự sốc theo nguồn",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 30; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 30,
+        "gloss": "Biểu thị sự sốc theo nguồn"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0134",
+    "code": "🐐",
+    "vi": "Vĩ đại nhất mọi thời đại (GOAT)",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 31; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 31,
+        "gloss": "Vĩ đại nhất mọi thời đại (GOAT)"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0135",
+    "code": "🧎‍♀️🏌️‍♀️",
+    "vi": "Meme bonk",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 32; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 32,
+        "gloss": "Meme bonk"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0136",
+    "code": "🤸🚆",
+    "vi": "Ngượng ngùng theo nguồn",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 33; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 33,
+        "gloss": "Ngượng ngùng theo nguồn"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0137",
+    "code": "💨🚣",
+    "vi": "Tôi đi đây",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 34; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 34,
+        "gloss": "Tôi đi đây"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0138",
+    "code": "👩‍🍼🤾‍♀️🗑️",
+    "vi": "Cụm meme không rõ ngữ cảnh",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 36; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 36,
+        "gloss": "Cụm meme không rõ ngữ cảnh"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0139",
+    "code": "😃🖕",
+    "vi": "Cách đáp thô lỗ biểu thị không quan tâm",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "có thể nhạy cảm; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 37; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 37,
+        "gloss": "Cách đáp thô lỗ biểu thị không quan tâm"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0140",
+    "code": "🔫😃",
+    "vi": "Cảm thán khó hiểu hoặc bất ngờ theo nguồn",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "có thể nhạy cảm; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 38; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 38,
+        "gloss": "Cảm thán khó hiểu hoặc bất ngờ theo nguồn"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0141",
+    "code": "🏃‍♀️💨",
+    "vi": "Đến lúc đi rồi",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 39; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 39,
+        "gloss": "Đến lúc đi rồi"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0142",
+    "code": "🍿🤏😯",
+    "vi": "Hóng chuyện đang diễn ra",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 40; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 40,
+        "gloss": "Hóng chuyện đang diễn ra"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0143",
+    "code": "🦟🦗🦟🦗",
+    "vi": "Chuỗi biểu tượng dùng để đùa, không có nghĩa cố định",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 42; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 42,
+        "gloss": "Chuỗi biểu tượng dùng để đùa, không có nghĩa cố định"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0144",
+    "code": "🏃‍♀️🛺💨",
+    "vi": "Di chuyển nhanh",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 43; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 43,
+        "gloss": "Di chuyển nhanh"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0145",
+    "code": "🍑💨",
+    "vi": "Đùa về xì hơi",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 46; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 46,
+        "gloss": "Đùa về xì hơi"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0146",
+    "code": "✊😐",
+    "vi": "Thôi bỏ qua",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 47; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 47,
+        "gloss": "Thôi bỏ qua"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0147",
+    "code": "🙄✋",
+    "vi": "Gạt đi, chuyển chủ đề",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 49; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 49,
+        "gloss": "Gạt đi, chuyển chủ đề"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0148",
+    "code": "🌜🤝🌛",
+    "vi": "Thỏa thuận hoặc bắt tay",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 50; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 50,
+        "gloss": "Thỏa thuận hoặc bắt tay"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0149",
+    "code": "🧃🐢",
+    "vi": "Đùa về việc ăn hoặc uống đồ ăn nhẹ",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 53; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 53,
+        "gloss": "Đùa về việc ăn hoặc uống đồ ăn nhẹ"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0150",
+    "code": "💪🐷",
+    "vi": "Đùa về sức mạnh",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 54; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 54,
+        "gloss": "Đùa về sức mạnh"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0151",
+    "code": "🚪👈😡",
+    "vi": "Yêu cầu rời đi",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 55; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 55,
+        "gloss": "Yêu cầu rời đi"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0152",
+    "code": "🎷🐛",
+    "vi": "Meme nhạc jazz",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 56; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 56,
+        "gloss": "Meme nhạc jazz"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0153",
+    "code": "🛏️🤺",
+    "vi": "Thức dậy",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 57; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 57,
+        "gloss": "Thức dậy"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0154",
+    "code": "☺️💅",
+    "vi": "Cảm thấy xinh đẹp",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 58; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 58,
+        "gloss": "Cảm thấy xinh đẹp"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0155",
+    "code": "🪂🕳️",
+    "vi": "Tôi rút lui",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 59; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 59,
+        "gloss": "Tôi rút lui"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0156",
+    "code": "👩🤏",
+    "vi": "Khen hoặc cảm thán về màn thể hiện",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 60; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 60,
+        "gloss": "Khen hoặc cảm thán về màn thể hiện"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0157",
+    "code": "🕳️🎢",
+    "vi": "Tạm biệt",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 61; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 61,
+        "gloss": "Tạm biệt"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0158",
+    "code": "🚪🚶‍♀️ 🏌️‍♀️",
+    "vi": "Yêu cầu ra ngoài",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 62; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 62,
+        "gloss": "Yêu cầu ra ngoài"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0159",
+    "code": "☝️😮",
+    "vi": "Khoan đã",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 63; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 63,
+        "gloss": "Khoan đã"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0160",
+    "code": "🤳🤼",
+    "vi": "Meme về đánh nhau ở trường",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 64; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 64,
+        "gloss": "Meme về đánh nhau ở trường"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0161",
+    "code": "👉🙄👈",
+    "vi": "Không muốn nghe",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 65; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 65,
+        "gloss": "Không muốn nghe"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0162",
+    "code": "🤡🪞",
+    "vi": "Cách chê người khác nên tự nhìn lại",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 66; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 66,
+        "gloss": "Cách chê người khác nên tự nhìn lại"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0163",
+    "code": "😎🕶️🤏🙂",
+    "vi": "Không hay, không ngầu",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 67; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 67,
+        "gloss": "Không hay, không ngầu"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0164",
+    "code": "🐂💩",
+    "vi": "Chê điều gì đó nhảm nhí, thô tục",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "có thể nhạy cảm; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 68; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 68,
+        "gloss": "Chê điều gì đó nhảm nhí, thô tục"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0165",
+    "code": "👩‍🦽🧎‍♀️🦽",
+    "vi": "Cụm meme về bị ngã",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 69; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 69,
+        "gloss": "Cụm meme về bị ngã"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0166",
+    "code": "🎤🦆",
+    "vi": "Hỏi ai muốn phát biểu",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 70; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 70,
+        "gloss": "Hỏi ai muốn phát biểu"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0167",
+    "code": "🔭🦔",
+    "vi": "Ngắm sao",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 72; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 72,
+        "gloss": "Ngắm sao"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-emoji-0168",
+    "code": "👂🤏👂",
+    "vi": "Không nghe hoặc không chú ý",
+    "en": "",
+    "single": "",
+    "category": "Emoji – ngôn ngữ mạng",
+    "kind": "emoji",
+    "status": "review",
+    "register": "nghĩa mạng; tùy ngữ cảnh",
+    "slang": true,
+    "source": "genz_emojis.csv; mục 73; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-emoji",
+        "ordinal": 73,
+        "gloss": "Không nghe hoặc không chú ý"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ],
+    "caseSensitive": true
+  },
+  {
+    "id": "genz192-words-0169",
+    "code": "iu",
+    "vi": "yêu",
+    "en": "love",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 1; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 1,
+        "gloss": "yêu"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0170",
+    "code": "xynk",
+    "vi": "xinh",
+    "en": "pretty",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 5; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 5,
+        "gloss": "xinh"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0171",
+    "code": "chj",
+    "vi": "chị",
+    "en": "",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 6; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 6,
+        "gloss": "chị"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0172",
+    "code": "ad",
+    "vi": "quản trị viên",
+    "en": "admin",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 7; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 7,
+        "gloss": "quản trị viên"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0173",
+    "code": "cô vy",
+    "vi": "COVID-19",
+    "en": "",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 10; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 10,
+        "gloss": "COVID-19"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0174",
+    "code": "ekip",
+    "vi": "đoàn làm phim",
+    "en": "film crew",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 11; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 11,
+        "gloss": "đoàn làm phim"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0175",
+    "code": "ê-kíp",
+    "vi": "đoàn làm phim",
+    "en": "film crew",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": false,
+    "source": "wordsData.js; mục 11; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 11,
+        "gloss": "đoàn làm phim"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0176",
+    "code": "hong",
+    "vi": "không",
+    "en": "no",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 12; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 12,
+        "gloss": "không"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0177",
+    "code": "tui",
+    "vi": "tôi",
+    "en": "",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 13; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 13,
+        "gloss": "tôi"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0178",
+    "code": "huhu",
+    "vi": "Tượng thanh tiếng khóc",
+    "en": "",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 16; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 16,
+        "gloss": "Tượng thanh tiếng khóc"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0179",
+    "code": "wa",
+    "vi": "quá",
+    "en": "very",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 21; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 21,
+        "gloss": "quá"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0180",
+    "code": "hjhj",
+    "vi": "hihi, tiếng cười",
+    "en": "",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 22; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 22,
+        "gloss": "hihi, tiếng cười"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0181",
+    "code": "bjt",
+    "vi": "biết",
+    "en": "know",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 24; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 24,
+        "gloss": "biết"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0182",
+    "code": "he lo",
+    "vi": "xin chào",
+    "en": "hello",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 27; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 27,
+        "gloss": "xin chào"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0183",
+    "code": "he lu",
+    "vi": "xin chào",
+    "en": "hello",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 27; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 27,
+        "gloss": "xin chào"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0184",
+    "code": "haiz",
+    "vi": "Tượng thanh tiếng thở dài",
+    "en": "",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 30; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 30,
+        "gloss": "Tượng thanh tiếng thở dài"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0185",
+    "code": "haizz",
+    "vi": "Tượng thanh tiếng thở dài",
+    "en": "",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 30; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 30,
+        "gloss": "Tượng thanh tiếng thở dài"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0186",
+    "code": "ak",
+    "vi": "à, ạ",
+    "en": "",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 31; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 31,
+        "gloss": "à, ạ"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0187",
+    "code": "nóng bỏng",
+    "vi": "Hấp dẫn, gợi cảm",
+    "en": "hot",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": false,
+    "source": "wordsData.js; mục 36; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 36,
+        "gloss": "Hấp dẫn, gợi cảm"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0188",
+    "code": "nhiu",
+    "vi": "nhiều",
+    "en": "many",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 37; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 37,
+        "gloss": "nhiều"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0189",
+    "code": "hic",
+    "vi": "Tượng thanh tiếng nức nở",
+    "en": "",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 39; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 39,
+        "gloss": "Tượng thanh tiếng nức nở"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0190",
+    "code": "bia đia",
+    "vi": "Cách nói trại của từ pê-đê; có thể gây xúc phạm",
+    "en": "",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "có thể thô tục hoặc xúc phạm",
+    "slang": true,
+    "source": "wordsData.js; mục 43; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 43,
+        "gloss": "Cách nói trại của từ pê-đê; có thể gây xúc phạm"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0191",
+    "code": "buê đuê",
+    "vi": "Cách nói trại của từ pê-đê; có thể gây xúc phạm",
+    "en": "",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "có thể thô tục hoặc xúc phạm",
+    "slang": true,
+    "source": "wordsData.js; mục 43; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 43,
+        "gloss": "Cách nói trại của từ pê-đê; có thể gây xúc phạm"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0192",
+    "code": "fishu",
+    "vi": "cáu; chơi chữ giữa fish và cá",
+    "en": "",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 44; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 44,
+        "gloss": "cáu; chơi chữ giữa fish và cá"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0193",
+    "code": "j z tr",
+    "vi": "gì vậy trời",
+    "en": "",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 46; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 46,
+        "gloss": "gì vậy trời"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0194",
+    "code": "bùn",
+    "vi": "buồn",
+    "en": "sad",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 48; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 48,
+        "gloss": "buồn"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0195",
+    "code": "xin lũi",
+    "vi": "xin lỗi",
+    "en": "sorry",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 50; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 50,
+        "gloss": "xin lỗi"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0196",
+    "code": "đzai",
+    "vi": "đẹp trai",
+    "en": "handsome",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 53; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 53,
+        "gloss": "đẹp trai"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0197",
+    "code": "kkk",
+    "vi": "Tượng thanh tiếng cười",
+    "en": "",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 56; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 56,
+        "gloss": "Tượng thanh tiếng cười"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0198",
+    "code": "kakaka",
+    "vi": "Tượng thanh tiếng cười",
+    "en": "",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 56; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 56,
+        "gloss": "Tượng thanh tiếng cười"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0199",
+    "code": "ét o ét",
+    "vi": "Lời cảm thán khi gặp tình huống hài hước hoặc cầu cứu",
+    "en": "",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 57; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 57,
+        "gloss": "Lời cảm thán khi gặp tình huống hài hước hoặc cầu cứu"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0200",
+    "code": "trap boy",
+    "vi": "Cách gọi chàng trai bị xem là đùa giỡn tình cảm",
+    "en": "",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 58; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 58,
+        "gloss": "Cách gọi chàng trai bị xem là đùa giỡn tình cảm"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0201",
+    "code": "ô dề",
+    "vi": "Làm quá, làm lố",
+    "en": "",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 60; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 60,
+        "gloss": "Làm quá, làm lố"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
+  },
+  {
+    "id": "genz192-words-0202",
+    "code": "bjo",
+    "vi": "bây giờ",
+    "en": "now",
+    "single": "",
+    "category": "Teencode tiếng Việt",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "thân mật / teencode",
+    "slang": true,
+    "source": "wordsData.js; mục 61; diễn giải ngắn độc lập",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz192-words",
+        "ordinal": 61,
+        "gloss": "bây giờ"
+      }
+    ],
+    "contexts": [
+      "Ngôn ngữ mạng"
+    ]
   }
 ]

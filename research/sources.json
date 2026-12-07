@@ -1,10 +1,10 @@
 {
-  "version": "1.9.1",
+  "version": "1.9.2",
   "sources": [
     {
       "id": "primary",
       "path": "data/dictionary.json",
-      "rows": 2026,
+      "rows": 2228,
       "kind": "abbreviation",
       "license": "original rights unverified",
       "legacy_rows": 462,
@@ -104,6 +104,39 @@
       "linked": 17,
       "license": "not stated; concise independent glosses",
       "review": "pending"
+    },
+    {
+      "id": "genz-directory",
+      "url": "https://github.com/NandKishor-10/gen-Z-directory",
+      "license": "not found",
+      "use": "architecture reference only; runtime Supabase dataset not imported"
+    },
+    {
+      "id": "genz192-words",
+      "filename": "wordsData.js",
+      "license": "not stated",
+      "use": "short factual glosses; source review pending",
+      "added": 34,
+      "linked": 47,
+      "candidate": 2
+    },
+    {
+      "id": "genz192-slang",
+      "filename": "genz_slang.csv",
+      "license": "not stated",
+      "use": "short factual glosses; source review pending",
+      "added": 103,
+      "linked": 37,
+      "candidate": 6
+    },
+    {
+      "id": "genz192-emoji",
+      "filename": "genz_emojis.csv",
+      "license": "not stated",
+      "use": "short factual glosses; source review pending",
+      "added": 65,
+      "linked": 0,
+      "candidate": 8
     }
   ]
 }
