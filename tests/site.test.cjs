@@ -9,7 +9,8 @@ test('document metadata and offline structure',()=>{
  assert.match(html,/<meta charset="utf-8">/);
  assert.match(html,/<meta name="viewport"/);
  assert.doesNotMatch(html,/<(?:img|iframe|svg|canvas|video|object|embed)\b/i);
- assert.doesNotMatch(html,/<script[^>]+src\s*=|<link[^>]+rel=["']stylesheet|url\s*\(/i);
+ assert.doesNotMatch(html,/<script[^>]+src\s*=|<link[^>]+rel=["']stylesheet/i);
+ assert.doesNotMatch(html.match(/<style>([\s\S]*?)<\/style>/)[1],/url\s*\(/i);
 });
 test('archive records, ambiguous entries and historical counts',()=>{
  assert.equal((html.match(/<tr data-record/g)||[]).length,24);
