@@ -1,10 +1,10 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "sources": [
     {
       "id": "primary",
       "path": "data/dictionary.json",
-      "rows": 716,
+      "rows": 1608,
       "kind": "abbreviation",
       "license": "original rights unverified",
       "legacy_rows": 462,
@@ -44,6 +44,35 @@
       "rows": 218,
       "kind": "abbreviation",
       "status": "pending independent expert review"
+    },
+    {
+      "id": "g2p-hamster",
+      "url": "https://github.com/tc186052-creator/g2p-hamster",
+      "rows": 87,
+      "license": "Apache-2.0",
+      "notice": "third_party/NOTICE.md"
+    },
+    {
+      "id": "BIPM",
+      "url": "https://www.bipm.org/en/measurement-units",
+      "rows": 40
+    },
+    {
+      "id": "IUPAC",
+      "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "rows": 118
+    },
+    {
+      "id": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Property:P1813",
+      "license": "CC0-1.0",
+      "distribution": "planned candidate import; no bulk data retrieved"
+    },
+    {
+      "id": "ViLexNorm",
+      "url": "https://github.com/ngxtnhi/ViLexNorm",
+      "license": "CC-BY-NC-SA-4.0",
+      "distribution": "reference only; no dataset imported"
     }
   ]
 }

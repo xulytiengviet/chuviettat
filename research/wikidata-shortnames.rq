@@ -1,0 +1,10 @@
+# Wikidata Query Service — export as TSV; use bounded batches if the endpoint times out.
+# P1813 is a stated short name, not guaranteed to be an abbreviation. Review is required.
+SELECT DISTINCT ?item ?short ?vi ?en WHERE {
+  ?item wdt:P1813 ?short .
+  FILTER(LANG(?short) IN ("vi","en"))
+  ?item rdfs:label ?vi . FILTER(LANG(?vi)="vi")
+  OPTIONAL { ?item rdfs:label ?en . FILTER(LANG(?en)="en") }
+  FILTER(STRLEN(STR(?short)) >= 2 && STRLEN(STR(?short)) <= 30)
+}
+LIMIT 10000

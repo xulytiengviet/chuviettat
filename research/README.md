@@ -2,7 +2,7 @@
 
 Long Ngo · Chữ Viết Tắt
 
-Website giữ nguyên giao diện tối giản và 716 dòng tra cứu. Công cụ SQLite độc lập dùng Python 3, không cần cài thư viện.
+Website giữ nguyên giao diện tối giản và 1608 dòng tra cứu. Công cụ SQLite độc lập dùng Python 3, không cần cài thư viện.
 
 ```sh
 python tools/build_dictionary.py build --phonetic /path/to/non-vietnamese-words.csv
@@ -18,3 +18,7 @@ Nguồn tham chiếu: [minhqnd/dictionary](https://github.com/minhqnd/dictionary
 CSV không có giấy phép trong tệp, không đưa vào repo công khai; nhập tại máy cục bộ. Mã nguồn mới MIT; quyền đối với dữ liệu gốc chưa được xác minh. Các tệp SQLite và nguồn CSV cục bộ được loại khỏi Git. Không suy diễn nghĩa hoặc tự chuyển từ ngoại ngữ thành chữ viết tắt.
 
 Xem `data/expansion-audit.json` để kiểm tra số lượng bổ sung theo chuyên ngành và trạng thái thẩm định. Xây dựng lại SQLite sau mỗi lần thay đổi dữ liệu.
+
+## Corpus 100K
+
+Xem [CORPUS100K.md](CORPUS100K.md) để nhập ứng viên, duyệt nghĩa và kiểm tra quyền dữ liệu. Công cụ SQLite hiện tại vẫn hỗ trợ tra cứu rộng; case-sensitive notation được phân biệt chính xác trong website.

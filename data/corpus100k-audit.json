@@ -38,5 +38,17 @@
     "reverse": true,
     "uniqueIds": true
   },
-  "limitations": "100K target not achieved; new terms pending review; symbols and informal variants not counted as strict abbreviations."
+  "limitations": "100K target not achieved; new terms pending review; symbols and informal variants not counted as strict abbreviations.",
+  "distinct_pairs": 1608,
+  "by_kind": {
+    "legacy": 716,
+    "abbreviation": 576,
+    "platform_alias": 5,
+    "informal_variant": 69,
+    "unit_symbol": 40,
+    "chemical_symbol": 118,
+    "symbol": 84
+  },
+  "pipeline": "tools/corpus100k.cjs",
+  "capacity_note": "100K synthetic fixture search logic only, not browser benchmark or actual lexical coverage"
 }

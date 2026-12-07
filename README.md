@@ -35,3 +35,5 @@ Các mục bổ sung có category, source, status=review (chưa thẩm định �
 ## v1.5 Corpus100K
 
 1608 dòng tra cứu (gồm ký hiệu và biến thể), 892 bổ sung, 87 từ g2p-hamster Apache-2.0 đã chọn lọc nghĩa, không nhập phiên âm. 118 ký hiệu nguyên tố IUPAC; 40 ký hiệu đơn vị BIPM. Nghĩa tiếng Việt tự biên soạn, chưa thẩm định độc lập. Các mục mới hiển thị chuyên ngành, nhãn chờ thẩm định nếu review. Kiểm thử 100.000 dòng giả lập chỉ là kiểm tra sức chứa, không xuất bản dữ liệu giả. MIT cho mã nguồn, dữ liệu bên thứ ba giữ giấy phép tương ứng.
+
+- Pipeline Corpus100K: [research/CORPUS100K.md](research/CORPUS100K.md). Nguồn mới chỉ được nhập sau duyệt nghĩa và giấy phép; kiểm thử giả lập không được tính vào kho thật.
