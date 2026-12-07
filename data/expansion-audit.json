@@ -1,0 +1,43 @@
+{
+  "version": "1.4",
+  "base_rows": 462,
+  "added_rows": 254,
+  "total_rows": 716,
+  "unique_casefold_nfc": 650,
+  "skipped_semantic_duplicates": 2,
+  "by_category": {
+    "Ngôn ngữ mạng": 36,
+    "Quản lý và hành chính": 30,
+    "Giáo dục và khoa học": 33,
+    "Công nghệ thông tin và AI": 64,
+    "GIS và xây dựng": 27,
+    "Kinh tế và tổ chức": 40,
+    "Y tế và môi trường": 24
+  },
+  "source_audit": [
+    {
+      "file": "vietnamesewords-main.zip",
+      "entries": 63,
+      "license": "not found in archive",
+      "use": "short factual abbreviation-to-meaning pairs; independent concise glosses; no copied app code or full dataset"
+    },
+    {
+      "file": "dictionary-main(1).zip",
+      "database_present": false,
+      "license_code": "MIT",
+      "license_data_api": "CC BY-SA 4.0",
+      "use": "architecture reference only"
+    },
+    {
+      "file": "non-vietnamese-words(1).csv",
+      "rows": 17716,
+      "uppercase_examples": [
+        "CEO",
+        "CFO"
+      ],
+      "license": "not stated",
+      "use": "local phonetic research; no bulk public import"
+    }
+  ],
+  "review_status": "All new entries pending independent expert validation"
+}

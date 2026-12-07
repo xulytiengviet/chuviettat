@@ -3694,5 +3694,2545 @@
     "en": "for",
     "single": "",
     "source": "Bản lưu trang chủ"
+  },
+  {
+    "id": "exp-0001",
+    "code": "a",
+    "vi": "anh",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0002",
+    "code": "e",
+    "vi": "em",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0003",
+    "code": "b",
+    "vi": "bạn",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0004",
+    "code": "ng",
+    "vi": "người",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0005",
+    "code": "c",
+    "vi": "chị",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0006",
+    "code": "mk",
+    "vi": "mình",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0007",
+    "code": "k",
+    "vi": "không",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0008",
+    "code": "ko",
+    "vi": "không",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0009",
+    "code": "hk",
+    "vi": "không",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0010",
+    "code": "khg",
+    "vi": "không",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0011",
+    "code": "t",
+    "vi": "tôi",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0012",
+    "code": "ngt",
+    "vi": "người ta",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0013",
+    "code": "nt",
+    "vi": "người ta",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0014",
+    "code": "ngta",
+    "vi": "người ta",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0015",
+    "code": "r",
+    "vi": "rồi",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0016",
+    "code": "mn",
+    "vi": "mọi người",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0017",
+    "code": "mng",
+    "vi": "mọi người",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0018",
+    "code": "dt",
+    "vi": "điện thoại",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0019",
+    "code": "đt",
+    "vi": "điện thoại",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0020",
+    "code": "dc",
+    "vi": "được",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0021",
+    "code": "đc",
+    "vi": "được",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0022",
+    "code": "trc",
+    "vi": "trước",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0023",
+    "code": "vd",
+    "vi": "ví dụ",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0024",
+    "code": "bt",
+    "vi": "biết",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0025",
+    "code": "cx",
+    "vi": "cũng",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0026",
+    "code": "s",
+    "vi": "sao",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0027",
+    "code": "ntn",
+    "vi": "như thế nào",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0028",
+    "code": "ny",
+    "vi": "người yêu",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0029",
+    "code": "ns",
+    "vi": "nói",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0030",
+    "code": "m",
+    "vi": "mày",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0031",
+    "code": "vs",
+    "vi": "với",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0032",
+    "code": "hp",
+    "vi": "hạnh phúc",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0033",
+    "code": "thg",
+    "vi": "thắng",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0034",
+    "code": "cđm",
+    "vi": "cộng đồng mạng",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0035",
+    "code": "qđ",
+    "vi": "quyết định",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0036",
+    "code": "cty",
+    "vi": "công ty",
+    "en": "",
+    "single": "",
+    "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
+    "category": "Ngôn ngữ mạng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0037",
+    "code": "UBMTTQ",
+    "vi": "Ủy ban Mặt trận Tổ quốc",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0038",
+    "code": "MTTQ",
+    "vi": "Mặt trận Tổ quốc",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0039",
+    "code": "TAND",
+    "vi": "Tòa án nhân dân",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0040",
+    "code": "VKSND",
+    "vi": "Viện kiểm sát nhân dân",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0041",
+    "code": "HĐQT",
+    "vi": "Hội đồng quản trị",
+    "en": "Board of Directors",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0042",
+    "code": "HĐTV",
+    "vi": "Hội đồng thành viên",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0043",
+    "code": "HĐLĐ",
+    "vi": "Hợp đồng lao động",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0044",
+    "code": "CBCC",
+    "vi": "Cán bộ, công chức",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0045",
+    "code": "CBVC",
+    "vi": "Cán bộ, viên chức",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0046",
+    "code": "CCCD",
+    "vi": "Căn cước công dân",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0047",
+    "code": "CMND",
+    "vi": "Chứng minh nhân dân",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0048",
+    "code": "BHXH",
+    "vi": "Bảo hiểm xã hội",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0049",
+    "code": "BHYT",
+    "vi": "Bảo hiểm y tế",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0050",
+    "code": "BHTN",
+    "vi": "Bảo hiểm thất nghiệp",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0051",
+    "code": "NSNN",
+    "vi": "Ngân sách nhà nước",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0052",
+    "code": "TTHC",
+    "vi": "Thủ tục hành chính",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0053",
+    "code": "VBQPPL",
+    "vi": "Văn bản quy phạm pháp luật",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0054",
+    "code": "TNHH",
+    "vi": "Trách nhiệm hữu hạn",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0055",
+    "code": "DNTN",
+    "vi": "Doanh nghiệp tư nhân",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0056",
+    "code": "HTX",
+    "vi": "Hợp tác xã",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0057",
+    "code": "KT-XH",
+    "vi": "Kinh tế - xã hội",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0058",
+    "code": "QP-AN",
+    "vi": "Quốc phòng - an ninh",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0059",
+    "code": "PCCC",
+    "vi": "Phòng cháy chữa cháy",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0060",
+    "code": "CNCH",
+    "vi": "Cứu nạn cứu hộ",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0061",
+    "code": "ATGT",
+    "vi": "An toàn giao thông",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0062",
+    "code": "ATVSLĐ",
+    "vi": "An toàn vệ sinh lao động",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0063",
+    "code": "TP.HCM",
+    "vi": "Thành phố Hồ Chí Minh",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0064",
+    "code": "ĐBSCL",
+    "vi": "Đồng bằng sông Cửu Long",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0065",
+    "code": "ĐNB",
+    "vi": "Đông Nam Bộ",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0066",
+    "code": "XHCN",
+    "vi": "Xã hội chủ nghĩa",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Quản lý và hành chính",
+    "status": "review"
+  },
+  {
+    "id": "exp-0067",
+    "code": "ĐH",
+    "vi": "Đại học",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0068",
+    "code": "CĐ",
+    "vi": "Cao đẳng",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0069",
+    "code": "THPT",
+    "vi": "Trung học phổ thông",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0070",
+    "code": "THCS",
+    "vi": "Trung học cơ sở",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0071",
+    "code": "GDTX",
+    "vi": "Giáo dục thường xuyên",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0072",
+    "code": "GDNN",
+    "vi": "Giáo dục nghề nghiệp",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0073",
+    "code": "GDĐT",
+    "vi": "Giáo dục và đào tạo",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0074",
+    "code": "ĐHQG",
+    "vi": "Đại học Quốc gia",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0075",
+    "code": "ĐHQG-HCM",
+    "vi": "Đại học Quốc gia Thành phố Hồ Chí Minh",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0076",
+    "code": "NCS",
+    "vi": "Nghiên cứu sinh",
+    "en": "Doctoral student",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0077",
+    "code": "HVCH",
+    "vi": "Học viên cao học",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0078",
+    "code": "SV",
+    "vi": "Sinh viên",
+    "en": "Student",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0079",
+    "code": "GV",
+    "vi": "Giảng viên",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0080",
+    "code": "GV",
+    "vi": "Giáo viên",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0081",
+    "code": "GS",
+    "vi": "Giáo sư",
+    "en": "Professor",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0082",
+    "code": "PGS",
+    "vi": "Phó giáo sư",
+    "en": "Associate Professor",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0083",
+    "code": "TS",
+    "vi": "Tiến sĩ",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0084",
+    "code": "ThS",
+    "vi": "Thạc sĩ",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0085",
+    "code": "KHCN",
+    "vi": "Khoa học và công nghệ",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0086",
+    "code": "KH&CN",
+    "vi": "Khoa học và công nghệ",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0087",
+    "code": "NCKH",
+    "vi": "Nghiên cứu khoa học",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0088",
+    "code": "CTĐT",
+    "vi": "Chương trình đào tạo",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0089",
+    "code": "CĐR",
+    "vi": "Chuẩn đầu ra",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0090",
+    "code": "ĐCCT",
+    "vi": "Đề cương chi tiết",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0091",
+    "code": "KĐCL",
+    "vi": "Kiểm định chất lượng",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0092",
+    "code": "CSDL",
+    "vi": "Cơ sở dữ liệu",
+    "en": "Database",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0093",
+    "code": "DOI",
+    "vi": "Định danh đối tượng số",
+    "en": "Digital Object Identifier",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0094",
+    "code": "ISBN",
+    "vi": "Mã số sách tiêu chuẩn quốc tế",
+    "en": "International Standard Book Number",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0095",
+    "code": "ISSN",
+    "vi": "Mã số tiêu chuẩn quốc tế cho xuất bản phẩm nhiều kỳ",
+    "en": "International Standard Serial Number",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0096",
+    "code": "ORCID",
+    "vi": "Định danh mở của nhà nghiên cứu",
+    "en": "Open Researcher and Contributor ID",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0097",
+    "code": "R&D",
+    "vi": "Nghiên cứu và phát triển",
+    "en": "Research and Development",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0098",
+    "code": "STEM",
+    "vi": "Khoa học, công nghệ, kỹ thuật và toán học",
+    "en": "Science, Technology, Engineering and Mathematics",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0099",
+    "code": "MOOC",
+    "vi": "Khóa học trực tuyến mở đại trà",
+    "en": "Massive Open Online Course",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Giáo dục và khoa học",
+    "status": "review"
+  },
+  {
+    "id": "exp-0100",
+    "code": "AI",
+    "vi": "Trí tuệ nhân tạo",
+    "en": "Artificial Intelligence",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0101",
+    "code": "ML",
+    "vi": "Học máy",
+    "en": "Machine Learning",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0102",
+    "code": "DL",
+    "vi": "Học sâu",
+    "en": "Deep Learning",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0103",
+    "code": "NLP",
+    "vi": "Xử lý ngôn ngữ tự nhiên",
+    "en": "Natural Language Processing",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0104",
+    "code": "LLM",
+    "vi": "Mô hình ngôn ngữ lớn",
+    "en": "Large Language Model",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0105",
+    "code": "SLM",
+    "vi": "Mô hình ngôn ngữ nhỏ",
+    "en": "Small Language Model",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0106",
+    "code": "ASR",
+    "vi": "Nhận dạng tiếng nói tự động",
+    "en": "Automatic Speech Recognition",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0107",
+    "code": "TTS",
+    "vi": "Tổng hợp tiếng nói từ văn bản",
+    "en": "Text to Speech",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0108",
+    "code": "STT",
+    "vi": "Chuyển tiếng nói thành văn bản",
+    "en": "Speech to Text",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0109",
+    "code": "G2P",
+    "vi": "Chuyển chữ viết thành âm vị",
+    "en": "Grapheme to Phoneme",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0110",
+    "code": "OCR",
+    "vi": "Nhận dạng ký tự quang học",
+    "en": "Optical Character Recognition",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0111",
+    "code": "RAG",
+    "vi": "Sinh tăng cường truy xuất",
+    "en": "Retrieval-Augmented Generation",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0112",
+    "code": "CNN",
+    "vi": "Mạng nơ-ron tích chập",
+    "en": "Convolutional Neural Network",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0113",
+    "code": "RNN",
+    "vi": "Mạng nơ-ron hồi quy",
+    "en": "Recurrent Neural Network",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0114",
+    "code": "LSTM",
+    "vi": "Bộ nhớ dài ngắn hạn",
+    "en": "Long Short-Term Memory",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0115",
+    "code": "HMM",
+    "vi": "Mô hình Markov ẩn",
+    "en": "Hidden Markov Model",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0116",
+    "code": "BPE",
+    "vi": "Mã hóa cặp byte",
+    "en": "Byte Pair Encoding",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0117",
+    "code": "API",
+    "vi": "Giao diện lập trình ứng dụng",
+    "en": "Application Programming Interface",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0118",
+    "code": "SDK",
+    "vi": "Bộ công cụ phát triển phần mềm",
+    "en": "Software Development Kit",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0119",
+    "code": "CLI",
+    "vi": "Giao diện dòng lệnh",
+    "en": "Command-Line Interface",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0120",
+    "code": "UI",
+    "vi": "Giao diện người dùng",
+    "en": "User Interface",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0121",
+    "code": "UX",
+    "vi": "Trải nghiệm người dùng",
+    "en": "User Experience",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0122",
+    "code": "CPU",
+    "vi": "Bộ xử lý trung tâm",
+    "en": "Central Processing Unit",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0123",
+    "code": "GPU",
+    "vi": "Bộ xử lý đồ họa",
+    "en": "Graphics Processing Unit",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0124",
+    "code": "NPU",
+    "vi": "Bộ xử lý nơ-ron",
+    "en": "Neural Processing Unit",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0125",
+    "code": "TPU",
+    "vi": "Bộ xử lý tensor",
+    "en": "Tensor Processing Unit",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0126",
+    "code": "SSD",
+    "vi": "Ổ lưu trữ thể rắn",
+    "en": "Solid-State Drive",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0127",
+    "code": "USB",
+    "vi": "Bus nối tiếp đa năng",
+    "en": "Universal Serial Bus",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0128",
+    "code": "DNS",
+    "vi": "Hệ thống tên miền",
+    "en": "Domain Name System",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0129",
+    "code": "DHCP",
+    "vi": "Giao thức cấu hình máy chủ động",
+    "en": "Dynamic Host Configuration Protocol",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0130",
+    "code": "TCP",
+    "vi": "Giao thức điều khiển truyền vận",
+    "en": "Transmission Control Protocol",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0131",
+    "code": "UDP",
+    "vi": "Giao thức gói tin người dùng",
+    "en": "User Datagram Protocol",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0132",
+    "code": "IP",
+    "vi": "Giao thức Internet",
+    "en": "Internet Protocol",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0133",
+    "code": "IPv6",
+    "vi": "Giao thức Internet phiên bản 6",
+    "en": "Internet Protocol version 6",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0134",
+    "code": "VPN",
+    "vi": "Mạng riêng ảo",
+    "en": "Virtual Private Network",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0135",
+    "code": "TLS",
+    "vi": "Bảo mật tầng truyền tải",
+    "en": "Transport Layer Security",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0136",
+    "code": "HTTPS",
+    "vi": "Giao thức truyền siêu văn bản bảo mật",
+    "en": "Hypertext Transfer Protocol Secure",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0137",
+    "code": "SSH",
+    "vi": "Giao thức vỏ bảo mật",
+    "en": "Secure Shell",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0138",
+    "code": "URL",
+    "vi": "Địa chỉ định vị tài nguyên",
+    "en": "Uniform Resource Locator",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0139",
+    "code": "URI",
+    "vi": "Định danh tài nguyên thống nhất",
+    "en": "Uniform Resource Identifier",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0140",
+    "code": "JSON",
+    "vi": "Ký pháp đối tượng JavaScript",
+    "en": "JavaScript Object Notation",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0141",
+    "code": "XML",
+    "vi": "Ngôn ngữ đánh dấu mở rộng",
+    "en": "Extensible Markup Language",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0142",
+    "code": "CSV",
+    "vi": "Giá trị phân cách bằng dấu phẩy",
+    "en": "Comma-Separated Values",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0143",
+    "code": "SQL",
+    "vi": "Ngôn ngữ truy vấn có cấu trúc",
+    "en": "Structured Query Language",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0144",
+    "code": "DBMS",
+    "vi": "Hệ quản trị cơ sở dữ liệu",
+    "en": "Database Management System",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0145",
+    "code": "REST",
+    "vi": "Chuyển giao trạng thái biểu diễn",
+    "en": "Representational State Transfer",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0146",
+    "code": "WASM",
+    "vi": "Định dạng mã nhị phân WebAssembly",
+    "en": "WebAssembly",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0147",
+    "code": "CI",
+    "vi": "Tích hợp liên tục",
+    "en": "Continuous Integration",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0148",
+    "code": "CD",
+    "vi": "Phân phối liên tục",
+    "en": "Continuous Delivery",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0149",
+    "code": "IoT",
+    "vi": "Internet vạn vật",
+    "en": "Internet of Things",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0150",
+    "code": "IIoT",
+    "vi": "Internet vạn vật công nghiệp",
+    "en": "Industrial Internet of Things",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0151",
+    "code": "RFID",
+    "vi": "Nhận dạng bằng tần số vô tuyến",
+    "en": "Radio-Frequency Identification",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0152",
+    "code": "NFC",
+    "vi": "Giao tiếp trường gần",
+    "en": "Near Field Communication",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0153",
+    "code": "BLE",
+    "vi": "Bluetooth năng lượng thấp",
+    "en": "Bluetooth Low Energy",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0154",
+    "code": "MQTT",
+    "vi": "Giao thức truyền thông publish/subscribe nhẹ",
+    "en": "MQ Telemetry Transport",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0155",
+    "code": "PQC",
+    "vi": "Mật mã hậu lượng tử",
+    "en": "Post-Quantum Cryptography",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0156",
+    "code": "KEM",
+    "vi": "Cơ chế đóng gói khóa",
+    "en": "Key Encapsulation Mechanism",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0157",
+    "code": "AES",
+    "vi": "Tiêu chuẩn mã hóa nâng cao",
+    "en": "Advanced Encryption Standard",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0158",
+    "code": "SHA",
+    "vi": "Thuật toán băm an toàn",
+    "en": "Secure Hash Algorithm",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0159",
+    "code": "OTP",
+    "vi": "Mật khẩu dùng một lần",
+    "en": "One-Time Password",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0160",
+    "code": "MFA",
+    "vi": "Xác thực đa yếu tố",
+    "en": "Multi-Factor Authentication",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0161",
+    "code": "SSO",
+    "vi": "Đăng nhập một lần",
+    "en": "Single Sign-On",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0162",
+    "code": "QR",
+    "vi": "Mã phản hồi nhanh",
+    "en": "Quick Response",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0163",
+    "code": "PDF",
+    "vi": "Định dạng tài liệu di động",
+    "en": "Portable Document Format",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Công nghệ thông tin và AI",
+    "status": "review"
+  },
+  {
+    "id": "exp-0164",
+    "code": "GIS",
+    "vi": "Hệ thống thông tin địa lý",
+    "en": "Geographic Information System",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0165",
+    "code": "GNSS",
+    "vi": "Hệ thống vệ tinh dẫn đường toàn cầu",
+    "en": "Global Navigation Satellite System",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0166",
+    "code": "GPS",
+    "vi": "Hệ thống định vị toàn cầu",
+    "en": "Global Positioning System",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0167",
+    "code": "RTK",
+    "vi": "Đo động thời gian thực",
+    "en": "Real-Time Kinematic",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0168",
+    "code": "PPP",
+    "vi": "Định vị điểm chính xác",
+    "en": "Precise Point Positioning",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0169",
+    "code": "NTRIP",
+    "vi": "Truyền dữ liệu RTCM qua Internet",
+    "en": "Networked Transport of RTCM via Internet Protocol",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0170",
+    "code": "CORS",
+    "vi": "Trạm tham chiếu vận hành liên tục",
+    "en": "Continuously Operating Reference Station",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0171",
+    "code": "CRS",
+    "vi": "Hệ quy chiếu tọa độ",
+    "en": "Coordinate Reference System",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0172",
+    "code": "UTM",
+    "vi": "Phép chiếu Mercator ngang toàn cầu",
+    "en": "Universal Transverse Mercator",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0173",
+    "code": "DEM",
+    "vi": "Mô hình số độ cao",
+    "en": "Digital Elevation Model",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0174",
+    "code": "DTM",
+    "vi": "Mô hình số địa hình",
+    "en": "Digital Terrain Model",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0175",
+    "code": "DSM",
+    "vi": "Mô hình số bề mặt",
+    "en": "Digital Surface Model",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0176",
+    "code": "LiDAR",
+    "vi": "Đo khoảng cách bằng ánh sáng",
+    "en": "Light Detection and Ranging",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0177",
+    "code": "UAV",
+    "vi": "Thiết bị bay không người lái",
+    "en": "Unmanned Aerial Vehicle",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0178",
+    "code": "SLAM",
+    "vi": "Định vị và lập bản đồ đồng thời",
+    "en": "Simultaneous Localization and Mapping",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0179",
+    "code": "IMU",
+    "vi": "Đơn vị đo quán tính",
+    "en": "Inertial Measurement Unit",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0180",
+    "code": "BIM",
+    "vi": "Mô hình thông tin công trình",
+    "en": "Building Information Modeling",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0181",
+    "code": "CAD",
+    "vi": "Thiết kế có sự hỗ trợ của máy tính",
+    "en": "Computer-Aided Design",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0182",
+    "code": "CAM",
+    "vi": "Chế tạo có sự hỗ trợ của máy tính",
+    "en": "Computer-Aided Manufacturing",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0183",
+    "code": "CAE",
+    "vi": "Kỹ thuật có sự hỗ trợ của máy tính",
+    "en": "Computer-Aided Engineering",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0184",
+    "code": "IFC",
+    "vi": "Chuẩn trao đổi thông tin công trình",
+    "en": "Industry Foundation Classes",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0185",
+    "code": "MEP",
+    "vi": "Cơ điện và cấp thoát nước",
+    "en": "Mechanical, Electrical and Plumbing",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0186",
+    "code": "HVAC",
+    "vi": "Sưởi, thông gió và điều hòa không khí",
+    "en": "Heating, Ventilation and Air Conditioning",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0187",
+    "code": "EIA",
+    "vi": "Đánh giá tác động môi trường",
+    "en": "Environmental Impact Assessment",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0188",
+    "code": "ĐTM",
+    "vi": "Đánh giá tác động môi trường",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0189",
+    "code": "TCVN",
+    "vi": "Tiêu chuẩn quốc gia Việt Nam",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0190",
+    "code": "QCVN",
+    "vi": "Quy chuẩn kỹ thuật quốc gia",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "GIS và xây dựng",
+    "status": "review"
+  },
+  {
+    "id": "exp-0191",
+    "code": "CEO",
+    "vi": "Giám đốc điều hành",
+    "en": "Chief Executive Officer",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0192",
+    "code": "CFO",
+    "vi": "Giám đốc tài chính",
+    "en": "Chief Financial Officer",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0193",
+    "code": "CTO",
+    "vi": "Giám đốc công nghệ",
+    "en": "Chief Technology Officer",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0194",
+    "code": "COO",
+    "vi": "Giám đốc vận hành",
+    "en": "Chief Operating Officer",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0195",
+    "code": "CIO",
+    "vi": "Giám đốc thông tin",
+    "en": "Chief Information Officer",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0196",
+    "code": "CMO",
+    "vi": "Giám đốc tiếp thị",
+    "en": "Chief Marketing Officer",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0197",
+    "code": "KPI",
+    "vi": "Chỉ số hiệu quả then chốt",
+    "en": "Key Performance Indicator",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0198",
+    "code": "OKR",
+    "vi": "Mục tiêu và kết quả then chốt",
+    "en": "Objectives and Key Results",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0199",
+    "code": "ROI",
+    "vi": "Tỷ suất hoàn vốn đầu tư",
+    "en": "Return on Investment",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0200",
+    "code": "ROE",
+    "vi": "Tỷ suất lợi nhuận trên vốn chủ sở hữu",
+    "en": "Return on Equity",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0201",
+    "code": "ROA",
+    "vi": "Tỷ suất lợi nhuận trên tài sản",
+    "en": "Return on Assets",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0202",
+    "code": "GDP",
+    "vi": "Tổng sản phẩm trong nước",
+    "en": "Gross Domestic Product",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0203",
+    "code": "GNI",
+    "vi": "Tổng thu nhập quốc dân",
+    "en": "Gross National Income",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0204",
+    "code": "FDI",
+    "vi": "Đầu tư trực tiếp nước ngoài",
+    "en": "Foreign Direct Investment",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0205",
+    "code": "ODA",
+    "vi": "Hỗ trợ phát triển chính thức",
+    "en": "Official Development Assistance",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0206",
+    "code": "CPI",
+    "vi": "Chỉ số giá tiêu dùng",
+    "en": "Consumer Price Index",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0207",
+    "code": "VAT",
+    "vi": "Thuế giá trị gia tăng",
+    "en": "Value-Added Tax",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0208",
+    "code": "GTGT",
+    "vi": "Giá trị gia tăng",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0209",
+    "code": "TNCN",
+    "vi": "Thu nhập cá nhân",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0210",
+    "code": "TNDN",
+    "vi": "Thu nhập doanh nghiệp",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0211",
+    "code": "SME",
+    "vi": "Doanh nghiệp nhỏ và vừa",
+    "en": "Small and Medium-sized Enterprise",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0212",
+    "code": "ERP",
+    "vi": "Hoạch định nguồn lực doanh nghiệp",
+    "en": "Enterprise Resource Planning",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0213",
+    "code": "CRM",
+    "vi": "Quản trị quan hệ khách hàng",
+    "en": "Customer Relationship Management",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0214",
+    "code": "HR",
+    "vi": "Nhân sự",
+    "en": "Human Resources",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0215",
+    "code": "B2B",
+    "vi": "Giao dịch giữa doanh nghiệp",
+    "en": "Business to Business",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0216",
+    "code": "B2C",
+    "vi": "Giao dịch doanh nghiệp với người tiêu dùng",
+    "en": "Business to Consumer",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0217",
+    "code": "WTO",
+    "vi": "Tổ chức Thương mại Thế giới",
+    "en": "World Trade Organization",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0218",
+    "code": "WHO",
+    "vi": "Tổ chức Y tế Thế giới",
+    "en": "World Health Organization",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0219",
+    "code": "UN",
+    "vi": "Liên Hợp Quốc",
+    "en": "United Nations",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0220",
+    "code": "UNESCO",
+    "vi": "Tổ chức Giáo dục, Khoa học và Văn hóa Liên Hợp Quốc",
+    "en": "United Nations Educational, Scientific and Cultural Organization",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0221",
+    "code": "UNICEF",
+    "vi": "Quỹ Nhi đồng Liên Hợp Quốc",
+    "en": "United Nations Children's Fund",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0222",
+    "code": "ASEAN",
+    "vi": "Hiệp hội các quốc gia Đông Nam Á",
+    "en": "Association of Southeast Asian Nations",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0223",
+    "code": "EU",
+    "vi": "Liên minh châu Âu",
+    "en": "European Union",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0224",
+    "code": "APEC",
+    "vi": "Diễn đàn Hợp tác Kinh tế châu Á - Thái Bình Dương",
+    "en": "Asia-Pacific Economic Cooperation",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0225",
+    "code": "IMF",
+    "vi": "Quỹ Tiền tệ Quốc tế",
+    "en": "International Monetary Fund",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0226",
+    "code": "ADB",
+    "vi": "Ngân hàng Phát triển châu Á",
+    "en": "Asian Development Bank",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0227",
+    "code": "ISO",
+    "vi": "Tổ chức Tiêu chuẩn hóa Quốc tế",
+    "en": "International Organization for Standardization",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0228",
+    "code": "IEC",
+    "vi": "Ủy ban Kỹ thuật Điện Quốc tế",
+    "en": "International Electrotechnical Commission",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0229",
+    "code": "IEEE",
+    "vi": "Viện Kỹ sư Điện và Điện tử",
+    "en": "Institute of Electrical and Electronics Engineers",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0230",
+    "code": "ITU",
+    "vi": "Liên minh Viễn thông Quốc tế",
+    "en": "International Telecommunication Union",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Kinh tế và tổ chức",
+    "status": "review"
+  },
+  {
+    "id": "exp-0231",
+    "code": "BMI",
+    "vi": "Chỉ số khối cơ thể",
+    "en": "Body Mass Index",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0232",
+    "code": "ECG",
+    "vi": "Điện tâm đồ",
+    "en": "Electrocardiogram",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0233",
+    "code": "MRI",
+    "vi": "Chụp cộng hưởng từ",
+    "en": "Magnetic Resonance Imaging",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0234",
+    "code": "CT",
+    "vi": "Chụp cắt lớp vi tính",
+    "en": "Computed Tomography",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0235",
+    "code": "ICU",
+    "vi": "Đơn vị chăm sóc tích cực",
+    "en": "Intensive Care Unit",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0236",
+    "code": "CPR",
+    "vi": "Hồi sức tim phổi",
+    "en": "Cardiopulmonary Resuscitation",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0237",
+    "code": "DNA",
+    "vi": "Axit deoxyribonucleic",
+    "en": "Deoxyribonucleic Acid",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0238",
+    "code": "RNA",
+    "vi": "Axit ribonucleic",
+    "en": "Ribonucleic Acid",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0239",
+    "code": "PCR",
+    "vi": "Phản ứng chuỗi polymerase",
+    "en": "Polymerase Chain Reaction",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0240",
+    "code": "HIV",
+    "vi": "Virus gây suy giảm miễn dịch ở người",
+    "en": "Human Immunodeficiency Virus",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0241",
+    "code": "HPV",
+    "vi": "Virus papilloma ở người",
+    "en": "Human Papillomavirus",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0242",
+    "code": "SARS-CoV-2",
+    "vi": "Virus corona gây hội chứng hô hấp cấp tính nặng 2",
+    "en": "Severe Acute Respiratory Syndrome Coronavirus 2",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0243",
+    "code": "COVID-19",
+    "vi": "Bệnh do virus corona 2019",
+    "en": "Coronavirus Disease 2019",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0244",
+    "code": "AQI",
+    "vi": "Chỉ số chất lượng không khí",
+    "en": "Air Quality Index",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0245",
+    "code": "PM2.5",
+    "vi": "Bụi mịn có đường kính khí động học không quá 2,5 micromet",
+    "en": "",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0246",
+    "code": "GHG",
+    "vi": "Khí nhà kính",
+    "en": "Greenhouse Gas",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0247",
+    "code": "ESG",
+    "vi": "Môi trường, xã hội và quản trị",
+    "en": "Environmental, Social and Governance",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0248",
+    "code": "SDG",
+    "vi": "Mục tiêu phát triển bền vững",
+    "en": "Sustainable Development Goal",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0249",
+    "code": "IPCC",
+    "vi": "Ban liên chính phủ về biến đổi khí hậu",
+    "en": "Intergovernmental Panel on Climate Change",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0250",
+    "code": "UNFCCC",
+    "vi": "Công ước khung Liên Hợp Quốc về biến đổi khí hậu",
+    "en": "United Nations Framework Convention on Climate Change",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0251",
+    "code": "COD",
+    "vi": "Nhu cầu oxy hóa học",
+    "en": "Chemical Oxygen Demand",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0252",
+    "code": "BOD",
+    "vi": "Nhu cầu oxy sinh hóa",
+    "en": "Biochemical Oxygen Demand",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0253",
+    "code": "DO",
+    "vi": "Oxy hòa tan",
+    "en": "Dissolved Oxygen",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
+  },
+  {
+    "id": "exp-0254",
+    "code": "TDS",
+    "vi": "Tổng chất rắn hòa tan",
+    "en": "Total Dissolved Solids",
+    "single": "",
+    "source": "Biên soạn mở rộng v1.4; thuật ngữ phổ biến; chưa thẩm định độc lập",
+    "category": "Y tế và môi trường",
+    "status": "review"
   }
 ]
