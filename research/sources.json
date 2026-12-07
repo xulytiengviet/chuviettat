@@ -1,12 +1,14 @@
 {
-  "version": "1.3.0",
+  "version": "1.4.0",
   "sources": [
     {
       "id": "primary",
       "path": "data/dictionary.json",
-      "rows": 462,
+      "rows": 716,
       "kind": "abbreviation",
-      "license": "original rights unverified"
+      "license": "original rights unverified",
+      "legacy_rows": 462,
+      "expansion_rows": 254
     },
     {
       "id": "phonetic",
@@ -28,6 +30,20 @@
       "declared_data_api_license": "CC BY-SA 4.0",
       "database_in_archive": false,
       "distribution": "architecture reference only; no upstream code or data copied"
+    },
+    {
+      "id": "slang_reference",
+      "filename": "vietnamesewords-main.zip",
+      "sha256": "d0cd1c7e03e81c263385fc3cf34fe61b834a34340e12cf554808ddcd03cc3f1e",
+      "entries": 63,
+      "license": "not found",
+      "distribution": "36 short factual mappings; no upstream code or copied extended definitions"
+    },
+    {
+      "id": "curated",
+      "rows": 218,
+      "kind": "abbreviation",
+      "status": "pending independent expert review"
     }
   ]
 }

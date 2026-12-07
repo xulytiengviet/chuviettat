@@ -1,8 +1,8 @@
-# Kho dữ liệu nghiên cứu v1.3
+# Kho dữ liệu nghiên cứu v1.4
 
 Long Ngo · Chữ Viết Tắt
 
-Website giữ nguyên giao diện tối giản và 462 dòng tra cứu. Công cụ SQLite độc lập dùng Python 3, không cần cài thư viện.
+Website giữ nguyên giao diện tối giản và 716 dòng tra cứu. Công cụ SQLite độc lập dùng Python 3, không cần cài thư viện.
 
 ```sh
 python tools/build_dictionary.py build --phonetic /path/to/non-vietnamese-words.csv
@@ -16,3 +16,5 @@ Nếu không có CSV, bỏ --phonetic để tạo cơ sở dữ liệu viết t�
 Nguồn tham chiếu: [minhqnd/dictionary](https://github.com/minhqnd/dictionary), [dict.minhqnd.com](https://dict.minhqnd.com). ZIP chỉ chứa mã nguồn, không chứa dictionary.db; tác giả công bố mã MIT, dữ liệu/API CC BY-SA 4.0. Không sao chép dữ liệu hoặc mã từ dự án này; chỉ tham khảo kiến trúc SQLite. Khi nhập dữ liệu upstream trong tương lai, cần kiểm tra điều khoản nguồn, ghi công và tách giấy phép tương ứng.
 
 CSV không có giấy phép trong tệp, không đưa vào repo công khai; nhập tại máy cục bộ. Mã nguồn mới MIT; quyền đối với dữ liệu gốc chưa được xác minh. Các tệp SQLite và nguồn CSV cục bộ được loại khỏi Git. Không suy diễn nghĩa hoặc tự chuyển từ ngoại ngữ thành chữ viết tắt.
+
+Xem `data/expansion-audit.json` để kiểm tra số lượng bổ sung theo chuyên ngành và trạng thái thẩm định. Xây dựng lại SQLite sau mỗi lần thay đổi dữ liệu.
