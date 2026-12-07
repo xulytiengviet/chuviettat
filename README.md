@@ -15,3 +15,7 @@ Công cụ tra cứu chữ viết tắt Việt–Anh tối giản. Phát triển
 ## Giấy phép
 
 Mã nguồn mới: MIT, Copyright (c) 2026 Long Ngo. Dữ liệu trích từ bản lưu do người dùng cung cấp không mặc nhiên được cấp phép MIT; quyền đối với nội dung nguồn thuộc chủ thể tương ứng. Không khẳng định đã xác minh giấy phép dữ liệu. Dữ liệu có thể chứa lỗi chính tả và thuật ngữ cũ.
+
+## Kho nghiên cứu v1.3
+
+[Hướng dẫn xây dựng SQLite và nhập nguồn phiên âm](research/README.md). Website chỉ tra cứu chữ viết tắt; từ ngoại ngữ được giữ riêng.

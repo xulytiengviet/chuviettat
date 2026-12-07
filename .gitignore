@@ -1,0 +1,4 @@
+research/*.sqlite
+research/*.sqlite-*
+non-vietnamese-words.csv
+__pycache__/
