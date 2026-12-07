@@ -57,7 +57,7 @@ function merge(base,proposals){
   if(!r||r.status!=='approved'||r.rightsReviewed!==true||!nonempty(r.reviewer,100)){fail('review required');continue;}
   if(!sourceOK(r)||!permitted.has(r.license)){fail('license or provenance not approved');continue;}
   if(!nonempty(r.code,80)||!kinds.has(r.kind)||![r.vi??'',r.en??'',r.single??''].every(s=>typeof s==='string'&&s.length<=1000)||![r.vi,r.en,r.single].some(s=>nonempty(s,1000))){fail('invalid lexical record');continue;}
-  const clean={code:nfc(r.code),vi:nfc(r.vi),en:nfc(r.en),single:nfc(r.single),category:nfc(r.category),kind:r.kind,source:nfc(r.source),license:r.license,status:'approved',reviewer:nfc(r.reviewer),...(r.caseSensitive?{caseSensitive:true}:{}),...(nonempty(r.register,100)?{register:nfc(r.register)}:{}),...(r.slang===true?{slang:true}:{})};
+  const clean={code:nfc(r.code),vi:nfc(r.vi),en:nfc(r.en),single:nfc(r.single),category:nfc(r.category),kind:r.kind,source:nfc(r.source),license:r.license,status:'approved',reviewer:nfc(r.reviewer),...(r.caseSensitive?{caseSensitive:true}:{}),...(nonempty(r.register,100)?{register:nfc(r.register)}:{}),...(r.slang===true?{slang:true}:{}),...(Array.isArray(r.contexts)?{contexts:[...new Set(r.contexts.filter(s=>nonempty(s,100)).map(nfc))].slice(0,20)}:{})};
   const k=key(clean);if(seen.has(k)){duplicates++;continue;}const id='approved-'+digest(k).slice(0,24);
   if(ids.has(id)){fail('id collision');continue;}seen.add(k);ids.add(id);out.push({id,...clean});inserted++;
  }return {rows:out,inserted,duplicates,rejected};

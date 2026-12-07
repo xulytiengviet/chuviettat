@@ -108,9 +108,12 @@ function search(index,query='',letter=''){
  else if(r._terms.some(t=>t===q))score=75;
  else if(r._terms.some(t=>t.includes(q)))score=60;
  else if(words.length>1&&r._terms.some(t=>words.every(w=>t.includes(w))))score=40;
- if(!score&&words.length>1){
- const first=words[0],rest=words.slice(1),matchesCode=r.caseSensitive?r._literal===raw.split(/\s+/)[0]:r._code===first||r._compact===compact(first);
- if(matchesCode&&rest.every(w=>[...r._terms,r._context].some(t=>t.includes(w))))score=105;
+ if(score<105&&words.length>1){
+ const prefix=r._code+' ';
+ const direct=q.startsWith(prefix)&&(!r.caseSensitive||raw.startsWith(r._literal+' '));
+ const short=!r.caseSensitive&&r._compact&&r._compact===compact(words[0]);
+ const rest=direct?q.slice(prefix.length).split(' '):short?words.slice(1):[];
+ if(rest.length&&rest.every(w=>[...r._terms,r._context].some(t=>t.includes(w))))score=105;
  }
  if(score)buckets[score].push(r);
  }return buckets.reverse().flat();}
