@@ -1,0 +1,64 @@
+# Tiếng lóng – nguồn tham chiếu v1.6
+
+Nguồn: tài liệu do người dùng cung cấp ngày 07/12/2026, 174 dòng. Số dòng và số chú thích trong mỗi evidence trỏ tới tài liệu này, không phải xác nhận đã đọc từng bài báo. Chỉ biên soạn nghĩa ngắn, không sao chép văn bản dài, câu ví dụ, hoặc cáo buộc đời tư. Các đơn vị tiền đùa là cách dùng ngôn ngữ mạng, không phải thông tin tài chính hay thông tin đời tư đã xác minh.
+
+- [8] Thanh Niên – Tiếng lóng của tuổi mới lớn
+- [9] Người Làm Báo – Lạm dụng từ lóng
+- [10] Thanh Niên – Dân mạng lấy tên nghệ sĩ biến thành đơn vị quy đổi (27/04/2023)
+- [11] Hoa học trò – Trào lưu chúc nhau 8386 (31/10/2024)
+- [12] VTC News – Giải mã từ điển gen Z (03/11/2024)
+- [13] VOV – Ăn nói xà lơ
+- [14] Phụ nữ mới – Bảnh, Thắm, Sen
+- [15] Znews – Dảk và bủh
+- [16] Thanh Niên – Chàng trai vẽ chân dung gây bão mạng
+- [17] VOV – Cà nhính
+- [18] VTC News – Cẩu lương
+- [19] VOV – Chằm kẽm hay Chằm ZN
+- [20] VOV – Chuẩn cơm mẹ nấu rồi
+- [21] SORT.vn – CMNR
+- [22] VTC News – Cộng tươi
+- [23] VTC News – Dịu kha
+- [24] VOH – Elm
+- [25] Phụ nữ số – Elm và WeChoice Awards
+- [26] VOH – Ét o ét
+- [27] VTC News – Fame
+- [28] Pháp Luật TP.HCM – Flex
+- [29] VOH – G9
+- [30] VOV – Get Gô
+- [31] Sức khỏe & Đời sống – Thợ săn Hồng Hài Nhi
+- [32] Thể thao & Văn hóa – Từ lóng 18+
+- [33] Thanh Niên – Clip đội lốt từ lóng
+- [34] VOH – Khum
+- [35] VOV – Kiwi Kiwi
+- [36] VTC News – Lò vi sóng
+- [37] VTC News – Luật hoa quả
+- [38] VOV – Lịch sử đi bạn ơi
+- [39] VOV – Lemỏn
+- [40] VOV – Mai đẹt ti ni
+- [41] Thanh Niên – Mai đẹt-ti-ni
+- [42] VOV – Mãi mận mãi keo
+- [43] VOH – Mãi mận, mãi keo
+- [44] VOH – Mlem
+- [45] Cổng thông tin Công an tỉnh Lai Châu – Thuật ngữ Parky
+- [46] VOV – Nà ní
+- [47] VOH – Ní
+- [48] Tiền Phong – Pam Yêu Ơi
+- [49] Tri thức & Cuộc sống – Loạt cụm từ tạo trend
+- [50] VZNEW – Phở Bò
+- [51] VOH – Rén
+- [52] Tạp chí Tri thức – Sít rịt
+- [53] VOV – Slay
+- [54] VOH – Thăm ngàn
+- [55] Thanh Niên – Tiểu tam và trà xanh
+- [56] VOH – Trôn Việt Nam
+- [57] VTC News – U là trời
+- [58] VTC News – Wibu
+- [59] VOH – Xì trây
+- [60] VOV – Xịt keo
+- [61] VOV – Xu cà na
+- [62] VTC News – Xu cà na
+- [63] VOH – Yang lake
+- [65] Thanh Niên – Cà khịa
+- [66] Tổ quốc – Cà khịa
+
+Thắm và Sen chỉ được nêu như biến thể trong tài liệu, không có diễn giải riêng đủ rõ; chưa nhập. Các mục G9, ko, j đã có được bổ sung evidence thay vì nhân bản nghĩa. Dữ liệu status=review; register phân biệt thân mật, chê bai, nhạy cảm 18+, miệt thị vùng miền. Không đồng nhất tiếng lóng với chữ viết tắt. Không nhập các phần nhận định xã hội/giáo dục như mục từ.

@@ -2,7 +2,7 @@
 
 Long Ngo · Chữ Viết Tắt
 
-Website giữ nguyên giao diện tối giản và 1608 dòng tra cứu. Công cụ SQLite độc lập dùng Python 3, không cần cài thư viện.
+Website giữ nguyên giao diện tối giản và 1692 dòng tra cứu. Công cụ SQLite độc lập dùng Python 3, không cần cài thư viện.
 
 ```sh
 python tools/build_dictionary.py build --phonetic /path/to/non-vietnamese-words.csv
@@ -22,3 +22,7 @@ Xem `data/expansion-audit.json` để kiểm tra số lượng bổ sung theo ch
 ## Corpus 100K
 
 Xem [CORPUS100K.md](CORPUS100K.md) để nhập ứng viên, duyệt nghĩa và kiểm tra quyền dữ liệu. Công cụ SQLite hiện tại vẫn hỗ trợ tra cứu rộng; case-sensitive notation được phân biệt chính xác trong website.
+
+## v1.6
+
+Tiếng lóng: [SLANG-SOURCES.md](SLANG-SOURCES.md). 84 dòng bổ sung và 3 dòng được gắn dẫn chứng; trạng thái review.

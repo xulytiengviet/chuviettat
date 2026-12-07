@@ -1,10 +1,10 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "sources": [
     {
       "id": "primary",
       "path": "data/dictionary.json",
-      "rows": 1608,
+      "rows": 1692,
       "kind": "abbreviation",
       "license": "original rights unverified",
       "legacy_rows": 462,
@@ -73,6 +73,17 @@
       "url": "https://github.com/ngxtnhi/ViLexNorm",
       "license": "CC-BY-NC-SA-4.0",
       "distribution": "reference only; no dataset imported"
+    },
+    {
+      "id": "slang-paste-20261207",
+      "filename": "Văn bản đã dán (1)(20261207-083951).txt",
+      "kind": "user-supplied slang table and bibliography",
+      "source_lines": 174,
+      "added_rows": 84,
+      "existing_rows_annotated": 3,
+      "license": "not stated; concise factual glosses only",
+      "review": "source bibliography not independently verified",
+      "distribution": "do not republish source prose, examples, or biographical allegations"
     }
   ]
 }

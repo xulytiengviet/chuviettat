@@ -3773,7 +3773,18 @@
     "single": "",
     "source": "Đối chiếu dạng rút gọn trong wordsData.js; diễn giải ngắn độc lập",
     "category": "Ngôn ngữ mạng",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "100",
+        "refs": [
+          8
+        ]
+      }
+    ],
+    "register": "thân mật",
+    "slang": true
   },
   {
     "id": "exp-0009",
@@ -12401,7 +12412,18 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "31",
+        "refs": [
+          29
+        ]
+      }
+    ],
+    "register": "thân mật",
+    "slang": true
   },
   {
     "id": "c100k-00515",
@@ -12641,7 +12663,18 @@
     "kind": "informal_variant",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "100",
+        "refs": [
+          8
+        ]
+      }
+    ],
+    "register": "thân mật",
+    "slang": true
   },
   {
     "id": "c100k-00535",
@@ -17180,5 +17213,1955 @@
     "license": "independent factual gloss",
     "status": "review",
     "caseSensitive": true
+  },
+  {
+    "id": "slang-0001",
+    "code": "1 Jack",
+    "vi": "5 triệu đồng (đơn vị quy đổi đùa trên mạng, không phải đơn vị tiền tệ)",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "numeric_slang",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 2–5; chú thích 10",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "2–5",
+        "refs": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0002",
+    "code": "1 Villa",
+    "vi": "400 triệu đồng (cách quy đổi đùa trên mạng)",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "numeric_slang",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 3–5; chú thích 10",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "3–5",
+        "refs": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0003",
+    "code": "1 Chubin",
+    "vi": "2 Jack, tương đương 10 triệu đồng theo cách quy đổi đùa trong tài liệu",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "numeric_slang",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 4–5; chú thích 10",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "4–5",
+        "refs": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0004",
+    "code": "8386",
+    "vi": "Lời chúc phát tài, phát lộc",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "numeric_slang",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 6–8; chú thích 11,12",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "6–8",
+        "refs": [
+          11,
+          12
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0005",
+    "code": "6677",
+    "vi": "Xấu xấu, bẩn bẩn (chơi chữ bằng số)",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "numeric_slang",
+    "register": "trêu đùa",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 7–8; chú thích 11,12",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "7–8",
+        "refs": [
+          11,
+          12
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0006",
+    "code": "Ăn nói xà lơ",
+    "vi": "Nói sai, nói không đúng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 9; chú thích 13",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "9",
+        "refs": [
+          13
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0007",
+    "code": "Ăn nói sà lơ",
+    "vi": "Nói sai, nói không đúng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "biến thể",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 9; chú thích 13",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "9",
+        "refs": [
+          13
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0008",
+    "code": "Bảnh",
+    "vi": "Cách tự xưng tôi, tớ, mình trên mạng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 10–13; chú thích 14",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "10–13",
+        "refs": [
+          14
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0009",
+    "code": "Bủh",
+    "vi": "Cách viết đùa từ bruh; người anh em hoặc lời cảm thán",
+    "en": "bruh",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "phonetic_variant",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 14–16; chú thích 15",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "14–16",
+        "refs": [
+          15
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0010",
+    "code": "burh",
+    "vi": "Cách gõ sai của bruh, liên quan đến dạng bủh",
+    "en": "bruh",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "phonetic_variant",
+    "register": "biến thể",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 14; chú thích 15",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "14",
+        "refs": [
+          15
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0011",
+    "code": "Dảk",
+    "vi": "Biến thể gõ của dark, thường liên quan đến hài hước đen",
+    "en": "dark",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "phonetic_variant",
+    "register": "có thể phản cảm",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 15–16; chú thích 15",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "15–16",
+        "refs": [
+          15
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0012",
+    "code": "Cà hẩy",
+    "vi": "Động tác vũ đạo lắc hông, đẩy hông về phía trước",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 17; chú thích 16",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "17",
+        "refs": [
+          16
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0013",
+    "code": "Cà nhính",
+    "vi": "Bộc lộ sự thích thú, hào hứng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 18; chú thích 17",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "18",
+        "refs": [
+          17
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0014",
+    "code": "Cẩu lương",
+    "vi": "Cách nói đùa về biểu hiện tình cảm của các cặp đôi trước người khác",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 19; chú thích 18",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "19",
+        "refs": [
+          18
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0015",
+    "code": "Cơm chó",
+    "vi": "Cách nói đùa tương đương cẩu lương",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 19; chú thích 18",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "19",
+        "refs": [
+          18
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0016",
+    "code": "Chằm Zn",
+    "vi": "Cách chơi chữ với kẽm để nói về trầm cảm hoặc tâm trạng buồn; không phải chẩn đoán",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "coded_slang",
+    "register": "nhạy cảm",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 20; chú thích 19",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "20",
+        "refs": [
+          19
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0017",
+    "code": "CMNR",
+    "vi": "Chuẩn mẹ nó rồi",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "abbreviation",
+    "register": "thô tục",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 21; chú thích 20,21",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "21",
+        "refs": [
+          20,
+          21
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0018",
+    "code": "CMNR",
+    "vi": "Cơm mẹ nấu rồi; cách rút gọn liên hệ với câu chuẩn cơm mẹ nấu rồi",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "abbreviation",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 21; chú thích 20,21",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "21",
+        "refs": [
+          20,
+          21
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0019",
+    "code": "CCMNR",
+    "vi": "Chuẩn cơm mẹ nấu rồi",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "abbreviation",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 21; chú thích 20,21",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "21",
+        "refs": [
+          20,
+          21
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0020",
+    "code": "Cộng tươi",
+    "vi": "Cách gọi đùa một chàng trai có ngoại hình thu hút",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 22; chú thích 22",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "22",
+        "refs": [
+          22
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0021",
+    "code": "Dịu kha",
+    "vi": "Nhẹ nhàng, dễ chịu hoặc thoải mái",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 23; chú thích 23",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "23",
+        "refs": [
+          23
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0022",
+    "code": "Elm",
+    "vi": "Cách viết cách điệu của đại từ em",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "phonetic_variant",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 24; chú thích 24,25",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "24",
+        "refs": [
+          24,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0023",
+    "code": "Ét ô ét",
+    "vi": "Cách đọc Việt hóa của SOS, dùng để cầu cứu hoặc cảm thán",
+    "en": "SOS",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "phonetic_variant",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 25; chú thích 26",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "25",
+        "refs": [
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0024",
+    "code": "SOS",
+    "vi": "Tín hiệu cầu cứu quốc tế; trên mạng còn dùng như lời kêu cứu đùa",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "abbreviation",
+    "register": "ngữ cảnh mạng",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 25; chú thích 26",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "25",
+        "refs": [
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0025",
+    "code": "Fame",
+    "vi": "Danh tiếng, sự nổi tiếng",
+    "en": "fame",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "register": "từ vay mượn",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 26–29; chú thích 27",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "26–29",
+        "refs": [
+          27
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0026",
+    "code": "Bú fame",
+    "vi": "Dựa vào danh tiếng người khác để thu hút sự chú ý",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "chê bai",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 26–29; chú thích 27",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "26–29",
+        "refs": [
+          27
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0027",
+    "code": "Ké fame",
+    "vi": "Hưởng lợi về sự chú ý từ danh tiếng người khác",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 26–29; chú thích 27",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "26–29",
+        "refs": [
+          27
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0028",
+    "code": "Hám fame",
+    "vi": "Ham muốn nổi tiếng hoặc thu hút sự chú ý",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "chê bai",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 26–29; chú thích 27",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "26–29",
+        "refs": [
+          27
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0029",
+    "code": "Flex",
+    "vi": "Khoe thành tích, năng lực hoặc điều đáng tự hào; có thể tích cực hoặc phô trương",
+    "en": "flex",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 30; chú thích 28",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "30",
+        "refs": [
+          28
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0030",
+    "code": "Gét gô",
+    "vi": "Đi thôi, bắt đầu nào",
+    "en": "Let's go",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "phonetic_variant",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 32; chú thích 30",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "32",
+        "refs": [
+          30
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0031",
+    "code": "Get gô",
+    "vi": "Đi thôi, bắt đầu nào",
+    "en": "Let's go",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "phonetic_variant",
+    "register": "biến thể",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 32; chú thích 30",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "32",
+        "refs": [
+          30
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0032",
+    "code": "Hồng Hài Nhi",
+    "vi": "Cách gọi đùa chàng trai trẻ trong mối quan hệ chênh lệch tuổi",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "ngữ cảnh tình cảm",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 33–37; chú thích 31",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "33–37",
+        "refs": [
+          31
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0033",
+    "code": "Ngưu Ma Vương",
+    "vi": "Cách gọi đùa người đàn ông lớn tuổi hơn trong trào lưu tình cảm",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "ngữ cảnh tình cảm",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 34; chú thích 31",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "34",
+        "refs": [
+          31
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0034",
+    "code": "Tiểu Tiên Nữ",
+    "vi": "Cách gọi đùa cô gái trẻ tuổi hơn trong trào lưu tình cảm",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "ngữ cảnh tình cảm",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 35; chú thích 31",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "35",
+        "refs": [
+          31
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0035",
+    "code": "Nhị Lang Thần",
+    "vi": "Cách gọi đùa trường hợp cặp đôi bằng tuổi trong trào lưu tình cảm",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "ngữ cảnh tình cảm",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 36; chú thích 31",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "36",
+        "refs": [
+          31
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0036",
+    "code": "Hút độc rắn",
+    "vi": "Cách nói bóng chỉ quan hệ tình dục bằng miệng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "coded_slang",
+    "register": "nhạy cảm 18+",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 38; chú thích 32,33",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "38",
+        "refs": [
+          32,
+          33
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0037",
+    "code": "Khum",
+    "vi": "Không; dạng viết thân mật, dễ thương",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "phonetic_variant",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 39–42; chú thích 34",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "39–42",
+        "refs": [
+          34
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0038",
+    "code": "Kiwi kiwi",
+    "vi": "Rất ngon, hấp dẫn",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 43; chú thích 35",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "43",
+        "refs": [
+          35
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0039",
+    "code": "Lò vi sóng",
+    "vi": "Ẩn dụ về cặp đôi nhiều lần chia tay rồi quay lại",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "ngữ cảnh tình cảm",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 44; chú thích 36",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "44",
+        "refs": [
+          36
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0040",
+    "code": "Luật hoa quả",
+    "vi": "Cách nói đùa của luật nhân quả",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 45–48; chú thích 37",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "45–48",
+        "refs": [
+          37
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0041",
+    "code": "Quả táo",
+    "vi": "Cách nói đùa của quả báo trong ngữ cảnh luật hoa quả",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 46; chú thích 37",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "46",
+        "refs": [
+          37
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0042",
+    "code": "Quả táo nhãn lồng",
+    "vi": "Cách nói đùa của quả báo nhãn tiền",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 47; chú thích 37",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "47",
+        "refs": [
+          37
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0043",
+    "code": "Lịch sử đi bạn ơi",
+    "vi": "Cách nói đùa hoặc viết trại của lịch sự đi bạn ơi",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 49–54; chú thích 38",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "49–54",
+        "refs": [
+          38
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0044",
+    "code": "Bớt địa lý đi bạn ơi",
+    "vi": "Bớt đạo lý đi bạn ơi",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 50; chú thích 38",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "50",
+        "refs": [
+          38
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0045",
+    "code": "Bớt thể dục lại",
+    "vi": "Bớt thể hiện lại",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 51; chú thích 38",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "51",
+        "refs": [
+          38
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0046",
+    "code": "Ngữ văn lên coi",
+    "vi": "Văn minh lên coi",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 52; chú thích 38",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "52",
+        "refs": [
+          38
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0047",
+    "code": "Toán học mà nói",
+    "vi": "Thẳng thắn mà nói",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 53; chú thích 38",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "53",
+        "refs": [
+          38
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0048",
+    "code": "Lemỏn",
+    "vi": "Chảnh; lối chơi chữ từ lemon, quả chanh",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "phonetic_variant",
+    "register": "trêu đùa",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 55; chú thích 39",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "55",
+        "refs": [
+          39
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0049",
+    "code": "Le mỏn",
+    "vi": "Chảnh; biến thể cách viết lemỏn",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "phonetic_variant",
+    "register": "trêu đùa",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 55; chú thích 39",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "55",
+        "refs": [
+          39
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0050",
+    "code": "Mai đẹt ti ni",
+    "vi": "Định mệnh của tôi",
+    "en": "my destiny",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "phonetic_variant",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 56; chú thích 40,41",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "56",
+        "refs": [
+          40,
+          41
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0051",
+    "code": "Đẹt ti ni",
+    "vi": "Định mệnh",
+    "en": "destiny",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "phonetic_variant",
+    "register": "biến thể",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 56; chú thích 40,41",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "56",
+        "refs": [
+          40,
+          41
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0052",
+    "code": "Mãi mận, mãi keo",
+    "vi": "Lời nói đùa thể hiện sự gắn bó, thân thiết lâu dài",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 57–60; chú thích 42,43",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "57–60",
+        "refs": [
+          42,
+          43
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0053",
+    "code": "Mãi mận",
+    "vi": "Mãi mặn mà; lời khen hoặc cách bày tỏ sự thân thiết",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 57–60; chú thích 42,43",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "57–60",
+        "refs": [
+          42,
+          43
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0054",
+    "code": "Mãi keo",
+    "vi": "Cách nói đùa về sự gắn bó bền chặt",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 57–60; chú thích 42,43",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "57–60",
+        "refs": [
+          42,
+          43
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0055",
+    "code": "Mlem mlem",
+    "vi": "Thể hiện đồ ăn ngon hoặc sự hấp dẫn trong cách nói đùa",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 61–64; chú thích 44",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "61–64",
+        "refs": [
+          44
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0056",
+    "code": "Namkiki",
+    "vi": "Cách gọi miệt thị vùng miền nhắm vào người miền Nam; không dùng để gọi người khác",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "register": "miệt thị vùng miền",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 65; chú thích 45",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "65",
+        "refs": [
+          45
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0057",
+    "code": "Nà ní",
+    "vi": "Cái gì?; lời cảm thán ngạc nhiên từ tiếng Nhật",
+    "en": "nani",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "phonetic_variant",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 66; chú thích 46",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "66",
+        "refs": [
+          46
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0058",
+    "code": "Na ni",
+    "vi": "Cái gì?; biến thể của nà ní",
+    "en": "nani",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "phonetic_variant",
+    "register": "biến thể",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 66; chú thích 46",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "66",
+        "refs": [
+          46
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0059",
+    "code": "Ní",
+    "vi": "Cách gọi thân mật bạn bè, người quen",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 67; chú thích 47",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "67",
+        "refs": [
+          47
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0060",
+    "code": "Mấy ní",
+    "vi": "Cách gọi thân mật một nhóm bạn",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 67; chú thích 47",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "67",
+        "refs": [
+          47
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0061",
+    "code": "Ngoan xinh yêu",
+    "vi": "Lời gọi hoặc lời khen người nào đó ngoan và đáng yêu",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 68; chú thích 48,49",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "68",
+        "refs": [
+          48,
+          49
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0062",
+    "code": "Parky",
+    "vi": "Cách gọi miệt thị vùng miền nhắm vào người miền Bắc; không dùng để gọi người khác",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "register": "miệt thị vùng miền",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 69; chú thích 45",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "69",
+        "refs": [
+          45
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0063",
+    "code": "Phở bò",
+    "vi": "Cách gọi đùa Facebook trong ngữ cảnh mạng xã hội",
+    "en": "Facebook",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "coded_slang",
+    "register": "ngữ cảnh mạng",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 70–73; chú thích 50",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "70–73",
+        "refs": [
+          50
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0064",
+    "code": "Rén",
+    "vi": "Sợ, e ngại, không dám làm điều gì",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 74–77; chú thích 51",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "74–77",
+        "refs": [
+          51
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0065",
+    "code": "Sẽ gầy",
+    "vi": "Cách nói bóng chỉ quan hệ tình dục đồng giới; không phải nghĩa giảm cân trong ngữ cảnh này",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "coded_slang",
+    "register": "nhạy cảm 18+",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 78; chú thích 32,33",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "78",
+        "refs": [
+          32,
+          33
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0066",
+    "code": "Sít rịt",
+    "vi": "Cách đọc trại secret, chỉ điều hiếm gặp hoặc bất ngờ",
+    "en": "secret",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "phonetic_variant",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 79; chú thích 52",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "79",
+        "refs": [
+          52
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0067",
+    "code": "Slay",
+    "vi": "Làm rất tốt, rất nổi bật hoặc đáng ngưỡng mộ",
+    "en": "slay",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "register": "lời khen",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 80; chú thích 53",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "80",
+        "refs": [
+          53
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0068",
+    "code": "Thăm ngàn",
+    "vi": "Làm việc; cách mô phỏng âm tiếng Thái",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "phonetic_variant",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 81; chú thích 54",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "81",
+        "refs": [
+          54
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0069",
+    "code": "Trà xanh",
+    "vi": "Cách gọi mang tính chê bai người bị xem là chen vào quan hệ tình cảm của người khác",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "chê bai",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 82; chú thích 55",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "82",
+        "refs": [
+          55
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0070",
+    "code": "Trôn",
+    "vi": "Cách Việt hóa từ troll, nghĩa đùa giỡn hoặc trêu chọc",
+    "en": "troll",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "phonetic_variant",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 83; chú thích 56",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "83",
+        "refs": [
+          56
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0071",
+    "code": "Trôn Việt Nam",
+    "vi": "Câu nói đùa đi kèm hành vi trêu chọc trong trào lưu mạng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 83; chú thích 56",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "83",
+        "refs": [
+          56
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0072",
+    "code": "Ultr",
+    "vi": "U là trời; câu cảm thán ngạc nhiên",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "abbreviation",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 84; chú thích 57",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "84",
+        "refs": [
+          57
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0073",
+    "code": "U là trời",
+    "vi": "Câu cảm thán tương tự ơi là trời",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 84; chú thích 57",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "84",
+        "refs": [
+          57
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0074",
+    "code": "Wibu",
+    "vi": "Cách gọi người được xem là quá say mê văn hóa đại chúng Nhật Bản",
+    "en": "weeaboo",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "phonetic_variant",
+    "register": "có thể chê bai",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 85; chú thích 58",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "85",
+        "refs": [
+          58
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0075",
+    "code": "Xì trây",
+    "vi": "Cách đọc trại straight; có thể mang sắc thái chê bai người dị tính kỳ thị LGBT trong ngữ cảnh của tài liệu",
+    "en": "straight",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "phonetic_variant",
+    "register": "có thể chê bai",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 86; chú thích 59",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "86",
+        "refs": [
+          59
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0076",
+    "code": "Xịt keo",
+    "vi": "Ngạc nhiên đến mức đứng hình, không nói nên lời",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "hài hước",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 87; chú thích 60",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "87",
+        "refs": [
+          60
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0077",
+    "code": "Xu cà na",
+    "vi": "Xui xẻo, không may",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 88; chú thích 61,62",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "88",
+        "refs": [
+          61,
+          62
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0078",
+    "code": "Yang lake",
+    "vi": "Cách chơi chữ giang hồ, thường chỉ người giả làm giang hồ",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "trêu đùa",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 89–92; chú thích 63",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "89–92",
+        "refs": [
+          63
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0079",
+    "code": "Đi bão",
+    "vi": "Ra đường cùng cổ vũ, ăn mừng sự kiện thể thao",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 95; chú thích 9",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "95",
+        "refs": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0080",
+    "code": "Cà khịa",
+    "vi": "Châm chọc, nói móc người khác",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "register": "trêu đùa",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 95,106; chú thích 65,66",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "95,106",
+        "refs": [
+          65,
+          66
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0081",
+    "code": "Dầu gió",
+    "vi": "Trong ngữ cảnh tiếng lóng người lớn của tài liệu, chỉ thuốc kích dục",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "coded_slang",
+    "register": "nhạy cảm 18+",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 97; chú thích 32,33",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "97",
+        "refs": [
+          32,
+          33
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0082",
+    "code": "Xúc bình xăng con",
+    "vi": "Cách nói bóng chỉ thủ dâm ở nam giới",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "coded_slang",
+    "register": "nhạy cảm 18+",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 97; chú thích 32,33",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "97",
+        "refs": [
+          32,
+          33
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0083",
+    "code": "ah",
+    "vi": "À; cách viết hội thoại",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "informal_variant",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 100; chú thích 8",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "100",
+        "refs": [
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slang-0084",
+    "code": "of",
+    "vi": "Của; xen tiếng Anh trong hội thoại",
+    "en": "of",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "informal_variant",
+    "register": "thân mật",
+    "slang": true,
+    "source": "Tài liệu tiếng lóng do người dùng cung cấp, 07/12/2026; dòng 100; chú thích 8",
+    "license": "independent factual gloss",
+    "status": "review",
+    "evidence": [
+      {
+        "id": "slang-paste-20261207",
+        "lines": "100",
+        "refs": [
+          8
+        ]
+      }
+    ]
   }
 ]

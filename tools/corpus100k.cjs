@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
-const kinds=new Set(['abbreviation','informal_variant','platform_alias','unit_symbol','chemical_symbol','symbol']);
+const kinds=new Set(['abbreviation','informal_variant','platform_alias','unit_symbol','chemical_symbol','symbol',"slang","slang_phrase","numeric_slang","coded_slang","phonetic_variant"]);
 const permitted=new Set(['CC0-1.0','CC-BY-4.0','CC-BY-SA-4.0','MIT','Apache-2.0','BSD-2-Clause','BSD-3-Clause','public-domain','independent factual gloss']);
 const nfc=s=>String(s??'').normalize('NFC').trim().replace(/\s+/gu,' ');
 const fold=s=>nfc(s).toLocaleLowerCase('vi');
@@ -57,12 +57,12 @@ function merge(base,proposals){
   if(!r||r.status!=='approved'||r.rightsReviewed!==true||!nonempty(r.reviewer,100)){fail('review required');continue;}
   if(!sourceOK(r)||!permitted.has(r.license)){fail('license or provenance not approved');continue;}
   if(!nonempty(r.code,80)||!kinds.has(r.kind)||![r.vi??'',r.en??'',r.single??''].every(s=>typeof s==='string'&&s.length<=1000)||![r.vi,r.en,r.single].some(s=>nonempty(s,1000))){fail('invalid lexical record');continue;}
-  const clean={code:nfc(r.code),vi:nfc(r.vi),en:nfc(r.en),single:nfc(r.single),category:nfc(r.category),kind:r.kind,source:nfc(r.source),license:r.license,status:'approved',reviewer:nfc(r.reviewer),...(r.caseSensitive?{caseSensitive:true}:{})};
+  const clean={code:nfc(r.code),vi:nfc(r.vi),en:nfc(r.en),single:nfc(r.single),category:nfc(r.category),kind:r.kind,source:nfc(r.source),license:r.license,status:'approved',reviewer:nfc(r.reviewer),...(r.caseSensitive?{caseSensitive:true}:{}),...(nonempty(r.register,100)?{register:nfc(r.register)}:{}),...(r.slang===true?{slang:true}:{})};
   const k=key(clean);if(seen.has(k)){duplicates++;continue;}const id='approved-'+digest(k).slice(0,24);
   if(ids.has(id)){fail('id collision');continue;}seen.add(k);ids.add(id);out.push({id,...clean});inserted++;
  }return {rows:out,inserted,duplicates,rejected};
 }
-const publicRow=({id,code,vi,en,single,category,kind,status,caseSensitive})=>({id,code,vi,en,single,...(category?{category}:{}),...(kind?{kind}:{}),...(status?{status}:{}),...(caseSensitive?{caseSensitive:true}:{})});
+const publicRow=({id,code,vi,en,single,category,kind,status,caseSensitive,register,slang})=>({id,code,vi,en,single,...(category?{category}:{}),...(kind?{kind}:{}),...(status?{status}:{}),...(caseSensitive?{caseSensitive:true}:{}),...(register?{register}:{}),...(slang?{slang:true}:{})});
 function sync(html,rows){
  const marker=/(<script id="dictionary" type="application\/json">)[\s\S]*?(<\/script>)/;
  if(!marker.test(html))throw Error('Missing dictionary marker');
