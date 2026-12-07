@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
-const kinds=new Set(['abbreviation','informal_variant','platform_alias','unit_symbol','chemical_symbol','symbol',"slang","slang_phrase","numeric_slang","coded_slang","phonetic_variant"]);
+const kinds=new Set(['abbreviation','informal_variant','platform_alias','unit_symbol','chemical_symbol','symbol',"slang","slang_phrase","numeric_slang","coded_slang","phonetic_variant",'general_term']);
 const permitted=new Set(['CC0-1.0','CC-BY-4.0','CC-BY-SA-4.0','MIT','Apache-2.0','BSD-2-Clause','BSD-3-Clause','public-domain','independent factual gloss']);
 const nfc=s=>String(s??'').normalize('NFC').trim().replace(/\s+/gu,' ');
 const fold=s=>nfc(s).toLocaleLowerCase('vi');

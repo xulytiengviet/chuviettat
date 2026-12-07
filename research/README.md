@@ -32,3 +32,7 @@ Tiếng lóng: [SLANG-SOURCES.md](SLANG-SOURCES.md). 84 dòng bổ sung và 3 d�
 v1.7 Social Media Corpus: ingest attached English-Vietnamese tables (215 source rows, six groups). v1.8 Teencode: distinguish contractions, informal variants, abbreviations and numeric forms. v1.9 Contextual Slang Dictionary: lexical code + context query, e.g. ATM máy rút tiền / ATM ngay lúc này, MD bác sĩ / MD giám đốc. No ML or automatic certainty claims. v2.0 remains target 100000 distinct pairs.
 
 New public rows: 134; 69 existing rows linked to source evidence; 20 uncertain source rows in research/english-candidates.json, not embedded. 8 compound entries split. Source line numbers retained in research/english-intake.json. Editorial corrections and notes in data/corpus100k-audit.json; independent source verification pending. No full source prose copied. Existing legacy senses preserved. No private social data collected.
+
+# Gen Z 217 — v1.9.1
+
+Nguồn do người dùng cung cấp, 217 mục, 24 diễn giải bị cắt cuối. 200 mục mới, 17 mục liên kết với nghĩa đã có. Chỉ dùng phần nguồn còn đọc được; nghĩa diễn giải ngắn, không sao chép toàn văn. Các dạng đầy đủ tiếng Anh của mã CV, GPA, DTR, IYKYK, MVP, OP, OT... là bổ sung biên tập, chưa xác minh độc lập. Không khẳng định hiệu quả mewing. Phân loại general_term cho từ ngữ thông dụng; không tính là chữ viết tắt. Giữ đa nghĩa OP, OT, Cap, NPC. Nguồn line và ordinal trong evidence; danh mục tiếp nhận genz217-intake.json. Các mục mới status=review. Không thay đổi giao diện tối giản.

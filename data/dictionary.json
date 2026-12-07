@@ -30,7 +30,18 @@
     "vi": "không ngồi cạnh bàn phím .",
     "en": "Away from keyboard",
     "single": "",
-    "source": "chuviettat_A.txt · 3"
+    "source": "chuviettat_A.txt · 3",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 1,
+        "line": 4,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ]
   },
   {
     "id": "A-4",
@@ -1275,10 +1286,17 @@
       {
         "id": "english-paste-20261207",
         "line": 80
+      },
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 68,
+        "line": 205,
+        "sourceTruncated": false
       }
     ],
     "contexts": [
-      "Tin nhắn – teencode"
+      "Tin nhắn – teencode",
+      "Game – eSports"
     ]
   },
   {
@@ -12355,7 +12373,18 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 63,
+        "line": 190,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ]
   },
   {
     "id": "c100k-00478",
@@ -12367,7 +12396,18 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 97,
+        "line": 292,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ]
   },
   {
     "id": "c100k-00479",
@@ -12553,7 +12593,18 @@
     "kind": "abbreviation",
     "source": "Biên soạn v1.5; chưa thẩm định độc lập",
     "license": "independent factual gloss",
-    "status": "review"
+    "status": "review",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 121,
+        "line": 364,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ]
   },
   {
     "id": "c100k-00490",
@@ -12570,10 +12621,17 @@
       {
         "id": "english-paste-20261207",
         "line": 67
+      },
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 183,
+        "line": 550,
+        "sourceTruncated": false
       }
     ],
     "contexts": [
-      "Tin nhắn – teencode"
+      "Tin nhắn – teencode",
+      "Tiếng lóng – Gen Z – mạng xã hội"
     ]
   },
   {
@@ -18032,7 +18090,16 @@
         "refs": [
           15
         ]
+      },
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 20,
+        "line": 61,
+        "sourceTruncated": false
       }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
     ]
   },
   {
@@ -18496,7 +18563,16 @@
         "refs": [
           28
         ]
+      },
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 61,
+        "line": 184,
+        "sourceTruncated": false
       }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
     ]
   },
   {
@@ -18519,7 +18595,16 @@
         "refs": [
           30
         ]
+      },
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 67,
+        "line": 202,
+        "sourceTruncated": false
       }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
     ]
   },
   {
@@ -18704,7 +18789,16 @@
         "refs": [
           35
         ]
+      },
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 99,
+        "line": 298,
+        "sourceTruncated": false
       }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
     ]
   },
   {
@@ -19053,7 +19147,16 @@
           42,
           43
         ]
+      },
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 109,
+        "line": 328,
+        "sourceTruncated": false
       }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
     ]
   },
   {
@@ -19077,7 +19180,16 @@
           42,
           43
         ]
+      },
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 108,
+        "line": 325,
+        "sourceTruncated": false
       }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
     ]
   },
   {
@@ -19100,7 +19212,16 @@
         "refs": [
           44
         ]
+      },
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 114,
+        "line": 343,
+        "sourceTruncated": false
       }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
     ]
   },
   {
@@ -19378,7 +19499,16 @@
         "refs": [
           53
         ]
+      },
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 171,
+        "line": 514,
+        "sourceTruncated": false
       }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
     ]
   },
   {
@@ -19424,7 +19554,16 @@
         "refs": [
           55
         ]
+      },
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 202,
+        "line": 607,
+        "sourceTruncated": false
       }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
     ]
   },
   {
@@ -19516,7 +19655,16 @@
         "refs": [
           57
         ]
+      },
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 206,
+        "line": 619,
+        "sourceTruncated": true
       }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
     ]
   },
   {
@@ -19609,7 +19757,16 @@
           61,
           62
         ]
+      },
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 217,
+        "line": 652,
+        "sourceTruncated": false
       }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
     ]
   },
   {
@@ -22727,5 +22884,4957 @@
     "contexts": [
       "Tổ chức quốc tế"
     ]
+  },
+  {
+    "id": "genz19-002",
+    "code": "All-nighter",
+    "vi": "Thức suốt đêm để học hoặc hoàn thành công việc",
+    "en": "",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "general_term",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 2",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 2,
+        "line": 7,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ]
+  },
+  {
+    "id": "genz19-003",
+    "code": "Alo",
+    "vi": "Lời mở đầu hoặc gọi người khác chú ý",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 3",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 3,
+        "line": 10,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ]
+  },
+  {
+    "id": "genz19-004",
+    "code": "Ate",
+    "vi": "Thể hiện xuất sắc, làm rất tốt",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 4",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 4,
+        "line": 13,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-005",
+    "code": "Aura",
+    "vi": "Khí chất, sức hút; cũng dùng trong trào lưu tính điểm aura",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 5",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 5,
+        "line": 16,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-006",
+    "code": "Bá đạo",
+    "vi": "Vượt trội, rất lợi hại",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 6",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 6,
+        "line": 19,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-007",
+    "code": "Bạch nguyệt quang",
+    "vi": "Người trong mộng hoặc mối tình đầu khó quên",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 7",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 7,
+        "line": 22,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-008",
+    "code": "Bảo vệ đồ án",
+    "vi": "Trình bày kết quả đồ án trước hội đồng",
+    "en": "",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "general_term",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 8",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 8,
+        "line": 25,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ]
+  },
+  {
+    "id": "genz19-009",
+    "code": "Based",
+    "vi": "Dám bày tỏ quan điểm riêng dù có thể bị phán xét",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 9",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 9,
+        "line": 28,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-010",
+    "code": "Bất ổn",
+    "vi": "Có vấn đề, không ổn; đôi khi dùng tự trào",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 10",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 10,
+        "line": 31,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ]
+  },
+  {
+    "id": "genz19-011",
+    "code": "Bắt trend",
+    "vi": "Nhanh chóng theo xu hướng mới",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 11",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 11,
+        "line": 34,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-012",
+    "code": "Bay màu",
+    "vi": "Biến mất hoặc bị xóa",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 12",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 12,
+        "line": 37,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-013",
+    "code": "Bestie",
+    "vi": "Bạn rất thân",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 13",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 13,
+        "line": 40,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-014",
+    "code": "Bóc phốt",
+    "vi": "Công khai thông tin hoặc bằng chứng về bê bối bị cáo buộc",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "có thể chê bai hoặc nhạy cảm",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 14",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 14,
+        "line": 43,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-015",
+    "code": "Bop",
+    "vi": "Bài hát bắt tai, dễ khiến người nghe muốn nhảy",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 15",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 15,
+        "line": 46,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-016",
+    "code": "Brainrot",
+    "vi": "Nội dung mạng vô bổ gây cảm giác đầu óc trì trệ",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 16",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 16,
+        "line": 49,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-017",
+    "code": "Breadcrumb",
+    "vi": "Thể hiện tình cảm nhỏ giọt để giữ chân người khác mà không cam kết",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 17",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 17,
+        "line": 52,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-018",
+    "code": "Bruh",
+    "vi": "Lời cảm thán bất lực hoặc ngán ngẩm",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 18",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 18,
+        "line": 55,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-019",
+    "code": "Buff",
+    "vi": "Tăng sức mạnh trong trò chơi",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 19",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 19,
+        "line": 58,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-021",
+    "code": "Burnout",
+    "vi": "Kiệt sức vì căng thẳng kéo dài",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 21",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 21,
+        "line": 64,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ]
+  },
+  {
+    "id": "genz19-022",
+    "code": "Cảm lạnh",
+    "vi": "Cách nói bóng về cảm giác rùng mình hoặc sốc",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 22",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 22,
+        "line": 67,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-023",
+    "code": "Cắm sừng",
+    "vi": "Phản bội người yêu bằng việc ngoại tình",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 23",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 23,
+        "line": 70,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-024",
+    "code": "Cancel",
+    "vi": "Tẩy chay một người vì bê bối",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 24",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 24,
+        "line": 73,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-025",
+    "code": "Cap",
+    "vi": "Nói dối, nói khoác",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "có thể chê bai hoặc nhạy cảm",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 25",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 25,
+        "line": 76,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-026",
+    "code": "Carry",
+    "vi": "Dùng kỹ năng vượt trội để dẫn đội đến chiến thắng",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 26",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 26,
+        "line": 79,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-027",
+    "code": "Chán",
+    "vi": "Bày tỏ thất vọng hoặc ngán ngẩm",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 27",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 27,
+        "line": 82,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ]
+  },
+  {
+    "id": "genz19-028",
+    "code": "Chảnh",
+    "vi": "Tỏ ra kiêu kỳ, khó gần",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 28",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 28,
+        "line": 85,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ]
+  },
+  {
+    "id": "genz19-029",
+    "code": "Chanh sả",
+    "vi": "Cách nói vui của sang chảnh",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 29",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 29,
+        "line": 88,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-030",
+    "code": "Chất lừ",
+    "vi": "Rất phong cách, cá tính",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 30",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 30,
+        "line": 91,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-031",
+    "code": "Chạy deadline",
+    "vi": "Gấp rút hoàn thành việc gần hạn chót",
+    "en": "",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 31",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 31,
+        "line": 94,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-032",
+    "code": "Chiến tranh lạnh",
+    "vi": "Hai người phớt lờ nhau sau mâu thuẫn",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 32",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 32,
+        "line": 97,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-033",
+    "code": "Chời ơi",
+    "vi": "Cách phát âm vui của trời ơi",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 33",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 33,
+        "line": 100,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-034",
+    "code": "Chữa lành",
+    "vi": "Hàn gắn tổn thương tinh thần, tìm lại sự bình yên",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 34",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 34,
+        "line": 103,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ]
+  },
+  {
+    "id": "genz19-035",
+    "code": "Clingy",
+    "vi": "Bám víu và thường xuyên cần được quan tâm trong tình cảm",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 35",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 35,
+        "line": 106,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-036",
+    "code": "Clutch",
+    "vi": "Lật ngược tình thế ở khoảnh khắc quyết định",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 36",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 36,
+        "line": 109,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-037",
+    "code": "Combo",
+    "vi": "Chuỗi kỹ năng kết hợp liên tiếp trong game",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 37",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 37,
+        "line": 112,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-038",
+    "code": "Cringe",
+    "vi": "Cảm thấy ngượng hoặc xấu hổ thay người khác",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "có thể chê bai hoặc nhạy cảm",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 38",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 38,
+        "line": 115,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-039",
+    "code": "Crush",
+    "vi": "Người mình thầm thích",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 39",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 39,
+        "line": 118,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-040",
+    "code": "Cuffing season",
+    "vi": "Thời điểm cuối năm có xu hướng muốn tìm người yêu",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 40",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 40,
+        "line": 121,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-041",
+    "code": "Cúp học",
+    "vi": "Bỏ tiết hoặc nghỉ học không phép",
+    "en": "",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "general_term",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 41",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 41,
+        "line": 124,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ]
+  },
+  {
+    "id": "genz19-042",
+    "code": "CV",
+    "vi": "Hồ sơ tóm tắt học tập và kinh nghiệm để xin việc",
+    "en": "Curriculum Vitae",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 42",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 42,
+        "line": 127,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-043",
+    "code": "Deadline",
+    "vi": "Hạn chót hoàn thành công việc",
+    "en": "",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "general_term",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 43",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 43,
+        "line": 130,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ]
+  },
+  {
+    "id": "genz19-044",
+    "code": "Delulu",
+    "vi": "Ảo tưởng, mơ mộng viển vông; thường dùng đùa",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 44",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 44,
+        "line": 133,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-045",
+    "code": "Đỉnh của chóp",
+    "vi": "Lời khen mức độ rất xuất sắc",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 45",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 45,
+        "line": 136,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-046",
+    "code": "Đỉnh nóc kịch trần",
+    "vi": "Lời khen đạt mức cao nhất",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 46",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 46,
+        "line": 139,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-047",
+    "code": "Đổ",
+    "vi": "Bắt đầu rung động hoặc thích ai đó",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 47",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 47,
+        "line": 142,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-048",
+    "code": "Đồ án",
+    "vi": "Dự án học tập lớn của một môn",
+    "en": "",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "general_term",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 48",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 48,
+        "line": 145,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ]
+  },
+  {
+    "id": "genz19-049",
+    "code": "Dỗi",
+    "vi": "Giận hờn nhẹ, mong được quan tâm",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 49",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 49,
+        "line": 148,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ]
+  },
+  {
+    "id": "genz19-050",
+    "code": "Down bad",
+    "vi": "Quá si mê người mình thích",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 50",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 50,
+        "line": 151,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-051",
+    "code": "Drama",
+    "vi": "Chuyện ồn ào, rắc rối giữa nhiều người",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 51",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 51,
+        "line": 154,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-052",
+    "code": "Drama queen",
+    "vi": "Người hay làm quá một chuyện",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "có thể chê bai hoặc nhạy cảm",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 52",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 52,
+        "line": 157,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-053",
+    "code": "DTR",
+    "vi": "Trao đổi để xác định rõ mối quan hệ",
+    "en": "Define the relationship",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 53",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 53,
+        "line": 160,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-054",
+    "code": "Đu trend",
+    "vi": "Làm theo xu hướng đang phổ biến",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 54",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 54,
+        "line": 163,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-055",
+    "code": "Êm",
+    "vi": "Ổn thỏa, suôn sẻ",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 55",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 55,
+        "line": 166,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-056",
+    "code": "Fail",
+    "vi": "Thất bại hoặc làm hỏng việc",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 56",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 56,
+        "line": 169,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ]
+  },
+  {
+    "id": "genz19-057",
+    "code": "Fanum tax",
+    "vi": "Meme gọi đùa việc lấy một phần đồ ăn của bạn là thuế",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 57",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 57,
+        "line": 172,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-058",
+    "code": "Farm",
+    "vi": "Tích lũy tài nguyên hoặc kinh nghiệm trong game",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 58",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 58,
+        "line": 175,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-059",
+    "code": "Feed",
+    "vi": "Liên tục bị hạ khiến đối thủ có lợi thế",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 59",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 59,
+        "line": 178,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-060",
+    "code": "Fire",
+    "vi": "Lời khen rất hay, rất ấn tượng hoặc hấp dẫn",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 60",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 60,
+        "line": 181,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-062",
+    "code": "Flop",
+    "vi": "Không thành công như mong đợi",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 62",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 62,
+        "line": 187,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-064",
+    "code": "Friendzone",
+    "vi": "Chỉ được người mình thích xem là bạn",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 64",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 64,
+        "line": 193,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-065",
+    "code": "Gánh team",
+    "vi": "Một người đóng góp chủ yếu để đội thắng",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 65",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 65,
+        "line": 196,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-066",
+    "code": "Gank",
+    "vi": "Phục kích đối thủ trong game",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 66",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 66,
+        "line": 199,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-069",
+    "code": "Ghê vậy",
+    "vi": "Cảm thán ngạc nhiên, có thể pha e ngại",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 69",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 69,
+        "line": 208,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ]
+  },
+  {
+    "id": "genz19-070",
+    "code": "Ghost",
+    "vi": "Đột ngột cắt liên lạc không giải thích",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 70",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 70,
+        "line": 211,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-071",
+    "code": "Giả trân",
+    "vi": "Giả tạo một cách lộ liễu",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "có thể chê bai hoặc nhạy cảm",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 71",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 71,
+        "line": 214,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-072",
+    "code": "Giao diện",
+    "vi": "Cách nói vui về diện mạo của người khác",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 72",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 72,
+        "line": 217,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-073",
+    "code": "Girl dinner",
+    "vi": "Bữa tối đơn giản gồm vài món ngẫu hứng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 73",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 73,
+        "line": 220,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-074",
+    "code": "Glow up",
+    "vi": "Thay đổi rõ rệt theo hướng đẹp và tự tin hơn",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 74",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 74,
+        "line": 223,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-075",
+    "code": "GPA",
+    "vi": "Điểm trung bình tích lũy",
+    "en": "Grade Point Average",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 75",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 75,
+        "line": 226,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-076",
+    "code": "Green flag",
+    "vi": "Dấu hiệu tích cực của một người hoặc mối quan hệ",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 76",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 76,
+        "line": 229,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-077",
+    "code": "Gyatt",
+    "vi": "Thán từ trầm trồ về ngoại hình",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "có thể chê bai hoặc nhạy cảm",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 77",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 77,
+        "line": 232,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-078",
+    "code": "Hard launch",
+    "vi": "Công khai rõ ràng người yêu trên mạng",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 78",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 78,
+        "line": 235,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-079",
+    "code": "Hệ điều hành",
+    "vi": "Cách ví von tính cách hoặc cách hành xử của một người",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 79",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 79,
+        "line": 238,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-080",
+    "code": "Headshot",
+    "vi": "Pha bắn trúng đầu trong trò chơi",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 80",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 80,
+        "line": 241,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-081",
+    "code": "Hết nước chấm",
+    "vi": "Rất tuyệt, không còn gì để chê",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 81",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 81,
+        "line": 244,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-082",
+    "code": "Hết ý",
+    "vi": "Khen hoàn hảo",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 82",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 82,
+        "line": 247,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-083",
+    "code": "Highkey",
+    "vi": "Công khai, rõ ràng, không giấu giếm",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 83",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 83,
+        "line": 250,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-084",
+    "code": "Hmm",
+    "vi": "Thán từ thể hiện suy nghĩ hoặc hoài nghi",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 84",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 84,
+        "line": 253,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ]
+  },
+  {
+    "id": "genz19-085",
+    "code": "Học tủ",
+    "vi": "Chỉ học phần dự đoán sẽ có trong đề",
+    "en": "",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "general_term",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 85",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 85,
+        "line": 256,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ]
+  },
+  {
+    "id": "genz19-086",
+    "code": "Học vẹt",
+    "vi": "Học thuộc mà không hiểu bản chất",
+    "en": "",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "general_term",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 86",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 86,
+        "line": 259,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ]
+  },
+  {
+    "id": "genz19-087",
+    "code": "Hồi hộp",
+    "vi": "Bồn chồn trước sự kiện quan trọng",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 87",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 87,
+        "line": 262,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ]
+  },
+  {
+    "id": "genz19-088",
+    "code": "Hướng ngoại",
+    "vi": "Có xu hướng thích giao tiếp và hoạt động xã hội",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 88",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 88,
+        "line": 265,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ]
+  },
+  {
+    "id": "genz19-089",
+    "code": "Hướng nội",
+    "vi": "Có xu hướng ưa yên tĩnh hoặc thời gian riêng",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 89",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 89,
+        "line": 268,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ]
+  },
+  {
+    "id": "genz19-090",
+    "code": "Hướng nội part-time",
+    "vi": "Tự trào về việc lúc hướng nội, lúc hướng ngoại",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 90",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 90,
+        "line": 271,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-091",
+    "code": "Hụt hẫng",
+    "vi": "Cảm giác thất vọng khi kỳ vọng không thành",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 91",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 91,
+        "line": 274,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ]
+  },
+  {
+    "id": "genz19-092",
+    "code": "Ick",
+    "vi": "Đột nhiên mất hứng với người từng thích",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 92",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 92,
+        "line": 277,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-093",
+    "code": "Inner peace",
+    "vi": "Sự bình yên trong tâm hồn",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 93",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 93,
+        "line": 280,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ]
+  },
+  {
+    "id": "genz19-094",
+    "code": "Intern",
+    "vi": "Thực tập sinh",
+    "en": "",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "general_term",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 94",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 94,
+        "line": 283,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ]
+  },
+  {
+    "id": "genz19-095",
+    "code": "It’s giving",
+    "vi": "Cách nhận xét điều gì đó toát lên một vẻ nhất định",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 95",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 95,
+        "line": 286,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-096",
+    "code": "Iykyk",
+    "vi": "Ai biết thì biết; chỉ người trong cuộc hiểu",
+    "en": "If You Know, You Know",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 96",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 96,
+        "line": 289,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-098",
+    "code": "Keo lì",
+    "vi": "Đẹp, cuốn hút hoặc sắc sảo",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 98",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 98,
+        "line": 295,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-100",
+    "code": "Lag",
+    "vi": "Độ trễ, giật khi chơi game do mạng hoặc thiết bị",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 100",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 100,
+        "line": 301,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-101",
+    "code": "Làm lành",
+    "vi": "Hòa giải sau mâu thuẫn",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 101",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 101,
+        "line": 304,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ]
+  },
+  {
+    "id": "genz19-102",
+    "code": "Làm màu",
+    "vi": "Tỏ vẻ nhằm gây chú ý",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 102",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 102,
+        "line": 307,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-103",
+    "code": "Lit",
+    "vi": "Rất sôi động, vui hoặc hay",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 103",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 103,
+        "line": 310,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-104",
+    "code": "Looksmaxxing",
+    "vi": "Trào lưu tìm cách tối ưu ngoại hình",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "có thể chê bai hoặc nhạy cảm",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 104",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 104,
+        "line": 313,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-105",
+    "code": "Love bombing",
+    "vi": "Thể hiện tình cảm dồn dập để chiếm lòng tin",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 105",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 105,
+        "line": 316,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-106",
+    "code": "Lowkey",
+    "vi": "Kín đáo, không phô trương",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 106",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 106,
+        "line": 319,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-107",
+    "code": "Lụy",
+    "vi": "Quá phụ thuộc cảm xúc vào người mình thích",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 107",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 107,
+        "line": 322,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-110",
+    "code": "Main character",
+    "vi": "Nhân vật chính; ví mình là trung tâm câu chuyện",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 110",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 110,
+        "line": 331,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-111",
+    "code": "Mặn",
+    "vi": "Hài hước, duyên dáng khi nói chuyện",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 111",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 111,
+        "line": 334,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-112",
+    "code": "Meta",
+    "vi": "Chiến thuật hoặc lựa chọn được xem là tối ưu hiện tại",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 112",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 112,
+        "line": 337,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-113",
+    "code": "Mewing",
+    "vi": "Trào lưu đặt lưỡi theo một tư thế với kỳ vọng thay đổi đường hàm; không khẳng định hiệu quả",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 113",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 113,
+        "line": 340,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-115",
+    "code": "Multitask",
+    "vi": "Làm nhiều việc cùng lúc",
+    "en": "",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "general_term",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 115",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 115,
+        "line": 346,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ]
+  },
+  {
+    "id": "genz19-116",
+    "code": "MVP",
+    "vi": "Người chơi nổi bật nhất trận",
+    "en": "Most Valuable Player",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 116",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 116,
+        "line": 349,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-117",
+    "code": "Nerf",
+    "vi": "Giảm sức mạnh của nhân vật hoặc vật phẩm trong game",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 117",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 117,
+        "line": 352,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-118",
+    "code": "Netizen",
+    "vi": "Cư dân mạng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 118",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 118,
+        "line": 355,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-119",
+    "code": "Ngầu",
+    "vi": "Có phong cách, khí chất",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 119",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 119,
+        "line": 358,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-120",
+    "code": "Nghe nè",
+    "vi": "Cụm mở đầu nhằm thu hút sự chú ý",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 120",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 120,
+        "line": 361,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ]
+  },
+  {
+    "id": "genz19-122",
+    "code": "Ngon",
+    "vi": "Đáng giá, hấp dẫn; không chỉ nói về thức ăn",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 122",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 122,
+        "line": 367,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-123",
+    "code": "Ngon lành cành đào",
+    "vi": "Rất tốt, ổn thỏa",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 123",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 123,
+        "line": 370,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-124",
+    "code": "Nhạt",
+    "vi": "Thiếu thú vị hoặc duyên dáng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 124",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 124,
+        "line": 373,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-125",
+    "code": "Nhảy việc",
+    "vi": "Chuyển sang làm ở công ty khác",
+    "en": "",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "general_term",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 125",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 125,
+        "line": 376,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ]
+  },
+  {
+    "id": "genz19-126",
+    "code": "No cap",
+    "vi": "Nói thật, không nói dối",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 126",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 126,
+        "line": 379,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-127",
+    "code": "Nợ môn",
+    "vi": "Chưa qua môn, cần học hoặc thi lại",
+    "en": "",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "general_term",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 127",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 127,
+        "line": 382,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ]
+  },
+  {
+    "id": "genz19-128",
+    "code": "Noob",
+    "vi": "Người mới hoặc người chơi kỹ năng còn thấp",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 128",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 128,
+        "line": 385,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-129",
+    "code": "NPC",
+    "vi": "Cách chê người bị xem là hành xử máy móc, thiếu chính kiến",
+    "en": "Non-Player Character",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "có thể chê bai hoặc nhạy cảm",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 129",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 129,
+        "line": 388,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-130",
+    "code": "Numb",
+    "vi": "Cảm giác tê liệt về cảm xúc sau căng thẳng",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 130",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 130,
+        "line": 391,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ]
+  },
+  {
+    "id": "genz19-131",
+    "code": "Ố dề",
+    "vi": "Cảm thán trước sự lố bịch hoặc quá mức",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 131",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 131,
+        "line": 394,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-132",
+    "code": "Ohio",
+    "vi": "Meme chỉ điều kỳ lạ, bất thường",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 132",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 132,
+        "line": 397,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-133",
+    "code": "Okela",
+    "vi": "Đồng ý, thấy ổn",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 133",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 133,
+        "line": 400,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-134",
+    "code": "On point",
+    "vi": "Chuẩn xác, đúng trọng tâm",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 134",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 134,
+        "line": 403,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-135",
+    "code": "OP",
+    "vi": "Quá mạnh hoặc mất cân bằng trong game",
+    "en": "Overpowered",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 135",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 135,
+        "line": 406,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-136",
+    "code": "OT",
+    "vi": "Làm thêm ngoài giờ làm việc chính thức",
+    "en": "Overtime",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "abbreviation",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 136",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 136,
+        "line": 409,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-137",
+    "code": "Overthinking",
+    "vi": "Suy nghĩ quá mức đến mệt mỏi",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 137",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 137,
+        "line": 412,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ]
+  },
+  {
+    "id": "genz19-138",
+    "code": "People pleaser",
+    "vi": "Người luôn cố làm hài lòng mọi người",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 138",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 138,
+        "line": 415,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ]
+  },
+  {
+    "id": "genz19-139",
+    "code": "Phèn",
+    "vi": "Lời chê thiếu tinh tế hoặc kém sang",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "có thể chê bai hoặc nhạy cảm",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 139",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 139,
+        "line": 418,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-140",
+    "code": "Phốt",
+    "vi": "Bê bối bị công khai",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 140",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 140,
+        "line": 421,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-141",
+    "code": "Procrastinate",
+    "vi": "Trì hoãn công việc",
+    "en": "",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "general_term",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 141",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 141,
+        "line": 424,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ]
+  },
+  {
+    "id": "genz19-142",
+    "code": "Qua môn",
+    "vi": "Đạt yêu cầu để vượt qua môn học",
+    "en": "",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "general_term",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 142",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 142,
+        "line": 427,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ]
+  },
+  {
+    "id": "genz19-143",
+    "code": "Quê",
+    "vi": "Cảm thấy xấu hổ hoặc bị chê lỗi thời",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "có thể chê bai hoặc nhạy cảm",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 143",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 143,
+        "line": 430,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-144",
+    "code": "Ra dẻ",
+    "vi": "Ra vẻ, làm màu",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 144",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 144,
+        "line": 433,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-145",
+    "code": "Ra gì và này nọ",
+    "vi": "Lời khen chất lượng hoặc đẳng cấp",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 145",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 145,
+        "line": 436,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-146",
+    "code": "Rage quit",
+    "vi": "Thoát game giữa chừng vì tức giận",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 146",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 146,
+        "line": 439,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-147",
+    "code": "Rank",
+    "vi": "Thứ hạng trong game",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 147",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 147,
+        "line": 442,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-148",
+    "code": "Ratio",
+    "vi": "Bài trả lời nhận nhiều tương tác hơn bài gốc",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 148",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 148,
+        "line": 445,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-149",
+    "code": "Rebound",
+    "vi": "Mối quan hệ mới ngay sau chia tay, thường để quên người cũ",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 149",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 149,
+        "line": 448,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-150",
+    "code": "Red flag",
+    "vi": "Dấu hiệu cảnh báo trong một người hoặc mối quan hệ",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 150",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 150,
+        "line": 451,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-151",
+    "code": "Red flag di động",
+    "vi": "Cách gọi người bị xem là có nhiều dấu hiệu cảnh báo",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "có thể chê bai hoặc nhạy cảm",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 151",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 151,
+        "line": 454,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-152",
+    "code": "Reels",
+    "vi": "Video ngắn dạng cuộn trên Instagram và Facebook",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 152",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 152,
+        "line": 457,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-153",
+    "code": "Rekt",
+    "vi": "Bị đánh bại thảm hại",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 153",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 153,
+        "line": 460,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-154",
+    "code": "Remote work",
+    "vi": "Làm việc từ xa",
+    "en": "",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "general_term",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 154",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 154,
+        "line": 463,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ]
+  },
+  {
+    "id": "genz19-155",
+    "code": "Rent free",
+    "vi": "Một điều cứ xuất hiện trong suy nghĩ của ai đó",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 155",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 155,
+        "line": 466,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-156",
+    "code": "Respawn",
+    "vi": "Hồi sinh sau khi bị hạ trong game",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 156",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 156,
+        "line": 469,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-157",
+    "code": "Rizz",
+    "vi": "Sức hút và khả năng tán tỉnh",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 157",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 157,
+        "line": 472,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-158",
+    "code": "Rồi xong",
+    "vi": "Cảm thán buông xuôi khi việc không như ý",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 158",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 158,
+        "line": 475,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-159",
+    "code": "Roman Empire",
+    "vi": "Meme về điều một người thường xuyên nghĩ tới",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 159",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 159,
+        "line": 478,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-160",
+    "code": "Salty",
+    "vi": "Cay cú hoặc bực bội",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 160",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 160,
+        "line": 481,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-161",
+    "code": "Sang chảnh",
+    "vi": "Sang trọng, có vẻ kiêu kỳ",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 161",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 161,
+        "line": 484,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ]
+  },
+  {
+    "id": "genz19-162",
+    "code": "Say nắng",
+    "vi": "Rung động bất chợt với ai đó",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 162",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 162,
+        "line": 487,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-163",
+    "code": "Self-care",
+    "vi": "Chủ động chăm sóc thể chất và tinh thần",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 163",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 163,
+        "line": 490,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ]
+  },
+  {
+    "id": "genz19-164",
+    "code": "Served",
+    "vi": "Lời khen màn thể hiện hoặc ngoại hình xuất sắc",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 164",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 164,
+        "line": 493,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-165",
+    "code": "Ship",
+    "vi": "Ủng hộ hai người thành một cặp",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 165",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 165,
+        "line": 496,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-166",
+    "code": "Sigma",
+    "vi": "Hình tượng meme về người độc lập và tự tin",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 166",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 166,
+        "line": 499,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-167",
+    "code": "Silent treatment",
+    "vi": "Cố tình phớt lờ bằng im lặng như cách trừng phạt",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 167",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 167,
+        "line": 502,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ]
+  },
+  {
+    "id": "genz19-168",
+    "code": "Simp",
+    "vi": "Cách gọi người bị xem là chiều chuộng quá mức vì thích ai đó",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang",
+    "status": "review",
+    "register": "có thể chê bai hoặc nhạy cảm",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 168",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 168,
+        "line": 505,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-169",
+    "code": "Situationship",
+    "vi": "Quan hệ tình cảm chưa xác định rõ danh phận",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 169",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 169,
+        "line": 508,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-170",
+    "code": "Skibidi",
+    "vi": "Từ meme liên quan loạt video Skibidi Toilet, không có nghĩa cố định trong nguồn",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 170",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 170,
+        "line": 511,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-172",
+    "code": "Smurf",
+    "vi": "Tài khoản phụ của người chơi giỏi dùng ở cấp độ thấp hơn",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 172",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 172,
+        "line": 517,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-173",
+    "code": "Snatched",
+    "vi": "Lời khen ngoại hình sắc nét, đẹp",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 173",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 173,
+        "line": 520,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-174",
+    "code": "Sở khanh",
+    "vi": "Cách gọi người lừa dối trong tình cảm",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "có thể chê bai hoặc nhạy cảm",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 174",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 174,
+        "line": 523,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-175",
+    "code": "Soft launch",
+    "vi": "Hé lộ người yêu một cách kín đáo trên mạng",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 175",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 175,
+        "line": 526,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-176",
+    "code": "Sống ảo",
+    "vi": "Xây dựng hình ảnh trên mạng khác với đời thực",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 176",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 176,
+        "line": 529,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-177",
+    "code": "Spill the tea",
+    "vi": "Kể chuyện thị phi hoặc tin đồn",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 177",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 177,
+        "line": 532,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-178",
+    "code": "Stan",
+    "vi": "Người hâm mộ nhiệt thành",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 178",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 178,
+        "line": 535,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-179",
+    "code": "Story",
+    "vi": "Bài đăng ngắn thường biến mất sau 24 giờ",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 179",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 179,
+        "line": 538,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-180",
+    "code": "Sus",
+    "vi": "Đáng ngờ",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "informal_variant",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 180",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 180,
+        "line": 541,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-181",
+    "code": "Suy",
+    "vi": "Tâm trạng buồn hoặc suy sụp",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 181",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 181,
+        "line": 544,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-182",
+    "code": "Talking stage",
+    "vi": "Giai đoạn tìm hiểu trước khi yêu chính thức",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 182",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 182,
+        "line": 547,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-184",
+    "code": "Tea",
+    "vi": "Chuyện thị phi hoặc tin đồn",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 184",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 184,
+        "line": 553,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-185",
+    "code": "Thật luôn",
+    "vi": "Cảm thán ngạc nhiên, khó tin",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 185",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 185,
+        "line": 556,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ]
+  },
+  {
+    "id": "genz19-186",
+    "code": "Thesis",
+    "vi": "Luận văn tốt nghiệp",
+    "en": "",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "general_term",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 186",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 186,
+        "line": 559,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ]
+  },
+  {
+    "id": "genz19-187",
+    "code": "Thi lại",
+    "vi": "Thi thêm lần nữa vì lần trước chưa đạt",
+    "en": "",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "general_term",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 187",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 187,
+        "line": 562,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ]
+  },
+  {
+    "id": "genz19-188",
+    "code": "Thính",
+    "vi": "Lời nói hoặc hành động nhằm thu hút tình cảm",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 188",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 188,
+        "line": 565,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-189",
+    "code": "Thirst trap",
+    "vi": "Ảnh gợi cảm đăng nhằm thu hút chú ý",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "nhạy cảm",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 189",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 189,
+        "line": 568,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-190",
+    "code": "Thôi xong",
+    "vi": "Cảm thán khi sự việc đã hỏng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 190",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 190,
+        "line": 571,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-191",
+    "code": "Tilt",
+    "vi": "Mất bình tĩnh dẫn đến chơi kém hơn",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 191",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 191,
+        "line": 574,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-192",
+    "code": "Tín chỉ",
+    "vi": "Đơn vị đo khối lượng học tập",
+    "en": "",
+    "single": "",
+    "category": "Học tập – công việc",
+    "kind": "general_term",
+    "status": "review",
+    "register": "học tập / công việc",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 192",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 192,
+        "line": 577,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Học tập – công việc"
+    ]
+  },
+  {
+    "id": "genz19-193",
+    "code": "Toang",
+    "vi": "Hỏng việc hoặc thất bại nặng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 193",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 193,
+        "line": 580,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-194",
+    "code": "Tối cổ",
+    "vi": "Lạc hậu, chưa theo kịp thời đại",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 194",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 194,
+        "line": 583,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-195",
+    "code": "Tới công chuyện",
+    "vi": "Cách nói báo hiệu sắp có tình huống kịch tính",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 195",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 195,
+        "line": 586,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-196",
+    "code": "Tới giờ G",
+    "vi": "Đến thời điểm quyết định",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 196",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 196,
+        "line": 589,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-197",
+    "code": "Tới luôn",
+    "vi": "Làm tới cùng, không ngại",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 197",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 197,
+        "line": 592,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-198",
+    "code": "Tổn thương",
+    "vi": "Đau buồn về tinh thần",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 198",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 198,
+        "line": 595,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ]
+  },
+  {
+    "id": "genz19-199",
+    "code": "Touch grass",
+    "vi": "Cách khuyên ai đó bớt ở trên mạng và tiếp xúc đời thực",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 199",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 199,
+        "line": 598,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-200",
+    "code": "Toxic",
+    "vi": "Người hoặc quan hệ gây ảnh hưởng tiêu cực",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 200",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 200,
+        "line": 601,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-201",
+    "code": "Tra nam",
+    "vi": "Cách gọi người đàn ông lừa dối trong tình cảm",
+    "en": "",
+    "single": "",
+    "category": "Tình yêu – quan hệ",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "có thể chê bai hoặc nhạy cảm",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 201",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 201,
+        "line": 604,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tình yêu – quan hệ"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-203",
+    "code": "Trigger",
+    "vi": "Tác nhân gợi cảm xúc tiêu cực hoặc ký ức khó chịu",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 203",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 203,
+        "line": 610,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ]
+  },
+  {
+    "id": "genz19-204",
+    "code": "Trống rỗng",
+    "vi": "Cảm giác thiếu hụt cảm xúc",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 204",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 204,
+        "line": 613,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ]
+  },
+  {
+    "id": "genz19-205",
+    "code": "Tụt mood",
+    "vi": "Đột nhiên mất hứng hoặc xuống tinh thần",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 205",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 205,
+        "line": 616,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-207",
+    "code": "Ủa",
+    "vi": "Thán từ ngạc nhiên hoặc thắc mắc",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 207",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 207,
+        "line": 622,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ]
+  },
+  {
+    "id": "genz19-208",
+    "code": "Ultimate",
+    "vi": "Chiêu cuối mạnh trong game",
+    "en": "",
+    "single": "",
+    "category": "Game – eSports",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 208",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 208,
+        "line": 625,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Game – eSports"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-209",
+    "code": "Vãi",
+    "vi": "Thán từ nhấn mạnh mức độ, có thể thô tục",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "có thể thô tục",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 209",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 209,
+        "line": 628,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-210",
+    "code": "Vibe",
+    "vi": "Không khí hoặc cảm giác mà người hay nơi nào đó tạo ra",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 210",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 210,
+        "line": 631,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-211",
+    "code": "Vibe check",
+    "vi": "Xem xét tâm trạng hoặc không khí giao tiếp",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 211",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 211,
+        "line": 634,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-212",
+    "code": "Viral",
+    "vi": "Lan truyền nhanh trên mạng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 212",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 212,
+        "line": 637,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
+  },
+  {
+    "id": "genz19-213",
+    "code": "Vỡ òa",
+    "vi": "Cảm xúc vui mừng hoặc tự hào bùng lên",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 213",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 213,
+        "line": 640,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ]
+  },
+  {
+    "id": "genz19-214",
+    "code": "Xao xuyến",
+    "vi": "Rung động nhẹ nhàng trước ai đó hoặc điều gì đẹp",
+    "en": "",
+    "single": "",
+    "category": "Cảm xúc – đời sống",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 214",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 214,
+        "line": 643,
+        "sourceTruncated": true
+      }
+    ],
+    "contexts": [
+      "Cảm xúc – đời sống"
+    ]
+  },
+  {
+    "id": "genz19-215",
+    "code": "Xịn",
+    "vi": "Chất lượng tốt, đáng giá",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "general_term",
+    "status": "review",
+    "register": "thông dụng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 215",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 215,
+        "line": 646,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ]
+  },
+  {
+    "id": "genz19-216",
+    "code": "Xịn xò",
+    "vi": "Rất xịn hoặc ấn tượng",
+    "en": "",
+    "single": "",
+    "category": "Tiếng lóng – Gen Z – mạng xã hội",
+    "kind": "slang_phrase",
+    "status": "review",
+    "register": "thân mật / ngữ cảnh mạng",
+    "source": "Danh sách 217 từ do người dùng cung cấp; mục 216",
+    "license": "independent factual gloss",
+    "evidence": [
+      {
+        "id": "genz217-paste-20261207",
+        "ordinal": 216,
+        "line": 649,
+        "sourceTruncated": false
+      }
+    ],
+    "contexts": [
+      "Tiếng lóng – Gen Z – mạng xã hội"
+    ],
+    "slang": true
   }
 ]

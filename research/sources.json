@@ -1,10 +1,10 @@
 {
-  "version": "1.9.0",
+  "version": "1.9.1",
   "sources": [
     {
       "id": "primary",
       "path": "data/dictionary.json",
-      "rows": 1826,
+      "rows": 2026,
       "kind": "abbreviation",
       "license": "original rights unverified",
       "legacy_rows": 462,
@@ -93,6 +93,17 @@
       "added": 134,
       "linked": 69,
       "candidates": 20
+    },
+    {
+      "id": "genz217-paste-20261207",
+      "filename": "Văn bản đã dán (1)(20261207-085017).txt",
+      "sha256": "f541aae3d1d17f37c9954e3599c4626d7577b8ab35d6a88192c51bcafa47f4e1",
+      "rows": 217,
+      "truncated": 24,
+      "added": 200,
+      "linked": 17,
+      "license": "not stated; concise independent glosses",
+      "review": "pending"
     }
   ]
 }

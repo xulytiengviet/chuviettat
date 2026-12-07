@@ -1,0 +1,3 @@
+# Gen Z 217 — v1.9.1
+
+Nguồn do người dùng cung cấp, 217 mục, 24 diễn giải bị cắt cuối. 200 mục mới, 17 mục liên kết với nghĩa đã có. Chỉ dùng phần nguồn còn đọc được; nghĩa diễn giải ngắn, không sao chép toàn văn. Các dạng đầy đủ tiếng Anh của mã CV, GPA, DTR, IYKYK, MVP, OP, OT... là bổ sung biên tập, chưa xác minh độc lập. Không khẳng định hiệu quả mewing. Phân loại general_term cho từ ngữ thông dụng; không tính là chữ viết tắt. Giữ đa nghĩa OP, OT, Cap, NPC. Nguồn line và ordinal trong evidence; danh mục tiếp nhận genz217-intake.json. Các mục mới status=review. Không thay đổi giao diện tối giản.

@@ -1,25 +1,24 @@
 {
-  "version": "1.9.0",
+  "version": "1.9.1",
   "target": 100000,
-  "base_rows": 1692,
-  "added_rows": 134,
-  "total_rows": 1826,
-  "distinct_code_keys": 1668,
-  "progress_percent": 1.826,
+  "base_rows": 1826,
+  "added_rows": 200,
+  "total_rows": 2026,
+  "distinct_code_keys": 1862,
+  "progress_percent": 2.026,
   "duplicate_candidates_skipped": 14,
   "by_category": {
-    "Tình yêu – giao tiếp": 7,
-    "Tin nhắn – teencode": 35,
-    "Mạng xã hội": 25,
-    "Học vị – nghề nghiệp": 20,
-    "Thuật ngữ thông dụng": 38,
-    "Tổ chức quốc tế": 9
+    "Học tập – công việc": 21,
+    "Tiếng lóng – Gen Z – mạng xã hội": 104,
+    "Tình yêu – quan hệ": 33,
+    "Game – eSports": 22,
+    "Cảm xúc – đời sống": 20
   },
   "scientific_elements": 118,
   "scientific_units": 40,
   "source_rows_g2p": 87,
   "added_status": {
-    "review": 134
+    "review": 200
   },
   "capacity_fixture": 100000,
   "capacity_fixture_publication": false,
@@ -31,27 +30,28 @@
     "reverse": true,
     "uniqueIds": true
   },
-  "limitations": "100K not achieved; source rows paraphrased, corrections editorial, independent review pending; candidate rows excluded from publication. Context ranking is deterministic lexical matching, not learned disambiguation.",
-  "distinct_pairs": 1826,
+  "limitations": "100K target not achieved; mixed dictionary contains ordinary terms, symbols, slang, abbreviations and legacy unclassified rows; raw distinct pairs are not strict abbreviation or validated GOLD counts. New meanings paraphrased from supplied source, with independently compiled English expansions where applicable; not independently validated.",
+  "distinct_pairs": 2026,
   "by_kind": {
     "legacy": 716,
-    "abbreviation": 700,
+    "abbreviation": 707,
     "platform_alias": 7,
-    "informal_variant": 83,
+    "informal_variant": 90,
     "unit_symbol": 40,
     "chemical_symbol": 118,
     "symbol": 85,
     "numeric_slang": 5,
-    "slang_phrase": 39,
-    "slang": 8,
+    "slang_phrase": 100,
+    "slang": 85,
     "phonetic_variant": 19,
-    "coded_slang": 6
+    "coded_slang": 6,
+    "general_term": 48
   },
   "pipeline": "tools/corpus100k.cjs",
   "capacity_note": "100K synthetic fixture search logic only, not browser benchmark or actual lexical coverage",
   "previous_release": {
-    "version": "1.6.0",
-    "rows": 1692
+    "version": "1.9.0",
+    "rows": 1826
   },
   "slang_expansion": {
     "source_id": "slang-paste-20261207",
@@ -113,5 +113,26 @@
       "source": true
     },
     "not_ml": true
+  },
+  "genz217": {
+    "input_rows": 217,
+    "added": 200,
+    "linked": 17,
+    "truncated": 24,
+    "by_kind": {
+      "general_term": 48,
+      "slang": 77,
+      "slang_phrase": 61,
+      "informal_variant": 7,
+      "abbreviation": 7
+    },
+    "by_category": {
+      "Học tập – công việc": 21,
+      "Tiếng lóng – Gen Z – mạng xã hội": 104,
+      "Tình yêu – quan hệ": 33,
+      "Game – eSports": 22,
+      "Cảm xúc – đời sống": 20
+    },
+    "source_id": "genz217-paste-20261207"
   }
 }

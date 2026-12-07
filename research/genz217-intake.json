@@ -1,0 +1,1521 @@
+[
+  {
+    "ordinal": 1,
+    "code": "AFK",
+    "id": "A-3",
+    "outcome": "linked",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 2,
+    "code": "All-nighter",
+    "id": "genz19-002",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 3,
+    "code": "Alo",
+    "id": "genz19-003",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 4,
+    "code": "Ate",
+    "id": "genz19-004",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 5,
+    "code": "Aura",
+    "id": "genz19-005",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 6,
+    "code": "Bá đạo",
+    "id": "genz19-006",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 7,
+    "code": "Bạch nguyệt quang",
+    "id": "genz19-007",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 8,
+    "code": "Bảo vệ đồ án",
+    "id": "genz19-008",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 9,
+    "code": "Based",
+    "id": "genz19-009",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 10,
+    "code": "Bất ổn",
+    "id": "genz19-010",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 11,
+    "code": "Bắt trend",
+    "id": "genz19-011",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 12,
+    "code": "Bay màu",
+    "id": "genz19-012",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 13,
+    "code": "Bestie",
+    "id": "genz19-013",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 14,
+    "code": "Bóc phốt",
+    "id": "genz19-014",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 15,
+    "code": "Bop",
+    "id": "genz19-015",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 16,
+    "code": "Brainrot",
+    "id": "genz19-016",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 17,
+    "code": "Breadcrumb",
+    "id": "genz19-017",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 18,
+    "code": "Bruh",
+    "id": "genz19-018",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 19,
+    "code": "Buff",
+    "id": "genz19-019",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 20,
+    "code": "Bủh",
+    "id": "slang-0009",
+    "outcome": "linked",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 21,
+    "code": "Burnout",
+    "id": "genz19-021",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 22,
+    "code": "Cảm lạnh",
+    "id": "genz19-022",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 23,
+    "code": "Cắm sừng",
+    "id": "genz19-023",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 24,
+    "code": "Cancel",
+    "id": "genz19-024",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 25,
+    "code": "Cap",
+    "id": "genz19-025",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 26,
+    "code": "Carry",
+    "id": "genz19-026",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 27,
+    "code": "Chán",
+    "id": "genz19-027",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 28,
+    "code": "Chảnh",
+    "id": "genz19-028",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 29,
+    "code": "Chanh sả",
+    "id": "genz19-029",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 30,
+    "code": "Chất lừ",
+    "id": "genz19-030",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 31,
+    "code": "Chạy deadline",
+    "id": "genz19-031",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 32,
+    "code": "Chiến tranh lạnh",
+    "id": "genz19-032",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 33,
+    "code": "Chời ơi",
+    "id": "genz19-033",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 34,
+    "code": "Chữa lành",
+    "id": "genz19-034",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 35,
+    "code": "Clingy",
+    "id": "genz19-035",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 36,
+    "code": "Clutch",
+    "id": "genz19-036",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 37,
+    "code": "Combo",
+    "id": "genz19-037",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 38,
+    "code": "Cringe",
+    "id": "genz19-038",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 39,
+    "code": "Crush",
+    "id": "genz19-039",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 40,
+    "code": "Cuffing season",
+    "id": "genz19-040",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 41,
+    "code": "Cúp học",
+    "id": "genz19-041",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 42,
+    "code": "CV",
+    "id": "genz19-042",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 43,
+    "code": "Deadline",
+    "id": "genz19-043",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 44,
+    "code": "Delulu",
+    "id": "genz19-044",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 45,
+    "code": "Đỉnh của chóp",
+    "id": "genz19-045",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 46,
+    "code": "Đỉnh nóc kịch trần",
+    "id": "genz19-046",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 47,
+    "code": "Đổ",
+    "id": "genz19-047",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 48,
+    "code": "Đồ án",
+    "id": "genz19-048",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 49,
+    "code": "Dỗi",
+    "id": "genz19-049",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 50,
+    "code": "Down bad",
+    "id": "genz19-050",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 51,
+    "code": "Drama",
+    "id": "genz19-051",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 52,
+    "code": "Drama queen",
+    "id": "genz19-052",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 53,
+    "code": "DTR",
+    "id": "genz19-053",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 54,
+    "code": "Đu trend",
+    "id": "genz19-054",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 55,
+    "code": "Êm",
+    "id": "genz19-055",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 56,
+    "code": "Fail",
+    "id": "genz19-056",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 57,
+    "code": "Fanum tax",
+    "id": "genz19-057",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 58,
+    "code": "Farm",
+    "id": "genz19-058",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 59,
+    "code": "Feed",
+    "id": "genz19-059",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 60,
+    "code": "Fire",
+    "id": "genz19-060",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 61,
+    "code": "Flex",
+    "id": "slang-0029",
+    "outcome": "linked",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 62,
+    "code": "Flop",
+    "id": "genz19-062",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 63,
+    "code": "Fomo",
+    "id": "c100k-00477",
+    "outcome": "linked",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 64,
+    "code": "Friendzone",
+    "id": "genz19-064",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 65,
+    "code": "Gánh team",
+    "id": "genz19-065",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 66,
+    "code": "Gank",
+    "id": "genz19-066",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 67,
+    "code": "Gét gô",
+    "id": "slang-0030",
+    "outcome": "linked",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 68,
+    "code": "GG",
+    "id": "G-24",
+    "outcome": "linked",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 69,
+    "code": "Ghê vậy",
+    "id": "genz19-069",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 70,
+    "code": "Ghost",
+    "id": "genz19-070",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 71,
+    "code": "Giả trân",
+    "id": "genz19-071",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 72,
+    "code": "Giao diện",
+    "id": "genz19-072",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 73,
+    "code": "Girl dinner",
+    "id": "genz19-073",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 74,
+    "code": "Glow up",
+    "id": "genz19-074",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 75,
+    "code": "GPA",
+    "id": "genz19-075",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 76,
+    "code": "Green flag",
+    "id": "genz19-076",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 77,
+    "code": "Gyatt",
+    "id": "genz19-077",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 78,
+    "code": "Hard launch",
+    "id": "genz19-078",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 79,
+    "code": "Hệ điều hành",
+    "id": "genz19-079",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 80,
+    "code": "Headshot",
+    "id": "genz19-080",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 81,
+    "code": "Hết nước chấm",
+    "id": "genz19-081",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 82,
+    "code": "Hết ý",
+    "id": "genz19-082",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 83,
+    "code": "Highkey",
+    "id": "genz19-083",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 84,
+    "code": "Hmm",
+    "id": "genz19-084",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 85,
+    "code": "Học tủ",
+    "id": "genz19-085",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 86,
+    "code": "Học vẹt",
+    "id": "genz19-086",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 87,
+    "code": "Hồi hộp",
+    "id": "genz19-087",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 88,
+    "code": "Hướng ngoại",
+    "id": "genz19-088",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 89,
+    "code": "Hướng nội",
+    "id": "genz19-089",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 90,
+    "code": "Hướng nội part-time",
+    "id": "genz19-090",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 91,
+    "code": "Hụt hẫng",
+    "id": "genz19-091",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 92,
+    "code": "Ick",
+    "id": "genz19-092",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 93,
+    "code": "Inner peace",
+    "id": "genz19-093",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 94,
+    "code": "Intern",
+    "id": "genz19-094",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 95,
+    "code": "It’s giving",
+    "id": "genz19-095",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 96,
+    "code": "Iykyk",
+    "id": "genz19-096",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 97,
+    "code": "Jomo",
+    "id": "c100k-00478",
+    "outcome": "linked",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 98,
+    "code": "Keo lì",
+    "id": "genz19-098",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 99,
+    "code": "Kiwi kiwi",
+    "id": "slang-0038",
+    "outcome": "linked",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 100,
+    "code": "Lag",
+    "id": "genz19-100",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 101,
+    "code": "Làm lành",
+    "id": "genz19-101",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 102,
+    "code": "Làm màu",
+    "id": "genz19-102",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 103,
+    "code": "Lit",
+    "id": "genz19-103",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 104,
+    "code": "Looksmaxxing",
+    "id": "genz19-104",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 105,
+    "code": "Love bombing",
+    "id": "genz19-105",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 106,
+    "code": "Lowkey",
+    "id": "genz19-106",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 107,
+    "code": "Lụy",
+    "id": "genz19-107",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 108,
+    "code": "Mãi keo",
+    "id": "slang-0054",
+    "outcome": "linked",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 109,
+    "code": "Mãi mận",
+    "id": "slang-0053",
+    "outcome": "linked",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 110,
+    "code": "Main character",
+    "id": "genz19-110",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 111,
+    "code": "Mặn",
+    "id": "genz19-111",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 112,
+    "code": "Meta",
+    "id": "genz19-112",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 113,
+    "code": "Mewing",
+    "id": "genz19-113",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 114,
+    "code": "Mlem mlem",
+    "id": "slang-0055",
+    "outcome": "linked",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 115,
+    "code": "Multitask",
+    "id": "genz19-115",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 116,
+    "code": "MVP",
+    "id": "genz19-116",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 117,
+    "code": "Nerf",
+    "id": "genz19-117",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 118,
+    "code": "Netizen",
+    "id": "genz19-118",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 119,
+    "code": "Ngầu",
+    "id": "genz19-119",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 120,
+    "code": "Nghe nè",
+    "id": "genz19-120",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 121,
+    "code": "Ngl",
+    "id": "c100k-00489",
+    "outcome": "linked",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 122,
+    "code": "Ngon",
+    "id": "genz19-122",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 123,
+    "code": "Ngon lành cành đào",
+    "id": "genz19-123",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 124,
+    "code": "Nhạt",
+    "id": "genz19-124",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 125,
+    "code": "Nhảy việc",
+    "id": "genz19-125",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 126,
+    "code": "No cap",
+    "id": "genz19-126",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 127,
+    "code": "Nợ môn",
+    "id": "genz19-127",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 128,
+    "code": "Noob",
+    "id": "genz19-128",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 129,
+    "code": "NPC",
+    "id": "genz19-129",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 130,
+    "code": "Numb",
+    "id": "genz19-130",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 131,
+    "code": "Ố dề",
+    "id": "genz19-131",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 132,
+    "code": "Ohio",
+    "id": "genz19-132",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 133,
+    "code": "Okela",
+    "id": "genz19-133",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 134,
+    "code": "On point",
+    "id": "genz19-134",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 135,
+    "code": "OP",
+    "id": "genz19-135",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 136,
+    "code": "OT",
+    "id": "genz19-136",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 137,
+    "code": "Overthinking",
+    "id": "genz19-137",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 138,
+    "code": "People pleaser",
+    "id": "genz19-138",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 139,
+    "code": "Phèn",
+    "id": "genz19-139",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 140,
+    "code": "Phốt",
+    "id": "genz19-140",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 141,
+    "code": "Procrastinate",
+    "id": "genz19-141",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 142,
+    "code": "Qua môn",
+    "id": "genz19-142",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 143,
+    "code": "Quê",
+    "id": "genz19-143",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 144,
+    "code": "Ra dẻ",
+    "id": "genz19-144",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 145,
+    "code": "Ra gì và này nọ",
+    "id": "genz19-145",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 146,
+    "code": "Rage quit",
+    "id": "genz19-146",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 147,
+    "code": "Rank",
+    "id": "genz19-147",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 148,
+    "code": "Ratio",
+    "id": "genz19-148",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 149,
+    "code": "Rebound",
+    "id": "genz19-149",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 150,
+    "code": "Red flag",
+    "id": "genz19-150",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 151,
+    "code": "Red flag di động",
+    "id": "genz19-151",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 152,
+    "code": "Reels",
+    "id": "genz19-152",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 153,
+    "code": "Rekt",
+    "id": "genz19-153",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 154,
+    "code": "Remote work",
+    "id": "genz19-154",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 155,
+    "code": "Rent free",
+    "id": "genz19-155",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 156,
+    "code": "Respawn",
+    "id": "genz19-156",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 157,
+    "code": "Rizz",
+    "id": "genz19-157",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 158,
+    "code": "Rồi xong",
+    "id": "genz19-158",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 159,
+    "code": "Roman Empire",
+    "id": "genz19-159",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 160,
+    "code": "Salty",
+    "id": "genz19-160",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 161,
+    "code": "Sang chảnh",
+    "id": "genz19-161",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 162,
+    "code": "Say nắng",
+    "id": "genz19-162",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 163,
+    "code": "Self-care",
+    "id": "genz19-163",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 164,
+    "code": "Served",
+    "id": "genz19-164",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 165,
+    "code": "Ship",
+    "id": "genz19-165",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 166,
+    "code": "Sigma",
+    "id": "genz19-166",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 167,
+    "code": "Silent treatment",
+    "id": "genz19-167",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 168,
+    "code": "Simp",
+    "id": "genz19-168",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 169,
+    "code": "Situationship",
+    "id": "genz19-169",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 170,
+    "code": "Skibidi",
+    "id": "genz19-170",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 171,
+    "code": "Slay",
+    "id": "slang-0067",
+    "outcome": "linked",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 172,
+    "code": "Smurf",
+    "id": "genz19-172",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 173,
+    "code": "Snatched",
+    "id": "genz19-173",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 174,
+    "code": "Sở khanh",
+    "id": "genz19-174",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 175,
+    "code": "Soft launch",
+    "id": "genz19-175",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 176,
+    "code": "Sống ảo",
+    "id": "genz19-176",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 177,
+    "code": "Spill the tea",
+    "id": "genz19-177",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 178,
+    "code": "Stan",
+    "id": "genz19-178",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 179,
+    "code": "Story",
+    "id": "genz19-179",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 180,
+    "code": "Sus",
+    "id": "genz19-180",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 181,
+    "code": "Suy",
+    "id": "genz19-181",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 182,
+    "code": "Talking stage",
+    "id": "genz19-182",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 183,
+    "code": "Tbh",
+    "id": "c100k-00490",
+    "outcome": "linked",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 184,
+    "code": "Tea",
+    "id": "genz19-184",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 185,
+    "code": "Thật luôn",
+    "id": "genz19-185",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 186,
+    "code": "Thesis",
+    "id": "genz19-186",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 187,
+    "code": "Thi lại",
+    "id": "genz19-187",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 188,
+    "code": "Thính",
+    "id": "genz19-188",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 189,
+    "code": "Thirst trap",
+    "id": "genz19-189",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 190,
+    "code": "Thôi xong",
+    "id": "genz19-190",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 191,
+    "code": "Tilt",
+    "id": "genz19-191",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 192,
+    "code": "Tín chỉ",
+    "id": "genz19-192",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 193,
+    "code": "Toang",
+    "id": "genz19-193",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 194,
+    "code": "Tối cổ",
+    "id": "genz19-194",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 195,
+    "code": "Tới công chuyện",
+    "id": "genz19-195",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 196,
+    "code": "Tới giờ G",
+    "id": "genz19-196",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 197,
+    "code": "Tới luôn",
+    "id": "genz19-197",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 198,
+    "code": "Tổn thương",
+    "id": "genz19-198",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 199,
+    "code": "Touch grass",
+    "id": "genz19-199",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 200,
+    "code": "Toxic",
+    "id": "genz19-200",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 201,
+    "code": "Tra nam",
+    "id": "genz19-201",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 202,
+    "code": "Trà xanh",
+    "id": "slang-0069",
+    "outcome": "linked",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 203,
+    "code": "Trigger",
+    "id": "genz19-203",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 204,
+    "code": "Trống rỗng",
+    "id": "genz19-204",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 205,
+    "code": "Tụt mood",
+    "id": "genz19-205",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 206,
+    "code": "U là trời",
+    "id": "slang-0073",
+    "outcome": "linked",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 207,
+    "code": "Ủa",
+    "id": "genz19-207",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 208,
+    "code": "Ultimate",
+    "id": "genz19-208",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 209,
+    "code": "Vãi",
+    "id": "genz19-209",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 210,
+    "code": "Vibe",
+    "id": "genz19-210",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 211,
+    "code": "Vibe check",
+    "id": "genz19-211",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 212,
+    "code": "Viral",
+    "id": "genz19-212",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 213,
+    "code": "Vỡ òa",
+    "id": "genz19-213",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 214,
+    "code": "Xao xuyến",
+    "id": "genz19-214",
+    "outcome": "added",
+    "sourceTruncated": true
+  },
+  {
+    "ordinal": 215,
+    "code": "Xịn",
+    "id": "genz19-215",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 216,
+    "code": "Xịn xò",
+    "id": "genz19-216",
+    "outcome": "added",
+    "sourceTruncated": false
+  },
+  {
+    "ordinal": 217,
+    "code": "Xu cà na",
+    "id": "slang-0077",
+    "outcome": "linked",
+    "sourceTruncated": false
+  }
+]
