@@ -1,0 +1,42 @@
+{
+  "version": "1.5.0",
+  "target": 100000,
+  "base_rows": 716,
+  "added_rows": 892,
+  "total_rows": 1608,
+  "distinct_code_keys": 1467,
+  "progress_percent": 1.608,
+  "duplicate_candidates_skipped": 14,
+  "by_category": {
+    "Tiếng Việt đa lĩnh vực": 87,
+    "Hành chính – pháp luật": 52,
+    "Y tế – sinh học": 71,
+    "Tài nguyên – môi trường – nông nghiệp": 73,
+    "Văn – sử – địa": 48,
+    "Toán – thống kê – số học": 53,
+    "Vật lý – hóa học": 61,
+    "Tuổi teen – Gen Z – mạng xã hội": 126,
+    "Từ khóa – marketing – công nghệ": 79,
+    "Đơn vị đo": 40,
+    "Nguyên tố hóa học": 118,
+    "Ký hiệu và số học": 84
+  },
+  "scientific_elements": 118,
+  "scientific_units": 40,
+  "source_rows_g2p": 87,
+  "added_status": {
+    "review": 734,
+    "reference": 158
+  },
+  "capacity_fixture": 100000,
+  "capacity_fixture_publication": false,
+  "checks": {
+    "capacity": true,
+    "chemical": true,
+    "case": true,
+    "symbol": true,
+    "reverse": true,
+    "uniqueIds": true
+  },
+  "limitations": "100K target not achieved; new terms pending review; symbols and informal variants not counted as strict abbreviations."
+}

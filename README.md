@@ -4,7 +4,7 @@ Công cụ tra cứu chữ viết tắt Việt–Anh tối giản. Phát triển
 
 - Website: https://xulytiengviet.github.io/chuviettat/
 - Tìm theo chữ tắt hoặc nghĩa; lọc A–Z, số và ký hiệu; không phân biệt hoa thường hoặc dấu tiếng Việt.
-- Dữ liệu 716 dòng, gồm 462 dòng đã có và 254 dòng mở rộng v1.4; 650 mã không phân biệt hoa thường (NFC). Giữ đa nghĩa, không tự điền nghĩa nguồn còn thiếu.
+- Dữ liệu 1608 dòng (716 trước + 892 bổ sung). Mục tiêu 100.000 chưa đạt.
 - 89 dòng từ tệp nguồn có một trường nghĩa chưa xác định cột, hiển thị không gắn nhãn ngôn ngữ.
 - Dữ liệu cá nhân lưu cục bộ theo khóa LocalStorage tương thích phiên bản trước.
 - Không có menu, bài viết, hình ảnh, liên kết lịch sử, analytics, CDN, backend hoặc yêu cầu mạng khi tra cứu.
@@ -31,3 +31,7 @@ Mã nguồn mới: MIT, Copyright (c) 2026 Long Ngo. Dữ liệu trích từ b�
 - Y tế và môi trường: 24 dòng mới
 
 Các mục bổ sung có category, source, status=review (chưa thẩm định độc lập). Dạng rút gọn hội thoại đối chiếu wordsData.js trong ZIP vietnamesewords-main (63 mục gốc, không thấy giấy phép trong ZIP); chỉ dùng cặp chữ tắt/nghĩa ngắn mang tính từ vựng, không sao chép mã, phần mô tả dài hoặc bản dịch nguyên bộ. Các thuật ngữ chuyên ngành do biên soạn độc lập, không phải dữ liệu trích từ SQLite/API. CSV 17.716 dòng phiên âm chỉ dùng cục bộ trong kho nghiên cứu; CEO và CFO có nghĩa biên soạn độc lập. ZIP minhqnd/dictionary không chứa dictionary.db; dữ liệu/API công bố CC BY-SA 4.0, mã nguồn MIT. Không nhập nguyên bộ dữ liệu hoặc phiên âm chưa rõ quyền. MIT áp dụng mã nguồn của Long Ngo, không mặc nhiên áp dụng cho dữ liệu.
+
+## v1.5 Corpus100K
+
+1608 dòng tra cứu (gồm ký hiệu và biến thể), 892 bổ sung, 87 từ g2p-hamster Apache-2.0 đã chọn lọc nghĩa, không nhập phiên âm. 118 ký hiệu nguyên tố IUPAC; 40 ký hiệu đơn vị BIPM. Nghĩa tiếng Việt tự biên soạn, chưa thẩm định độc lập. Các mục mới hiển thị chuyên ngành, nhãn chờ thẩm định nếu review. Kiểm thử 100.000 dòng giả lập chỉ là kiểm tra sức chứa, không xuất bản dữ liệu giả. MIT cho mã nguồn, dữ liệu bên thứ ba giữ giấy phép tương ứng.
