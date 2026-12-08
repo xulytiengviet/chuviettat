@@ -4,7 +4,7 @@ Công cụ tra cứu chữ viết tắt Việt–Anh tối giản. Phát triển
 
 - Website: https://xulytiengviet.github.io/chuviettat/
 - Tìm theo chữ tắt hoặc nghĩa; lọc A–Z, số và ký hiệu; không phân biệt hoa thường hoặc dấu tiếng Việt.
-- Dữ liệu 2228 dòng; mục tiêu 100.000 chưa đạt.
+- Dữ liệu 3646 dòng; mục tiêu 100.000 chưa đạt.
 - 89 dòng từ tệp nguồn có một trường nghĩa chưa xác định cột, hiển thị không gắn nhãn ngôn ngữ.
 - Dữ liệu cá nhân lưu cục bộ theo khóa LocalStorage tương thích phiên bản trước.
 - Không có menu, bài viết, hình ảnh, liên kết lịch sử, analytics, CDN, backend hoặc yêu cầu mạng khi tra cứu.
@@ -75,3 +75,9 @@ Source: three user-supplied files, 63 JS groups (83 variants), 145 slang CSV row
 }
 
 One slang source (Asl) has two senses. Source row counts differ from outcome counts. Held items are kept in research/genz192-candidates.json (term and reason only), not public search. Definitions independently phrased in Vietnamese, review pending. Emoji are Unicode text, not pictures, and meanings depend on context. Variation selectors and spaces ignored for emoji exact lookup. The MIT license applies to original software, not unknown third-party datasets. See corpus100k-audit.json for metrics; 100K remains target.
+
+# VAC-100K v1.9.3 — multilingual foundation
+
+3646 mixed lookup records; 1200 new CC0 English source pairs, 218 editorial seed records. Target 100,000 is not reached. 80 defined domains, 19 language profiles; taxonomy does not imply data coverage. Five Khmer/White Hmong lexical examples are not abbreviations; other minority-language profiles are metadata only. English-only records explicitly show missing Vietnamese. Historical names are not ancient abbreviations. Distinguish dialect usage from ethnicity and language. 
+
+CC0 source: https://github.com/unitedstates/acronym, exact blobs in audit; snapshot may contain obsolete names; not official current nomenclature. MIT for original software only. Other sources for future candidate acquisition: Wikidata P1813 CC0; Kaikki/Wiktionary (retain attribution and applicable CC BY-SA); PanLex CC0 (translation lexicon, not an abbreviation dictionary); MACRONYM (research only, CC BY-NC-SA data). No full downloads of these sources in this release. Do not claim 100K or 50 filled domains.

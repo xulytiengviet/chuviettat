@@ -1,0 +1,78 @@
+[
+  {
+    "code": "vi",
+    "name": "Việt"
+  },
+  {
+    "code": "en",
+    "name": "Anh"
+  },
+  {
+    "code": "zh-Hans",
+    "name": "Trung giản thể"
+  },
+  {
+    "code": "zh-Hant-TW",
+    "name": "Trung phồn thể – Đài Loan"
+  },
+  {
+    "code": "fr",
+    "name": "Pháp"
+  },
+  {
+    "code": "ru",
+    "name": "Nga"
+  },
+  {
+    "code": "ja",
+    "name": "Nhật"
+  },
+  {
+    "code": "ko",
+    "name": "Hàn"
+  },
+  {
+    "code": "km",
+    "name": "Khmer"
+  },
+  {
+    "code": "mww",
+    "name": "Hmong Trắng"
+  },
+  {
+    "code": "tyz",
+    "name": "Tày"
+  },
+  {
+    "code": "nut",
+    "name": "Nùng"
+  },
+  {
+    "code": "blt",
+    "name": "Thái Đen"
+  },
+  {
+    "code": "twh",
+    "name": "Thái Trắng"
+  },
+  {
+    "code": "cjm",
+    "name": "Chăm Đông"
+  },
+  {
+    "code": "cja",
+    "name": "Chăm Tây"
+  },
+  {
+    "code": "rad",
+    "name": "Êđê"
+  },
+  {
+    "code": "jra",
+    "name": "Gia Rai"
+  },
+  {
+    "code": "mtq",
+    "name": "Mường"
+  }
+]

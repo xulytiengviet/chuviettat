@@ -1,22 +1,99 @@
 {
-  "version": "1.9.2",
+  "version": "1.9.3",
   "target": 100000,
-  "base_rows": 2026,
-  "added_rows": 202,
-  "total_rows": 2228,
-  "distinct_code_keys": 2059,
-  "progress_percent": 2.228,
+  "base_rows": 2228,
+  "added_rows": 1418,
+  "total_rows": 3646,
+  "distinct_code_keys": 3336,
+  "progress_percent": 3.646,
   "duplicate_candidates_skipped": 14,
   "by_category": {
-    "Tiếng lóng – Gen Z – mạng xã hội": 103,
-    "Emoji – ngôn ngữ mạng": 65,
-    "Teencode tiếng Việt": 34
+    "Cơ quan Hoa Kỳ (bản lưu)": 222,
+    "Hệ thống hành chính Hoa Kỳ (bản lưu)": 11,
+    "Nghiệp vụ GSA Hoa Kỳ (bản lưu)": 967,
+    "Pháp – Giao thông": 4,
+    "Pháp – Nghiên cứu khoa học": 2,
+    "Pháp – Thống kê": 1,
+    "Pháp – Y khoa": 3,
+    "Pháp – Y tế công cộng": 1,
+    "Pháp – Tổ chức quốc tế": 2,
+    "Pháp – Quốc phòng": 1,
+    "Pháp – Thuế": 1,
+    "Pháp – Kinh tế": 2,
+    "Pháp – Pháp luật": 2,
+    "Pháp – Teencode": 8,
+    "Nga – Ngoại giao": 2,
+    "Nga – Lịch sử văn bản": 1,
+    "Nga – Tổ chức quốc tế": 3,
+    "Nga – Y tế công cộng": 1,
+    "Nga – Hành chính": 1,
+    "Nga – Nghiên cứu khoa học": 1,
+    "Nga – Giáo dục": 1,
+    "Nga – Kinh tế": 1,
+    "Nga – Thuế": 1,
+    "Nga – Sinh học": 3,
+    "Nga – Y khoa": 2,
+    "Nga – CNTT": 1,
+    "Nga – AI NLP": 1,
+    "Nga – Báo chí": 1,
+    "Nga – Teencode": 1,
+    "Trung giản thể – Giáo dục": 5,
+    "Trung giản thể – Nghiên cứu khoa học": 1,
+    "Trung giản thể – Hành chính": 2,
+    "Trung giản thể – Ngân hàng": 1,
+    "Trung giản thể – Kinh tế": 2,
+    "Trung giản thể – Thương mại": 1,
+    "Trung giản thể – Mạng xã hội": 1,
+    "Trung giản thể – Tiếng lóng": 4,
+    "Trung giản thể – Teencode": 7,
+    "Trung phồn thể – Đài Loan – Giáo dục": 4,
+    "Trung phồn thể – Đài Loan – Điện điện tử": 1,
+    "Trung phồn thể – Đài Loan – Y tế công cộng": 1,
+    "Trung phồn thể – Đài Loan – Hành chính": 1,
+    "Trung phồn thể – Đài Loan – Giao thông": 3,
+    "Trung phồn thể – Đài Loan – Mạng xã hội": 2,
+    "Trung phồn thể – Đài Loan – Tiếng lóng": 1,
+    "Trung phồn thể – Đài Loan – Teencode": 2,
+    "Nhật – Giáo dục": 4,
+    "Nhật – Ngân hàng": 1,
+    "Nhật – Hành chính": 1,
+    "Nhật – Y tế công cộng": 1,
+    "Nhật – Giao thông": 1,
+    "Nhật – Tổ chức quốc tế": 1,
+    "Nhật – Viễn thông": 1,
+    "Nhật – CNTT": 2,
+    "Nhật – Thương mại": 1,
+    "Nhật – Văn hóa": 2,
+    "Nhật – Điện điện tử": 2,
+    "Nhật – Kinh tế": 1,
+    "Nhật – Teencode": 6,
+    "Nhật – Tiếng lóng": 1,
+    "Hàn – Giáo dục": 3,
+    "Hàn – Ngân hàng": 1,
+    "Hàn – An ninh": 1,
+    "Hàn – Kinh tế": 1,
+    "Hàn – Tiếng lóng": 6,
+    "Hàn – Teencode": 9,
+    "Hàn – Mạng xã hội": 2,
+    "Lịch sử Việt Nam": 21,
+    "Phương ngữ tiếng Việt": 36,
+    "Tiếng Khmer": 3,
+    "Tiếng Hmong Trắng": 2,
+    "Mạng xã hội – Xiaohongshu": 1,
+    "Mạng xã hội – Bilibili": 1,
+    "Mạng xã hội – Douyin": 1,
+    "Mạng xã hội – WeChat": 1,
+    "Mạng xã hội – Weibo": 1,
+    "Mạng xã hội – X": 2,
+    "Mạng xã hội – Reddit": 5,
+    "Mạng xã hội – Discord": 2,
+    "Mạng xã hội – Game": 7
   },
   "scientific_elements": 118,
   "scientific_units": 40,
   "source_rows_g2p": 87,
   "added_status": {
-    "review": 202
+    "review": 1418
   },
   "capacity_fixture": 100000,
   "capacity_fixture_publication": false,
@@ -28,29 +105,32 @@
     "reverse": true,
     "uniqueIds": true
   },
-  "limitations": "100K remains target; mixed data and review status; no independent validation of new terms or license of uploaded datasets; no wholesale source replication.",
-  "distinct_pairs": 2228,
+  "limitations": "100K not reached. Mixed lexical rows and English-only source expansions are not validated Vietnamese abbreviations. Taxonomy and language profiles are scaffolding, not populated corpus coverage. Historical names and dialect forms are separate kinds.",
+  "distinct_pairs": 3646,
   "by_kind": {
     "legacy": 716,
-    "abbreviation": 723,
-    "platform_alias": 7,
-    "informal_variant": 117,
+    "abbreviation": 2035,
+    "platform_alias": 10,
+    "informal_variant": 150,
     "unit_symbol": 40,
     "chemical_symbol": 118,
     "symbol": 85,
     "numeric_slang": 5,
-    "slang_phrase": 130,
-    "slang": 147,
+    "slang_phrase": 136,
+    "slang": 156,
     "phonetic_variant": 19,
     "coded_slang": 6,
     "general_term": 50,
-    "emoji": 65
+    "emoji": 65,
+    "historical_name": 14,
+    "dialect_variant": 36,
+    "minority_lexeme": 5
   },
   "pipeline": "tools/corpus100k.cjs",
   "capacity_note": "100K synthetic fixture search logic only, not browser benchmark or actual lexical coverage",
   "previous_release": {
-    "version": "1.9.1",
-    "rows": 2026
+    "version": "1.9.2",
+    "rows": 2228
   },
   "slang_expansion": {
     "source_id": "slang-paste-20261207",
@@ -136,7 +216,7 @@
     "linked_glosses_preserved": 17,
     "general_terms_excluded_from_strict_abbreviation_count": true
   },
-  "strict_abbreviation_typed_rows": 723,
+  "strict_abbreviation_typed_rows": 2035,
   "genz192": {
     "input": {
       "words": 63,
@@ -215,5 +295,105 @@
       ]
     ],
     "notes": "Short Vietnamese glosses independently written from supplied files. No upstream code, raw prose or remote database copied. Emoji usage context-dependent, not universal; no image files."
+  },
+  "vi_coverage_rows": 2350,
+  "en_only_rows": 1207,
+  "multilingual": {
+    "domains_defined": 80,
+    "domains_with_new_records": 33,
+    "language_profiles": 19,
+    "added_by_language": {
+      "en": 1216,
+      "fr": 27,
+      "ru": 21,
+      "zh-Hans": 29,
+      "zh-Hant-TW": 15,
+      "ja": 25,
+      "ko": 23,
+      "vi": 57,
+      "km": 3,
+      "mww": 2
+    },
+    "bulk_cc0": 1200,
+    "editorial": 218,
+    "sourceCounts": [
+      {
+        "path": "_data/agencies.yml",
+        "records": 245,
+        "added": 222,
+        "blob": "b1ade7172a77df01dd23145f2ade5604a95bcbf1"
+      },
+      {
+        "path": "_data/systems.yml",
+        "records": 11,
+        "added": 11,
+        "blob": "9fd59d061733e2001d466889ce742b8b2053ab21"
+      },
+      {
+        "path": "agency_specific/GSA_acronyms.csv",
+        "records": 1055,
+        "added": 967,
+        "blob": "00772b685a717588cb6cae0d0ab294ab6c0b4ca2"
+      }
+    ],
+    "skips": {
+      "duplicate": 67,
+      "invalid": 46
+    },
+    "minority_lexemes": 5,
+    "checks": [
+      [
+        "all source records, 12 meaningful supplemental entries, embedded parity",
+        true
+      ],
+      [
+        "lookup code, alternate meanings, reverse lookup, Vietnamese accents",
+        true
+      ],
+      [
+        "A–Z and non-letter filters, no results",
+        true
+      ],
+      [
+        "personal records validation",
+        true
+      ],
+      [
+        "minimal design, no historical sections, no network, safe DOM",
+        true
+      ],
+      [
+        "expansion, source status and no non-abbreviation bulk import",
+        true
+      ],
+      [
+        "scientific notation and 100K capacity only",
+        true
+      ],
+      [
+        "slang provenance, context labels, numeric codes and multi-sense lookup",
+        true
+      ],
+      [
+        "English intake and contextual lookup",
+        true
+      ],
+      [
+        "multiword contextual code and exact notation",
+        true
+      ],
+      [
+        "217-term source coverage, lexical types, contextual polysemy",
+        true
+      ],
+      [
+        "Gen Z 1.9.2 emoji normalization and source separation",
+        true
+      ],
+      [
+        "multilingual source coverage and historical distinctions",
+        true
+      ]
+    ]
   }
 }

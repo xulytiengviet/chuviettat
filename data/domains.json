@@ -1,0 +1,322 @@
+[
+  {
+    "id": "D01",
+    "label": "Hành chính"
+  },
+  {
+    "id": "D02",
+    "label": "Pháp luật"
+  },
+  {
+    "id": "D03",
+    "label": "Tư pháp"
+  },
+  {
+    "id": "D04",
+    "label": "Quốc phòng"
+  },
+  {
+    "id": "D05",
+    "label": "An ninh"
+  },
+  {
+    "id": "D06",
+    "label": "Ngoại giao"
+  },
+  {
+    "id": "D07",
+    "label": "Lịch sử Việt Nam"
+  },
+  {
+    "id": "D08",
+    "label": "Khảo cổ"
+  },
+  {
+    "id": "D09",
+    "label": "Hán Nôm"
+  },
+  {
+    "id": "D10",
+    "label": "Văn học"
+  },
+  {
+    "id": "D11",
+    "label": "Ngôn ngữ học"
+  },
+  {
+    "id": "D12",
+    "label": "Phương ngữ"
+  },
+  {
+    "id": "D13",
+    "label": "Ngôn ngữ dân tộc"
+  },
+  {
+    "id": "D14",
+    "label": "Giáo dục"
+  },
+  {
+    "id": "D15",
+    "label": "Đào tạo nghề"
+  },
+  {
+    "id": "D16",
+    "label": "Nghiên cứu khoa học"
+  },
+  {
+    "id": "D17",
+    "label": "Toán"
+  },
+  {
+    "id": "D18",
+    "label": "Thống kê"
+  },
+  {
+    "id": "D19",
+    "label": "Vật lý"
+  },
+  {
+    "id": "D20",
+    "label": "Hóa học"
+  },
+  {
+    "id": "D21",
+    "label": "Sinh học"
+  },
+  {
+    "id": "D22",
+    "label": "Y khoa"
+  },
+  {
+    "id": "D23",
+    "label": "Dược"
+  },
+  {
+    "id": "D24",
+    "label": "Y tế công cộng"
+  },
+  {
+    "id": "D25",
+    "label": "Điều dưỡng"
+  },
+  {
+    "id": "D26",
+    "label": "Tâm lý"
+  },
+  {
+    "id": "D27",
+    "label": "Dân số"
+  },
+  {
+    "id": "D28",
+    "label": "Địa lý"
+  },
+  {
+    "id": "D29",
+    "label": "GIS"
+  },
+  {
+    "id": "D30",
+    "label": "Viễn thám"
+  },
+  {
+    "id": "D31",
+    "label": "Địa chất"
+  },
+  {
+    "id": "D32",
+    "label": "Khí tượng"
+  },
+  {
+    "id": "D33",
+    "label": "Thủy văn"
+  },
+  {
+    "id": "D34",
+    "label": "Tài nguyên đất"
+  },
+  {
+    "id": "D35",
+    "label": "Tài nguyên nước"
+  },
+  {
+    "id": "D36",
+    "label": "Môi trường"
+  },
+  {
+    "id": "D37",
+    "label": "Biến đổi khí hậu"
+  },
+  {
+    "id": "D38",
+    "label": "Nông nghiệp"
+  },
+  {
+    "id": "D39",
+    "label": "Lâm nghiệp"
+  },
+  {
+    "id": "D40",
+    "label": "Thủy sản"
+  },
+  {
+    "id": "D41",
+    "label": "Thú y"
+  },
+  {
+    "id": "D42",
+    "label": "Công nghệ thực phẩm"
+  },
+  {
+    "id": "D43",
+    "label": "Xây dựng"
+  },
+  {
+    "id": "D44",
+    "label": "Kiến trúc"
+  },
+  {
+    "id": "D45",
+    "label": "Giao thông"
+  },
+  {
+    "id": "D46",
+    "label": "Cơ khí"
+  },
+  {
+    "id": "D47",
+    "label": "Điện điện tử"
+  },
+  {
+    "id": "D48",
+    "label": "Năng lượng"
+  },
+  {
+    "id": "D49",
+    "label": "Viễn thông"
+  },
+  {
+    "id": "D50",
+    "label": "CNTT"
+  },
+  {
+    "id": "D51",
+    "label": "AI NLP"
+  },
+  {
+    "id": "D52",
+    "label": "An ninh mạng"
+  },
+  {
+    "id": "D53",
+    "label": "Kinh tế"
+  },
+  {
+    "id": "D54",
+    "label": "Tài chính"
+  },
+  {
+    "id": "D55",
+    "label": "Ngân hàng"
+  },
+  {
+    "id": "D56",
+    "label": "Kế toán"
+  },
+  {
+    "id": "D57",
+    "label": "Thuế"
+  },
+  {
+    "id": "D58",
+    "label": "Thương mại"
+  },
+  {
+    "id": "D59",
+    "label": "Logistics"
+  },
+  {
+    "id": "D60",
+    "label": "Marketing"
+  },
+  {
+    "id": "D61",
+    "label": "Du lịch"
+  },
+  {
+    "id": "D62",
+    "label": "Báo chí"
+  },
+  {
+    "id": "D63",
+    "label": "Văn hóa"
+  },
+  {
+    "id": "D64",
+    "label": "Âm nhạc"
+  },
+  {
+    "id": "D65",
+    "label": "Thể thao"
+  },
+  {
+    "id": "D66",
+    "label": "Game eSports"
+  },
+  {
+    "id": "D67",
+    "label": "Mạng xã hội"
+  },
+  {
+    "id": "D68",
+    "label": "Teencode"
+  },
+  {
+    "id": "D69",
+    "label": "Tiếng lóng"
+  },
+  {
+    "id": "D70",
+    "label": "Emoji"
+  },
+  {
+    "id": "D71",
+    "label": "Tổ chức quốc tế"
+  },
+  {
+    "id": "D72",
+    "label": "Lịch sử văn bản"
+  },
+  {
+    "id": "D73",
+    "label": "Ký hiệu khoa học"
+  },
+  {
+    "id": "D74",
+    "label": "Đo lường"
+  },
+  {
+    "id": "D75",
+    "label": "Quản trị công"
+  },
+  {
+    "id": "D76",
+    "label": "Mua sắm công"
+  },
+  {
+    "id": "D77",
+    "label": "Tiếng nước ngoài"
+  },
+  {
+    "id": "D78",
+    "label": "Tôn giáo"
+  },
+  {
+    "id": "D79",
+    "label": "Dân tộc học"
+  },
+  {
+    "id": "D80",
+    "label": "Nghệ thuật"
+  }
+]

@@ -1,0 +1,5 @@
+# VAC-100K v1.9.3 — multilingual foundation
+
+3646 mixed lookup records; 1200 new CC0 English source pairs, 218 editorial seed records. Target 100,000 is not reached. 80 defined domains, 19 language profiles; taxonomy does not imply data coverage. Five Khmer/White Hmong lexical examples are not abbreviations; other minority-language profiles are metadata only. English-only records explicitly show missing Vietnamese. Historical names are not ancient abbreviations. Distinguish dialect usage from ethnicity and language. 
+
+CC0 source: https://github.com/unitedstates/acronym, exact blobs in audit; snapshot may contain obsolete names; not official current nomenclature. MIT for original software only. Other sources for future candidate acquisition: Wikidata P1813 CC0; Kaikki/Wiktionary (retain attribution and applicable CC BY-SA); PanLex CC0 (translation lexicon, not an abbreviation dictionary); MACRONYM (research only, CC BY-NC-SA data). No full downloads of these sources in this release. Do not claim 100K or 50 filled domains.

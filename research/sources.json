@@ -1,10 +1,10 @@
 {
-  "version": "1.9.2",
+  "version": "1.9.3",
   "sources": [
     {
       "id": "primary",
       "path": "data/dictionary.json",
-      "rows": 2228,
+      "rows": 3646,
       "kind": "abbreviation",
       "license": "original rights unverified",
       "legacy_rows": 462,
@@ -137,6 +137,38 @@
       "added": 65,
       "linked": 0,
       "candidate": 8
+    },
+    {
+      "id": "us-acronym-cc0",
+      "url": "https://github.com/unitedstates/acronym",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "_data/agencies.yml",
+          "records": 245,
+          "added": 222,
+          "blob": "b1ade7172a77df01dd23145f2ade5604a95bcbf1"
+        },
+        {
+          "path": "_data/systems.yml",
+          "records": 11,
+          "added": 11,
+          "blob": "9fd59d061733e2001d466889ce742b8b2053ab21"
+        },
+        {
+          "path": "agency_specific/GSA_acronyms.csv",
+          "records": 1055,
+          "added": 967,
+          "blob": "00772b685a717588cb6cae0d0ab294ab6c0b4ca2"
+        }
+      ],
+      "added": 1200,
+      "translation": "English expansions only, Vietnamese pending"
+    },
+    {
+      "id": "vac193-editorial",
+      "added": 218,
+      "review": "pending independent linguistic validation"
     }
   ]
 }
