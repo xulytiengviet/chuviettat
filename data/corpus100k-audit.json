@@ -395,5 +395,30 @@
         true
       ]
     ]
+  },
+  "strict_abbreviations_with_vi": 835,
+  "harvest_pipeline": {
+    "path": "tools/harvest100k.cjs",
+    "modes": [
+      "wikidata-query",
+      "wikidata-json",
+      "kaikki-jsonl-gzip"
+    ],
+    "candidate_only": true,
+    "bulk_download_executed": false,
+    "logic_checks": [
+      [
+        "Wikidata explicit short name is not classified as abbreviation",
+        true
+      ],
+      [
+        "Wiktionary extracts only explicit abbreviation tags",
+        true
+      ],
+      [
+        "query bounds and Vietnamese label requirement",
+        true
+      ]
+    ]
   }
 }

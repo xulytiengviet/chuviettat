@@ -1,14 +1,14 @@
 #!/usr/bin/env node
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
-const kinds=new Set(['abbreviation','informal_variant','platform_alias','unit_symbol','chemical_symbol','symbol',"slang","slang_phrase","numeric_slang","coded_slang","phonetic_variant",'general_term','emoji','historical_name','dialect_variant','minority_lexeme']);
+const kinds=new Set(['abbreviation','informal_variant','platform_alias','unit_symbol','chemical_symbol','symbol',"slang","slang_phrase","numeric_slang","coded_slang","phonetic_variant",'general_term','emoji','historical_name','dialect_variant','minority_lexeme','short_name']);
 const permitted=new Set(['CC0-1.0','CC-BY-4.0','CC-BY-SA-4.0','MIT','Apache-2.0','BSD-2-Clause','BSD-3-Clause','public-domain','independent factual gloss']);
 const nfc=s=>String(s??'').normalize('NFC').trim().replace(/\s+/gu,' ');
 const fold=s=>nfc(s).toLocaleLowerCase('vi');
 const initials=s=>nfc(s).match(/[\p{L}\p{N}]+/gu)?.map(w=>Array.from(w)[0]).join('').toLocaleUpperCase('vi')||'';
 const asciiKey=s=>nfc(s).normalize('NFD').replace(/\p{M}/gu,'').replace(/[đĐ]/g,'D').toUpperCase().replace(/[^\p{L}\p{N}]/gu,'');
 const digest=s=>crypto.createHash('sha256').update(s).digest('hex');
-const key=r=>JSON.stringify([r.caseSensitive?nfc(r.code):fold(r.code),fold(r.vi),fold(r.en),fold(r.single)]);
+const key=r=>JSON.stringify([r.caseSensitive?nfc(r.code):fold(r.code),fold(r.vi),fold(r.en),fold(r.single),fold(r.native),nfc(r.language)]);
 const nonempty=(s,max=500)=>typeof s==='string'&&s.trim().length>0&&s.length<=max&&!/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/u.test(s);
 function rowsFromJSONL(s){return s.split(/\r?\n/).filter(x=>x.trim()).map((x,i)=>{try{return JSON.parse(x);}catch{throw Error('Invalid JSONL row '+(i+1));}});}
 function sourceOK(r){return nonempty(r.source,1000)&&nonempty(r.license,100)&&nonempty(r.category,100);}
@@ -68,7 +68,7 @@ function sync(html,rows){
  if(!marker.test(html))throw Error('Missing dictionary marker');
  return html.replace(marker,(_,a,b)=>a+JSON.stringify(rows.map(publicRow)).replace(/</g,'\\u003c')+b);
 }
-function audit(rows){return {target:100000,rows:rows.length,distinct_pairs:new Set(rows.map(key)).size,unique_codes:new Set(rows.map(r=>r.caseSensitive?'literal:'+nfc(r.code):'fold:'+fold(r.code))).size,by_kind:rows.reduce((a,r)=>(a[r.kind||'legacy']=(a[r.kind||'legacy']||0)+1,a),{}),by_status:rows.reduce((a,r)=>(a[r.status||'legacy']=(a[r.status||'legacy']||0)+1,a),{})};}
+function audit(rows){return {target:100000,rows:rows.length,distinct_pairs:new Set(rows.map(key)).size,unique_codes:new Set(rows.map(r=>r.caseSensitive?'literal:'+nfc(r.code):'fold:'+fold(r.code))).size,by_kind:rows.reduce((a,r)=>(a[r.kind||'legacy']=(a[r.kind||'legacy']||0)+1,a),{}),by_status:rows.reduce((a,r)=>(a[r.status||'legacy']=(a[r.status||'legacy']||0)+1,a),{}),strict_abbreviation_typed_rows:rows.filter(r=>r.kind==='abbreviation').length,strict_abbreviations_with_vi:rows.filter(r=>r.kind==='abbreviation'&&nfc(r.vi)).length,vi_coverage_rows:rows.filter(r=>nfc(r.vi)).length,en_only_rows:rows.filter(r=>!nfc(r.vi)&&nfc(r.en)).length};}
 function atomic(p,s){const tmp=p+'.tmp-'+process.pid;try{fs.writeFileSync(tmp,s,{flag:'wx'});fs.renameSync(tmp,p);}finally{if(fs.existsSync(tmp))fs.unlinkSync(tmp);}}
 function main(args){
  const [cmd,a,b,c]=args;const json=p=>JSON.parse(fs.readFileSync(p,'utf8'));const write=(p,v)=>atomic(p,JSON.stringify(v,null,2)+'\n');
